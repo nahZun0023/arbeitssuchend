@@ -1,0 +1,5 @@
+.venv/
+.env
+.gh/
+__pycache__/
+.cache/
