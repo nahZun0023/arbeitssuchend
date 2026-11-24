@@ -1,18 +1,25 @@
 """Fetch Berlin jobs -> Haiku score -> Sonnet docs for score>=MIN -> optional PR per job."""
-import json, os, re, subprocess, sys, html, pathlib, requests, anthropic
+import json, os, re, xml.etree.ElementTree as ET, subprocess, sys, html, pathlib, requests, anthropic
 from docx import Document
 import render
 
 R = pathlib.Path(__file__).parent.parent
 MIN, MAX_DOCS = 50, 25          # ponytail: fixed caps, make env vars if needed
-HAIKU, SONNET = "claude-haiku-5-5", "claude-sonnet-5-5"
-GREENHOUSE = ["n26", "raisin", "wise", "traderepublic", "sumup", "adyen", "stripe", "bitpanda", "tomorrow", "getyourguide", "celonis"]  # board tokens; 404s skipped
-LEVER = []
-cl = anthropic.Anthropic()
+HAIKU = SONNET = "claude-haiku-5-5"  # ponytail: Haiku for everything (cheapest); set OC_MODEL + OPENCODE_API_KEY to use OpenCode Go instead
+OC_KEY, OC_MODEL = os.environ.get("OPENCODE_API_KEY"), os.environ.get("OC_MODEL", "deepseek-v4.1-flash")
+GREENHOUSE = "n26 raisin traderepublic bitpanda sumup wise adyen stripe solarisbank moonfare finom gocardless ebury coinbase ledgy complyadvantage fourthline idnow veriff feedzai pawapay alloy blockchain celonis contentful hellofresh".split()
+ASHBY = "qonto billie upvest moss pleo mollie trustly airwallex circle swan lunar sardine hawk quantexa getyourguide flink".split()
+RECRUITEE = ["bunq"]
+PERSONIO = ["penta", "vivid", "banxware"]
+LEVER = ["alloy"]
+cl = None if OC_KEY else anthropic.Anthropic()
 cv = "\n".join(p.text for p in Document(next((R / "cv").glob("*.docx"))).paragraphs)
 extra = next(iter((R / "cv").glob("extra.md")), None)
 extra = extra.read_text() if extra else ""
 JUNK = re.compile(r"refer|open application|initiativ|talent pool|werkstudent.*(bau|stahl)", re.I)
+SKIP = re.compile(r"engineer|developer|devops|\bsre\b|architect|data scien|machine learning|designer|\bcto\b|software|frontend|backend|full.?stack|physic|chemi|mechanic|electric", re.I)
+KEEP = re.compile(r"teach|tutor|nachhilfe|trainer|instructor|lehr", re.I)
+TOK = [0, 0]
 db_f = R / "jobs.json"
 db = json.loads(db_f.read_text()) if db_f.exists() else {}
 
@@ -24,30 +31,55 @@ def get(url):
 
 def clean(s): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or "")))[:6000].strip()
 
+berlin = lambda x: "berlin" in (x or "").lower()
+
 def fetch():
     jobs = []
-    for p in range(1, 6):
-        for j in (get(f"https://www.arbeitnow.com/api/job-board-api?page={p}") or {}).get("data", []):
-            if "berlin" in j["location"].lower():
+    for p in range(1, 16):
+        page = (get(f"https://www.arbeitnow.com/api/job-board-api?page={p}") or {}).get("data", [])
+        if not page: break
+        for j in page:
+            if berlin(j["location"]):
                 jobs.append(dict(id="an-" + j["slug"], title=j["title"], company=j["company_name"], url=j["url"], desc=clean(j["description"])))
-    for b in GREENHOUSE:
-        for j in (get(f"https://boards-api.greenhouse.io/v1/boards/{b}/jobs?content=true") or {}).get("jobs", []):
-            if "berlin" in j.get("location", {}).get("name", "").lower():
-                jobs.append(dict(id=f"gh-{b}-{j['id']}", title=j["title"], company=b, url=j["absolute_url"], desc=clean(j.get("content"))))
+    for b in GREENHOUSE:  # list without content (lean), details only for Berlin jobs
+        for j in (get(f"https://boards-api.greenhouse.io/v1/boards/{b}/jobs") or {}).get("jobs", []):
+            if berlin(j.get("location", {}).get("name")):
+                d = get(f"https://boards-api.greenhouse.io/v1/boards/{b}/jobs/{j['id']}") or {}
+                jobs.append(dict(id=f"gh-{b}-{j['id']}", title=j["title"], company=b, url=j["absolute_url"], desc=clean(d.get("content"))))
     for b in LEVER:
         for j in get(f"https://api.lever.co/v0/postings/{b}?mode=json") or []:
-            if "berlin" in j.get("categories", {}).get("location", "").lower():
-                jobs.append(dict(id=f"lv-{b}-{j['id']}", title=j["text"], company=b, url=j["hostedUrl"], desc=j.get("descriptionPlain", "")))
+            if berlin(j.get("categories", {}).get("location")):
+                jobs.append(dict(id=f"lv-{b}-{j['id']}", title=j["text"], company=b, url=j["hostedUrl"], desc=clean(j.get("descriptionPlain"))))
+    for b in ASHBY:
+        for j in (get(f"https://api.ashbyhq.com/posting-api/job-board/{b}") or {}).get("jobs", []):
+            if berlin(j.get("location")) or berlin(str(j.get("address"))):
+                jobs.append(dict(id=f"ab-{b}-{j['id']}", title=j["title"], company=b, url=j["jobUrl"], desc=clean(j.get("descriptionPlain"))))
+    for b in RECRUITEE:
+        for j in (get(f"https://{b}.recruitee.com/api/offers/") or {}).get("offers", []):
+            if berlin(j.get("location")):
+                jobs.append(dict(id=f"rc-{b}-{j['id']}", title=j["title"], company=b, url=j["careers_url"], desc=clean(j.get("description"))))
+    for b in PERSONIO:
+        try: root = ET.fromstring(requests.get(f"https://{b}.jobs.personio.de/xml", timeout=30).content)
+        except Exception as ex: print("skip personio", b, ex); continue
+        for x in root.iter("position"):
+            if berlin(x.findtext("office")):
+                d = " ".join(v.text or "" for v in x.iter("value"))
+                jobs.append(dict(id=f"pe-{b}-{x.findtext('id')}", title=x.findtext("name"), company=b, url=f"https://{b}.jobs.personio.de/job/{x.findtext('id')}", desc=clean(d)))
     return jobs
 
 def ask(model, system, user, max_tokens):
-    r = cl.messages.create(model=model, max_tokens=max_tokens, system=system,
-                           messages=[{"role": "user", "content": user}])
-    t = "".join(b.text for b in r.content if b.type == "text")
+    if OC_KEY:  # OpenCode Go, OpenAI-compatible; own UA as their docs ask
+        r = requests.post("https://opencode.ai/inference/go/openai/v1/chat/completions", timeout=180,
+                          headers={"Authorization": f"Bearer {OC_KEY}", "User-Agent": "arbeitssuchend/1.0"},
+                          json={"model": OC_MODEL, "max_tokens": max_tokens, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]})
+        r.raise_for_status(); t = r.json()["choices"][0]["message"]["content"]; u = r.json().get("usage", {}); TOK[0] += u.get("prompt_tokens", 0); TOK[1] += u.get("completion_tokens", 0)
+    else:
+        r = cl.messages.create(model=model, max_tokens=max_tokens, system=system, messages=[{"role": "user", "content": user}])
+        t = "".join(b.text for b in r.content if b.type == "text"); TOK[0] += r.usage.input_tokens; TOK[1] += r.usage.output_tokens
     return json.loads(re.search(r"\{.*\}", t, re.S).group(0))
 
 SCORE_SYS = ("You match a candidate CV to a job. Be OPTIMISTIC: the CV is generalist, so assume plausible adjacent "
-             "skills. The candidate urgently needs income: be extra generous (+15) for Minijobs, part-time and entry-level admin/office/support/finance-ops roles she can plausibly do. Prefer English-speaking roles; German roles need <=B1/B2 German (candidate has B1). "
+             "skills. The candidate urgently needs income: be extra generous (+15) for Minijobs, part-time and entry-level admin/office/support/finance-ops roles she can plausibly do. ALSO score high (65+) for casual small jobs: cafe/barista/service/Aushilfe, English-speaking roles, tutoring English or Bengali, teaching/tutoring coding or Excel/SQL basics, and student-type helper jobs; use category names like Cafe, Tutoring, Teaching. Prefer English-speaking roles; German roles need <=B1/B2 German (candidate has B1). "
              'Reply JSON only: {"score":0-100,"english_ok":bool,"category":"1-2 words","reason":"1 sentence","gaps":["..."]}')
 DOC_SYS = ("Write a tailored application for the candidate. Be optimistic: bridge gaps using the job description and "
            "plausible adjacent skills, but NEVER invent employers, degrees, certificates, dates or numbers. Keep the CV to ONE page "
@@ -105,7 +137,7 @@ def dashboard():
 
 if __name__ == "__main__":
     make_pr = "--pr" in sys.argv
-    new = [j for j in fetch() if j["id"] not in db and not JUNK.search(j["title"])]
+    new = [j for j in fetch() if j["id"] not in db and not JUNK.search(j["title"]) and (KEEP.search(j["title"]) or not SKIP.search(j["title"]))]
     print(len(new), "new Berlin jobs")
     docs = 0
     for j in new:
@@ -114,10 +146,12 @@ if __name__ == "__main__":
             s = process(j)
         except Exception as e:
             print("score fail", j["id"], e); continue
-        db[j["id"]] = j
         print(j["score"], j["title"], "@", j["company"])
-        if j["score"] >= MIN and docs < MAX_DOCS:
+        if j["score"] >= MIN and docs >= MAX_DOCS: continue  # over cap: not saved, retried next run
+        db[j["id"]] = j
+        if j["score"] >= MIN:
             docs += 1
             o, _ = write_docs(j, full)
             if make_pr: pr(j, o)
     db_f.write_text(json.dumps(db, indent=1, ensure_ascii=False)); dashboard()
+    print(f"tokens in={TOK[0]} out={TOK[1]}")
