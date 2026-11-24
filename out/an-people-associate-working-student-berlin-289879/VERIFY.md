@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] Wording 'document control', 'record keeping' and 'process documentation' for HR files: the CV shows documentation for compliance/trade records and a knowledge base, not personal HR files or post handling. Confirm you are comfortable with this framing.
+- [ ] Interest in learning Workday, Jira and Slack: stated as a willingness to learn, not experience. Not listed in the CV.
+- [ ] 'Continuing to develop my German' in the cover letter: the CV says you are upskilling in German AML regulation and hold B1; it does not say you are improving your general German. Confirm, since the posting asks for advanced German.
+- [ ] 'Mission-driven team' and 'keen to learn': descriptive framing, not claims of experience.
+- [ ] Experience organising team activities or events: NOT claimed anywhere in the CV or letter. Only leading daily huddles and team coordination at HSBC are stated.
+- [ ] English tutoring (C2) and occasional coding-basics teaching: taken from your stated extra facts; not in the original CV. Confirm you want them listed.
+- [ ] Role title for the career break was changed to 'Self-directed' as the organisation field; the CV lists no employer for this period.
+- [ ] Bachelor and Master's details, scholarship, and the HSBC and Aidshilfe dates, bullets and figures (30%, 8–10 analysts, 50–60 transactions, 10–15 cases) are copied from your CV, not new.
+- [ ] Google Workspace and PowerPoint: PowerPoint is inferred from MS Office 365; Google Workspace is NOT claimed. Confirm PowerPoint use before applying.
+- [ ] Languages: Hindi and Bengali levels are as given in your CV; no additional certificates were added.
