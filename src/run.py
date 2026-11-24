@@ -12,7 +12,7 @@ RECRUITEE = ["bunq", "personio"]
 PERSONIO = ["penta", "vivid", "banxware", "clark", "personio", "orderbird", "bonify", "juna"]
 LEVER = ["alloy", "researchgate", "spotify"]
 WORKABLE = ["viva"]
-ADZUNA_Q = ["minijob", "aushilfe cafe", "barista", "nachhilfe", "english tutor", "teaching assistant coding", "werkstudent", "compliance", "aml", "kyc", "customer support english", "english speaking"]
+ADZUNA_Q = ["minijob aushilfe geringfügig", "barista kellner servicekraft café", "nachhilfe tutor lehrkraft", "english englisch", "werkstudent praktikum", "compliance aml kyc geldwäsche sanktionen", "kundenservice customer support"]  # OR-groups (what_or)
 # Providers (OpenAI-compatible), tried in order. ponytail: DeepSeek only; add tuples to extend.
 PROVIDERS = [p for p in (
     ("deepseek", os.environ.get("DEEPSEEK_API_KEY"), "https://api.deepseek.com/chat/completions",
@@ -85,7 +85,7 @@ def fetch():
     aid, akey = os.environ.get("ADZUNA_APP_ID"), os.environ.get("ADZUNA_APP_KEY")
     for q in ADZUNA_Q if aid and akey else []:  # free key: developer.adzuna.com (aggregates many German boards)
         for pg in (1, 2):
-            for j in (get(f"https://api.adzuna.com/v1/api/jobs/de/search/{pg}?app_id={aid}&app_key={akey}&where=Berlin&distance=15&results_per_page=50&max_days_old=14&what={requests.utils.quote(q)}") or {}).get("results", []):
+            for j in (get(f"https://api.adzuna.com/v1/api/jobs/de/search/{pg}?app_id={aid}&app_key={akey}&where=Berlin&distance=15&results_per_page=50&max_days_old=14&what_or={requests.utils.quote(q)}") or {}).get("results", []):
                 jobs.append(dict(id=f"az-{j['id']}", title=clean(j["title"]), company=(j.get("company") or {}).get("display_name", ""), url=j["redirect_url"], desc=clean(j.get("description"))))
     return list({j["id"]: j for j in jobs}.values())
 
