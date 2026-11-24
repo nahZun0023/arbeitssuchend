@@ -1,0 +1,15 @@
+# Verify before sending
+- [ ] Fügte 'Projektleitung (EXIST Women Programm)' als Berufserfahrung hinzu, basierend auf dem CV-Eintrag 'EXIST Women Programme — Scholarship Recipient & Project Lead'.
+- [ ] Änderte den Titel 'Intern, Digital Social Work & Counseling Services' zu 'Praktikant, Digital Social Work & Counseling Services' (deutsche Übersetzung).
+- [ ] Fügte 'Entwicklung und Umsetzung erster Wachstumsmaßnahmen mit messbaren Ergebnissen' und 'Aufbau skalierbarer Prozesse und Tools zur Effizienzsteigerung' als Bullets für die EXIST-Rolle hinzu – basierend auf CV-Angaben zu Projektmanagement und Finanzplanung, aber als Wachstumsmaßnahmen interpretiert.
+- [ ] Fügte 'Analyse von Nutzungsdaten zur Identifikation von Optimierungspotenzialen' als Bullet für das Praktikum hinzu – nicht explizit im CV, aber plausibel durch 'digital outreach pilot' und 'increasing youth engagement'.
+- [ ] Änderte 'cutting average escalation handling time by approximately 30%' zu 'Reduktion der Bearbeitungszeit um ca. 30%' – bezieht sich im CV auf 'escalation handling time', nicht allgemein Bearbeitungszeit.
+- [ ] Fügte 'Datengetriebene Analyse von 40–50 Screening-Alerts täglich zur Risikominimierung' hinzu – basierend auf CV, aber als datengetrieben umformuliert.
+- [ ] Fügte 'Enge Zusammenarbeit mit Stakeholdern und Präsentation von Ergebnissen für 10–15 Fälle pro Monat' hinzu – basierend auf CV ('presenting investigative findings to senior officers').
+- [ ] Fügte 'Bearbeitung von 50–60 Transaktionen täglich bei null Compliance-Verstößen über 3+ Jahre' hinzu – direkt aus CV.
+- [ ] Fügte Skill 'Go-to-Market-Strategien, Customer Acquisition, Funnel-Analyse, Performance Marketing, Business Development' hinzu – nicht explizit im CV, aber durch Jobanforderungen und übertragbare Fähigkeiten (Prozessoptimierung, Datenanalyse) plausibel.
+- [ ] Fügte Skill 'SQL (Grundkenntnisse)' hinzu – CV sagt 'Learning SQL', also Grundkenntnisse.
+- [ ] Fügte Skill 'Hypothesentesting, KPI-Reporting' hinzu – nicht explizit im CV, aber durch Jobanforderungen und analytische Erfahrung plausibel.
+- [ ] Fügte 'Deutsch (B1, zertifiziert)' hinzu – CV bestätigt B1, aber 'zertifiziert' ist eine Interpretation (CV sagt 'Certified').
+- [ ] Im Anschreiben: 'Meine Deutschkenntnisse (B1) baue ich kontinuierlich aus' – basierend auf CV (B1) und Selbststudium, aber nicht explizit als kontinuierlicher Ausbau erwähnt.
+- [ ] Im Anschreiben: 'Ich freue mich darauf, meine Fähigkeiten in Growth, Marketing und Business Development bei Enpal einzubringen' – Growth/Marketing/Business Development sind nicht direkt im CV, aber durch Jobanforderungen und übertragbare Fähigkeiten abgedeckt.
