@@ -1,14 +1,17 @@
 """Fetch Berlin jobs -> Haiku score -> Sonnet docs for score>=MIN -> optional PR per job."""
-import json, os, re, subprocess, sys, html, pathlib, requests, anthropic
+import json, os, re, markdown, weasyprint, subprocess, sys, html, pathlib, requests, anthropic
 from docx import Document
 
 R = pathlib.Path(__file__).parent.parent
-MIN, MAX_DOCS = 50, 10          # ponytail: fixed caps, make env vars if needed
+MIN, MAX_DOCS = 50, 25          # ponytail: fixed caps, make env vars if needed
 HAIKU, SONNET = "claude-haiku-5-5", "claude-sonnet-5-5"
 GREENHOUSE = ["n26", "raisin", "wise", "traderepublic", "sumup", "adyen", "stripe", "bitpanda", "tomorrow", "taxfix", "getyourguide", "celonis"]  # board tokens; 404s skipped
 LEVER = []
 cl = anthropic.Anthropic()
 cv = "\n".join(p.text for p in Document(next((R / "cv").glob("*.docx"))).paragraphs)
+extra = next(iter((R / "cv").glob("extra.md")), None)
+extra = extra.read_text() if extra else ""
+JUNK = re.compile(r"refer|open application|initiativ|talent pool|werkstudent.*(bau|stahl)", re.I)
 db_f = R / "jobs.json"
 db = json.loads(db_f.read_text()) if db_f.exists() else {}
 
@@ -44,23 +47,33 @@ def ask(model, system, user, max_tokens):
 
 SCORE_SYS = ("You match a candidate CV to a job. Be OPTIMISTIC: the CV is generalist, so assume plausible adjacent "
              "skills. Prefer English-speaking roles; German roles need <=B1/B2 German (candidate has B1). "
-             'Reply JSON only: {"score":0-100,"english_ok":bool,"reason":"1 sentence","gaps":["..."]}')
+             'Reply JSON only: {"score":0-100,"english_ok":bool,"category":"1-2 words","reason":"1 sentence","gaps":["..."]}')
 DOC_SYS = ("Write a tailored application for the candidate. Be optimistic: bridge gaps using the job description and "
            "plausible adjacent skills, but NEVER invent employers, degrees, certificates, dates or numbers. "
            "Write in English, or German (simple, B1-friendly) if the posting is German. Reply JSON only: "
            '{"language":"en|de","cv_markdown":"...","cover_letter":"...","email_to":"address from posting or empty",'
            '"email_subject":"...","email_body":"...","verify":["each claim you added that is not in the CV"]}')
 
+MINI = re.compile(r"mini-?job|geringf(ü|ue)gig|450.?€|538.?€|556.?€|603.?€|520.?€", re.I)
 def process(j):
-    s = ask(HAIKU, SCORE_SYS, f"CV:\n{cv}\n\nJOB: {j['title']} @ {j['company']}\n{j['desc'][:2500]}", 2000)
-    j.update(score=s["score"], reason=s["reason"], english_ok=s["english_ok"], gaps=s["gaps"], desc=None)
+    s = ask(HAIKU, SCORE_SYS, f"CV:\n{cv}\n\nEXTRA TRUE FACTS (also usable):\n{extra}\n\nJOB: {j['title']} @ {j['company']}\n{j['desc'][:2500]}", 2000)
+    mini = bool(MINI.search(j["title"] + " " + (j["desc"] or "")[:3000]))
+    j.update(mini=mini, score=s["score"], reason=s["reason"], english_ok=s["english_ok"], category="Minijob" if mini else s.get("category", ""), gaps=s["gaps"], desc=None)
     return s
 
+CSS = """@page{size:A4;margin:18mm 20mm}body{font:10.5pt/1.4 'Latin Modern Roman','Times New Roman',serif;color:#111}
+h1{text-align:center;font-size:20pt;margin:0 0 2pt;font-variant:small-caps}h1+p{text-align:center;font-size:9.5pt;margin:0 0 8pt}
+h2{font-size:11.5pt;font-variant:small-caps;border-bottom:.8pt solid #111;margin:11pt 0 4pt;padding-bottom:1pt}
+h3{font-size:10.5pt;margin:6pt 0 1pt}ul{margin:2pt 0 4pt;padding-left:14pt}li{margin:1pt 0}p{margin:3pt 0}a{color:#111;text-decoration:none}"""
+def pdf(md, path):
+    weasyprint.HTML(string=f"<meta charset=utf-8><style>{CSS}</style>" + markdown.markdown(md)).write_pdf(path)
+
 def write_docs(j, full):
-    d = ask(SONNET, DOC_SYS, f"CV:\n{cv}\n\nJOB: {j['title']} @ {j['company']} ({j['url']})\n{full[:6000]}", 12000)
+    d = ask(SONNET, DOC_SYS, f"CV:\n{cv}\n\nEXTRA TRUE FACTS (also usable):\n{extra}\n\nJOB: {j['title']} @ {j['company']} ({j['url']})\n{full[:6000]}", 12000)
     o = R / "out" / j["id"]; o.mkdir(parents=True, exist_ok=True)
-    (o / "cv.md").write_text(d["cv_markdown"]); (o / "cover_letter.md").write_text(d["cover_letter"])
-    (o / "email.md").write_text(f"To: {d['email_to'] or '(see ' + j['url'] + ')'}\nSubject: {d['email_subject']}\n\n{d['email_body']}")
+    em = f"**To:** {d['email_to'] or j['url']}  \n**Subject:** {d['email_subject']}\n\n{d['email_body']}"
+    for n, t in (("cv", d["cv_markdown"]), ("cover_letter", d["cover_letter"]), ("email", em)):
+        (o / f"{n}.md").write_text(t); pdf(t, o / f"{n}.pdf")
     (o / "VERIFY.md").write_text("# Verify before sending\n" + "\n".join(f"- [ ] {v}" for v in d["verify"]))
     return o, d
 
@@ -75,14 +88,24 @@ def pr(j, o):
     sh("git", "checkout", "-q", "main")
 
 def dashboard():
+    try:
+        prs = {p["headRefName"]: p for p in json.loads(subprocess.run(["gh", "pr", "list", "--state", "all", "--limit", "500", "--json", "headRefName,state,number,url"], cwd=R, capture_output=True, text=True, check=True).stdout)}
+    except Exception: prs = {}
+    st = {"OPEN": "📝 to apply", "MERGED": "✅ applied", "CLOSED": "⏭ skipped"}
     rows = sorted(db.values(), key=lambda j: -j["score"])
-    tr = "".join(f"<tr><td>{j['score']}</td><td><a href='{j['url']}'>{html.escape(j['title'])}</a></td><td>{html.escape(j['company'])}</td><td>{html.escape(j['reason'])}</td></tr>" for j in rows)
-    (R / "docs").mkdir(exist_ok=True)
-    (R / "docs" / "index.html").write_text(f"<!doctype html><meta charset=utf-8><title>Jobs</title><style>body{{font:14px sans-serif;margin:2em}}td{{padding:4px 8px;border-bottom:1px solid #ddd}}</style><table>{tr}</table>")
+    hit = [j for j in rows if j["score"] >= MIN]
+    cnt = lambda k: sum(1 for j in hit if prs.get("job/" + j["id"], {}).get("state") == k)
+    out = [f"# Berlin job dashboard\n\nScanned **{len(rows)}** · matched ≥{MIN}: **{len(hit)}** · 📝 to apply **{cnt('OPEN')}** · ✅ applied **{cnt('MERGED')}** · ⏭ skipped **{cnt('CLOSED')}**\n",
+           "_Workflow: open PR = ready to review/send. **Merge the PR once you've applied**; close it to skip._\n",
+           "| Score | Job | Company | Category | Status | PR |\n|---|---|---|---|---|---|"]
+    for j in hit:
+        p = prs.get("job/" + j["id"], {})
+        out.append(f"| {j['score']} | [{j['title'][:70]}]({j['url']}) | {j['company']} | {j.get('category','')} | {st.get(p.get('state'), '')} | {('[#%s](%s)' % (p['number'], p['url'])) if p else ''} |")
+    (R / "README.md").write_text("\n".join(out) + "\n")
 
 if __name__ == "__main__":
     make_pr = "--pr" in sys.argv
-    new = [j for j in fetch() if j["id"] not in db]
+    new = [j for j in fetch() if j["id"] not in db and not JUNK.search(j["title"])]
     print(len(new), "new Berlin jobs")
     docs = 0
     for j in new:

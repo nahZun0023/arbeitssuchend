@@ -15,3 +15,9 @@ Goal: find Berlin jobs (English-first, German if B1-ok), score vs `cv/*.docx`, o
 
 ## Commands
 `make run` — create venv if needed, run pipeline.
+
+## Update
+- Berlin ONLY. Do not add other cities.
+- PDFs (cv/cover_letter/email) via weasyprint from markdown; CSS in `src/run.py`.
+- Dashboard = README.md, generated from PR state: open=to apply, merged=applied, closed=skipped.
+- `cv/extra.md`: user-supplied extra true facts, fed into prompts.
