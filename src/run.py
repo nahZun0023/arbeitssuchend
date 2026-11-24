@@ -46,7 +46,7 @@ def ask(model, system, user, max_tokens):
     return json.loads(re.search(r"\{.*\}", t, re.S).group(0))
 
 SCORE_SYS = ("You match a candidate CV to a job. Be OPTIMISTIC: the CV is generalist, so assume plausible adjacent "
-             "skills. Prefer English-speaking roles; German roles need <=B1/B2 German (candidate has B1). "
+             "skills. The candidate urgently needs income: be extra generous (+15) for Minijobs, part-time and entry-level admin/office/support/finance-ops roles she can plausibly do. Prefer English-speaking roles; German roles need <=B1/B2 German (candidate has B1). "
              'Reply JSON only: {"score":0-100,"english_ok":bool,"category":"1-2 words","reason":"1 sentence","gaps":["..."]}')
 DOC_SYS = ("Write a tailored application for the candidate. Be optimistic: bridge gaps using the job description and "
            "plausible adjacent skills, but NEVER invent employers, degrees, certificates, dates or numbers. "
