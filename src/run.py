@@ -96,7 +96,7 @@ def ask(_model, system, user, max_tokens):
                                     "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]})
             r.raise_for_status(); d = r.json(); t = d["choices"][0]["message"]["content"]
             u = d.get("usage", {}); TOK[0] += u.get("prompt_tokens", 0); TOK[1] += u.get("completion_tokens", 0)
-            return json.JSONDecoder().raw_decode(t[t.index("{"):])[0]
+            return json.JSONDecoder(strict=False).raw_decode(t[t.index("{"):])[0]
         except Exception as e:
             err = e; print(f"{name} failed: {str(e)[:120]}")
     raise err
