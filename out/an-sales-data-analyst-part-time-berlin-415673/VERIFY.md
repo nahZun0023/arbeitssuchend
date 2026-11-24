@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] Advanced Excel skills include lookups and pivot tables (CV says only 'Advanced Excel'; adjacent to the job requirement).
+- [ ] Data reconciliation across multiple systems (CV mentions 'monitoring and reconciliation' but not multi-system reconciliation).
+- [ ] Financial modelling as a skill (only listed as a Bachelor's focus area).
+- [ ] Team of 8–10 analysts and balancing recurring deadlines with ad hoc requests (from CV, but the 'recurring deadlines' framing is interpretation).
+- [ ] Availability for 20 hours per week (not stated in the CV or extra facts; user must confirm).
+- [ ] Interest in and willingness to learn NetSuite, Apache Superset and CRM systems (not in the CV; stated as willingness only, no experience claimed).
+- [ ] Interest in Lovehoney's sector and product range (not in the CV; general motivation statement).
+- [ ] 'Organisation' listed as 'Self-directed' for the career break (no employer named in the CV; confirm wording).
+- [ ] Strengthening Advanced Excel and SQL learning status (from CV; confirm current level before interview).
+- [ ] No sales or B2B experience is claimed; the cover letter does not state any, but the employer may ask.
