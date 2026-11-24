@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] Partnerships, fund-manager or wealth-manager experience: not in the CV. The letter describes transferable analysis and stakeholder work only, and does not claim partnership experience.
+- [ ] Pitch decks and proposals: the CV shows presenting findings to senior officers and documentation, not building pitch decks or slides. Confirm before claiming slide-building skills.
+- [ ] AI tool use: the CV does not mention AI tools. The posting asks for this, so add it to the CV only if it is true (for example, a specific tool you have used).
+- [ ] Private equity and fund management knowledge: not in the CV. The letter only says you are building knowledge of private markets. Confirm your current level.
+- [ ] Right to work in Germany: the posting says only applicants eligible to live and work in Germany can apply. The CV does not state your status, so confirm it before applying.
+- [ ] Office attendance (4 days/week in Berlin): confirm you can commit to this schedule.
+- [ ] Email recipient: the posting text provided does not include a contact address, so email_to is left empty. Use the application form or the address in the full posting.
+- [ ] Modelling skills: 'Financial Modelling' appears in the skills list because it is a named focus of the BBA. Confirm you can use it practically.
+- [ ] Career break dates and the 'Self-directed' organisation label are taken from the CV and were added to show the context of the study period. Confirm the label if you want to use a different one.
+- [ ] Client-facing 'senior stakeholder' work: the CV says 'senior-stakeholder communication'. The letter's wording on it is a reasonable reading, but confirm the scope.
