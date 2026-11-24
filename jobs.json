@@ -10155,5 +10155,2896 @@
    "Affiliate channel management and partner settlement experience",
    "Direct sales or partner-facing commercial track record"
   ]
+ },
+ "an-customer-success-manager-enterprise-berlin-377796": {
+  "id": "an-customer-success-manager-enterprise-berlin-377796",
+  "title": "Customer Success Manager – Enterprise (m/w/d)",
+  "company": "Stackfuel",
+  "url": "https://www.arbeitnow.com/jobs/companies/stackfuel/customer-success-manager-enterprise-berlin-377796",
+  "desc": null,
+  "mini": false,
+  "score": 58,
+  "reason": "Strong AML/analytics, Excel, stakeholder and client-facing skills; German B1 a limit.",
+  "english_ok": true,
+  "category": "Customer Success",
+  "gaps": [
+   "No CSM/enterprise experience",
+   "German B1 not fluent",
+   "No SaaS/HR-tech background"
+  ]
+ },
+ "an-product-operations-specialist-berlin-478416": {
+  "id": "an-product-operations-specialist-berlin-478416",
+  "title": "Product Operations Specialist (w/m/d)",
+  "company": "Flinn",
+  "url": "https://www.arbeitnow.com/jobs/companies/flinn/product-operations-specialist-berlin-478416",
+  "desc": null,
+  "mini": false,
+  "score": 58,
+  "reason": "AML screening, KYC, Excel and process ops transfer well to regulatory data curation",
+  "english_ok": true,
+  "category": "Operations",
+  "gaps": [
+   "no German regulatory data exp",
+   "no AI/automation tooling",
+   "medical device domain"
+  ]
+ },
+ "an-working-student-legal-ai-infrastructure-berlin-176466": {
+  "id": "an-working-student-legal-ai-infrastructure-berlin-176466",
+  "title": "Working Student Legal (AI Infrastructure)",
+  "company": "Lyceum",
+  "url": "https://www.arbeitnow.com/jobs/companies/lyceum/working-student-legal-ai-infrastructure-berlin-176466",
+  "desc": null,
+  "mini": false,
+  "score": 30,
+  "reason": "Compliance/AML background but not a law student; partial transferable GDPR interest",
+  "english_ok": true,
+  "category": "Legal",
+  "gaps": [
+   "No law degree/State Exam",
+   "Not IT/data-protection law student",
+   "Limited German legal practice"
+  ]
+ },
+ "an-business-development-lead-enterprise-dach-berlin-16167": {
+  "id": "an-business-development-lead-enterprise-dach-berlin-16167",
+  "title": "Business Development Lead (Enterprise DACH)",
+  "company": "Telli",
+  "url": "https://www.arbeitnow.com/jobs/companies/telli/business-development-lead-enterprise-dach-berlin-16167",
+  "desc": null,
+  "mini": false,
+  "score": 25,
+  "reason": "No enterprise sales or BDR leadership; compliance background differs",
+  "english_ok": true,
+  "category": "Sales/BizDev",
+  "gaps": [
+   "no enterprise sales experience",
+   "no BDR team leadership",
+   "no DACH sales network"
+  ]
+ },
+ "an-werkstudentin-kaufmannische-organisation-berlin-359833": {
+  "id": "an-werkstudentin-kaufmannische-organisation-berlin-359833",
+  "title": "Werkstudent*in Kaufmännische Organisation (m/w/d)",
+  "company": "Aok Connect",
+  "url": "https://www.arbeitnow.com/jobs/companies/aok-connect/werkstudentin-kaufmannische-organisation-berlin-359833",
+  "desc": null,
+  "mini": false,
+  "score": 72,
+  "reason": "Strong admin, Excel, MS Office, documentation and reporting fit for kaufmännische tasks.",
+  "english_ok": false,
+  "category": "Admin Office",
+  "gaps": [
+   "German only B1, job needs fluent",
+   "Enrolled student status unclear",
+   "No Outlook/Teams/KI experience"
+  ]
+ },
+ "an-werkstudentin-motion-design-mainz-oder-berlin-90843": {
+  "id": "an-werkstudentin-motion-design-mainz-oder-berlin-90843",
+  "title": "Werkstudent*in Motion Design (m/w/d)",
+  "company": "ZDF Digital Medienproduktion GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/zdf-digital-medienproduktion-gmbh/werkstudentin-motion-design-mainz-oder-berlin-90843",
+  "desc": null,
+  "mini": false,
+  "score": 30,
+  "reason": "No design/Adobe skills; compliance background mismatch, German B1 limits creative role",
+  "english_ok": true,
+  "category": "Motion Design",
+  "gaps": [
+   "No Adobe/After Effects",
+   "No motion design studies",
+   "German B1 below requirement"
+  ]
+ },
+ "an-managerin-strategic-projects-ai-business-development-all-genders-berlin-37202": {
+  "id": "an-managerin-strategic-projects-ai-business-development-all-genders-berlin-37202",
+  "title": "Manager:in Strategic Projects – AI & Business Development (all genders)",
+  "company": "tink GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/tink-gmbh/managerin-strategic-projects-ai-business-development-all-genders-berlin-37202",
+  "desc": null,
+  "mini": false,
+  "score": 25,
+  "reason": "Compliance analyst, lacks AI/ERP project leadership; German not C2.",
+  "english_ok": true,
+  "category": "Business Dev",
+  "gaps": [
+   "No AI project delivery",
+   "German below C2",
+   "No ERP experience"
+  ]
+ },
+ "an-senior-revenue-operations-revops-manager-berlin-467083": {
+  "id": "an-senior-revenue-operations-revops-manager-berlin-467083",
+  "title": "Senior Revenue Operations RevOps Manager (m/f/d) - Berlin",
+  "company": "7Learnings",
+  "url": "https://www.arbeitnow.com/jobs/companies/7learnings/senior-revenue-operations-revops-manager-berlin-467083",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Analytical finance background, Excel/SQL skills, but no RevOps/HubSpot experience",
+  "english_ok": true,
+  "category": "Finance Ops",
+  "gaps": [
+   "No HubSpot/RevOps experience",
+   "No revenue forecasting",
+   "No GTM tech stack"
+  ]
+ },
+ "an-senior-red-team-consultant-berlin-439898": {
+  "id": "an-senior-red-team-consultant-berlin-439898",
+  "title": "Senior Red Team Consultant (m/f/d)",
+  "company": "SR Security Research Labs - Personio",
+  "url": "https://www.arbeitnow.com/jobs/companies/sr-security-research-labs-personio/senior-red-team-consultant-berlin-439898",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "AML analyst, not red teamer; no pentesting or exploit skills",
+  "english_ok": true,
+  "category": "Security",
+  "gaps": [
+   "no penetration testing",
+   "no exploit development",
+   "no red team experience"
+  ]
+ },
+ "an-werkstudent-im-einkauf-berlin-433596": {
+  "id": "an-werkstudent-im-einkauf-berlin-433596",
+  "title": "Werkstudent (m/w/d) im Einkauf",
+  "company": "DNS:NET Internet Service GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/dnsnet-internet-service-gmbh/werkstudent-im-einkauf-berlin-433596",
+  "desc": null,
+  "mini": false,
+  "score": 68,
+  "reason": "Purchasing support role; strong Excel, contracts, B1 German, finance-ops background",
+  "english_ok": true,
+  "category": "Admin",
+  "gaps": [
+   "No SAP experience",
+   "Not currently enrolled student",
+   "B1 German below sehr gut"
+  ]
+ },
+ "an-crm-account-director-all-genders-berlin-78093": {
+  "id": "an-crm-account-director-all-genders-berlin-78093",
+  "title": "CRM Account Director (all genders)",
+  "company": "Mai Group",
+  "url": "https://www.arbeitnow.com/jobs/companies/mai-group/crm-account-director-all-genders-berlin-78093",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "AML analyst lacks CRM/agency account director experience; German B1 too weak",
+  "english_ok": true,
+  "category": "CRM Sales",
+  "gaps": [
+   "no CRM experience",
+   "no agency background",
+   "German below C1"
+  ]
+ },
+ "an-art-director-all-genders-berlin-475311": {
+  "id": "an-art-director-all-genders-berlin-475311",
+  "title": "Art Director (all genders)",
+  "company": "Mai Group",
+  "url": "https://www.arbeitnow.com/jobs/companies/mai-group/art-director-all-genders-berlin-475311",
+  "desc": null,
+  "mini": false,
+  "score": 18,
+  "reason": "No design portfolio or art direction experience; unrelated compliance background",
+  "english_ok": false,
+  "category": "Design",
+  "gaps": [
+   "No design portfolio",
+   "No Figma/UI skills",
+   "German below agency level"
+  ]
+ },
+ "an-systemadministrator-berlin-402204": {
+  "id": "an-systemadministrator-berlin-402204",
+  "title": "Systemadministrator (m/w/d)",
+  "company": "ICG - Informatics Consulting GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/icg-informatics-consulting-gmbh/systemadministrator-berlin-402204",
+  "desc": null,
+  "mini": false,
+  "score": 25,
+  "reason": "No sysadmin/network/server experience; AML/compliance background unrelated",
+  "english_ok": false,
+  "category": "IT Admin",
+  "gaps": [
+   "no system administration",
+   "no server/network config",
+   "no IT Ausbildung"
+  ]
+ },
+ "an-fachplaner-hls-berlin-143663": {
+  "id": "an-fachplaner-hls-berlin-143663",
+  "title": "Fachplaner HLS (m/w/d)",
+  "company": "kmp TGV GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/kmp-tgv-gmbh/fachplaner-hls-berlin-143663",
+  "desc": null,
+  "mini": false,
+  "score": 8,
+  "reason": "No HLS/technical building planning experience; unrelated compliance background",
+  "english_ok": false,
+  "category": "Engineering",
+  "gaps": [
+   "No HLS planning",
+   "No NOVA/HOAI",
+   "No building supervision"
+  ]
+ },
+ "an-freelance-social-media-redakteur-in-der-asthetik-gesucht-berlin-270707": {
+  "id": "an-freelance-social-media-redakteur-in-der-asthetik-gesucht-berlin-270707",
+  "title": "Freelance-Social-Media-Redakteur (m/w/d) in der Ästhetik gesucht!",
+  "company": "DOCURE Berlin",
+  "url": "https://www.arbeitnow.com/jobs/companies/docure-berlin/freelance-social-media-redakteur-in-der-asthetik-gesucht-berlin-270707",
+  "desc": null,
+  "mini": false,
+  "score": 58,
+  "reason": "Content/social skills plausible but role needs strong German copywriting",
+  "english_ok": false,
+  "category": "Social Media",
+  "gaps": [
+   "German B1 weak for copy",
+   "No social media portfolio",
+   "Medical content experience"
+  ]
+ },
+ "an-equity-partner-partner-unternehmensberatung-business-mentor-geschaftsfuhrer-berlin-123373": {
+  "id": "an-equity-partner-partner-unternehmensberatung-business-mentor-geschaftsfuhrer-berlin-123373",
+  "title": "Equity Partner/ Partner Unternehmensberatung / Business Mentor / Geschäftsführer",
+  "company": "VOVOI GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/vovoi-gmbh/equity-partner-partner-unternehmensberatung-business-mentor-geschaftsfuhrer-berlin-123373",
+  "desc": null,
+  "mini": false,
+  "score": 20,
+  "reason": "Equity partner/Geschäftsführer role needs entrepreneurial senior leadership, not her profile",
+  "english_ok": false,
+  "category": "Consulting",
+  "gaps": [
+   "no executive leadership",
+   "no consulting ownership",
+   "German B1 only"
+  ]
+ },
+ "an-geschaftsfuhrer-managing-director-partner-fur-eigene-kmu-unternehmensberatung-mentoring-berlin-340556": {
+  "id": "an-geschaftsfuhrer-managing-director-partner-fur-eigene-kmu-unternehmensberatung-mentoring-berlin-340556",
+  "title": "Geschäftsführer/Managing Director/Partner für eigene KMU-Unternehmensberatung / -Mentoring",
+  "company": "VOVOI GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/vovoi-gmbh/geschaftsfuhrer-managing-director-partner-fur-eigene-kmu-unternehmensberatung-mentoring-berlin-340556",
+  "desc": null,
+  "mini": false,
+  "score": 18,
+  "reason": "Lacks 12 years senior leadership; not owning a consultancy fit",
+  "english_ok": true,
+  "category": "Consulting",
+  "gaps": [
+   "No senior consulting experience",
+   "No business ownership",
+   "Not 12 years leadership"
+  ]
+ },
+ "an-web-analyst-tracking-expert-berlin-10121": {
+  "id": "an-web-analyst-tracking-expert-berlin-10121",
+  "title": "Web Analyst & Tracking Expert (m/w/d)",
+  "company": "anocus GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/anocus-gmbh/web-analyst-tracking-expert-berlin-10121",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Strong data/AML analysis background, but no GA4/GTM tracking experience.",
+  "english_ok": true,
+  "category": "Analysis",
+  "gaps": [
+   "No GA4/GTM experience",
+   "No Google Ads work",
+   "German B1 for client work"
+  ]
+ },
+ "an-social-strategist-berlin-107781": {
+  "id": "an-social-strategist-berlin-107781",
+  "title": "Social Strategist (m/w/d)",
+  "company": "nero",
+  "url": "https://www.arbeitnow.com/jobs/companies/nero/social-strategist-berlin-107781",
+  "desc": null,
+  "mini": false,
+  "score": 58,
+  "reason": "Creative, community-minded, social outreach pilot; adjacent and quick to learn",
+  "english_ok": true,
+  "category": "Social Media",
+  "gaps": [
+   "no social strategy experience",
+   "German B1 for German brands",
+   "no influencer coordination"
+  ]
+ },
+ "an-senior-people-specialist-hr-operations-strategy-berlin-476610": {
+  "id": "an-senior-people-specialist-hr-operations-strategy-berlin-476610",
+  "title": "Senior People Specialist (HR Operations & Strategy) (m/w/d)",
+  "company": "SPREAD GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/spread-gmbh/senior-people-specialist-hr-operations-strategy-berlin-476610",
+  "desc": null,
+  "mini": false,
+  "score": 58,
+  "reason": "Generalist AFC/ops background, SQL/Excel, B1 German; plausible HR-ops support skills",
+  "english_ok": true,
+  "category": "HR Operations",
+  "gaps": [
+   "no HR experience",
+   "no performance/comp frameworks",
+   "German B1 only"
+  ]
+ },
+ "an-senior-researcher-human-rights-and-artificial-intelligence-berlin-berlin-88580": {
+  "id": "an-senior-researcher-human-rights-and-artificial-intelligence-berlin-berlin-88580",
+  "title": "Senior Researcher, Human Rights and Artificial Intelligence",
+  "company": "humanrightswatch",
+  "url": "https://www.arbeitnow.com/jobs/companies/humanrightswatch/senior-researcher-human-rights-and-artificial-intelligence-berlin-berlin-88580",
+  "desc": null,
+  "mini": false,
+  "score": 25,
+  "reason": "Strong research/AML background but lacks AI/tech human rights expertise",
+  "english_ok": true,
+  "category": "Research",
+  "gaps": [
+   "No AI/algorithm expertise",
+   "No tech human rights track",
+   "No advocacy experience"
+  ]
+ },
+ "an-berlin-senior-fleet-machanic-83642": {
+  "id": "an-berlin-senior-fleet-machanic-83642",
+  "title": "BERLIN - Senior Fleet Machanic (m/w/d)",
+  "company": "Roadsurfer",
+  "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/berlin-senior-fleet-machanic-83642",
+  "desc": null,
+  "mini": false,
+  "score": 15,
+  "reason": "No automotive training or mechanic experience; fluent German required",
+  "english_ok": true,
+  "category": "Mechanic",
+  "gaps": [
+   "No KFZ training",
+   "Fluent German required",
+   "No vehicle repair experience"
+  ]
+ },
+ "an-berlin-caravan-servicetechniker-kfz-mechaniker-164306": {
+  "id": "an-berlin-caravan-servicetechniker-kfz-mechaniker-164306",
+  "title": "BERLIN - Caravan-Servicetechniker/ Kfz-Mechaniker (m/w/d)",
+  "company": "Roadsurfer",
+  "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/berlin-caravan-servicetechniker-kfz-mechaniker-164306",
+  "desc": null,
+  "mini": false,
+  "score": 18,
+  "reason": "Lacks KFZ mechanic training; no hands-on vehicle repair experience.",
+  "english_ok": true,
+  "category": "Technician",
+  "gaps": [
+   "No KFZ Ausbildung",
+   "No mechanic experience",
+   "No vehicle repair"
+  ]
+ },
+ "an-duales-studium-bsc-informatik-2027-berlin-66396": {
+  "id": "an-duales-studium-bsc-informatik-2027-berlin-66396",
+  "title": "Duales Studium (B.Sc.) Informatik 2027",
+  "company": "Projektron GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/projektron-gmbh/duales-studium-bsc-informatik-2027-berlin-66396",
+  "desc": null,
+  "mini": false,
+  "score": 55,
+  "reason": "Strong English, tech-curious analytical background; German B1 may limit dual study admissions.",
+  "english_ok": true,
+  "category": "Student Support",
+  "gaps": [
+   "No formal CS degree",
+   "German B1 may not suffice",
+   "Abitur requirement unclear"
+  ]
+ },
+ "an-duales-studium-bsc-wirtschaftsinformatik-2027-berlin-266603": {
+  "id": "an-duales-studium-bsc-wirtschaftsinformatik-2027-berlin-266603",
+  "title": "Duales Studium (B.Sc.) Wirtschaftsinformatik 2027",
+  "company": "Projektron GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/projektron-gmbh/duales-studium-bsc-wirtschaftsinformatik-2027-berlin-266603",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Wirtschaftsinformatik study requires IT/programming; candidate lacks but has finance/analytics",
+  "english_ok": true,
+  "category": "Support",
+  "gaps": [
+   "No programming skills",
+   "No Abitur/IT background",
+   "Study start 2027"
+  ]
+ },
+ "an-duales-studium-bachelor-of-science-bsc-informatik-2027-berlin-46539": {
+  "id": "an-duales-studium-bachelor-of-science-bsc-informatik-2027-berlin-46539",
+  "title": "Duales Studium Bachelor of Science (B.Sc.) Informatik 2027",
+  "company": "Projektron GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/projektron-gmbh/duales-studium-bachelor-of-science-bsc-informatik-2027-berlin-46539",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "AML background, not CS degree; strong analytics and B1 German",
+  "english_ok": true,
+  "category": "Dual Study",
+  "gaps": [
+   "no Informatik Abitur focus",
+   "limited programming skills",
+   "different degree field"
+  ]
+ },
+ "an-duales-studium-bachelor-of-science-bsc-wirtschaftsinformatik-2027-berlin-380745": {
+  "id": "an-duales-studium-bachelor-of-science-bsc-wirtschaftsinformatik-2027-berlin-380745",
+  "title": "Duales Studium Bachelor of Science (B.Sc.) Wirtschaftsinformatik 2027",
+  "company": "Projektron GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/projektron-gmbh/duales-studium-bachelor-of-science-bsc-wirtschaftsinformatik-2027-berlin-380745",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Business/finance background plus SQL; dual study needs Abitur match, not ideal fit",
+  "english_ok": true,
+  "category": "Teaching",
+  "gaps": [
+   "No Wirtschaftsinformatik degree path",
+   "Abitur grade not stated",
+   "German B1 below fluency"
+  ]
+ },
+ "an-it-administration-berlin-376784": {
+  "id": "an-it-administration-berlin-376784",
+  "title": "IT-Administration",
+  "company": "Projektron GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/projektron-gmbh/it-administration-berlin-376784",
+  "desc": null,
+  "mini": false,
+  "score": 45,
+  "reason": "Some IT/tech affinity, Excel, SQL basics, but no sysadmin/networking experience",
+  "english_ok": true,
+  "category": "IT Admin",
+  "gaps": [
+   "no system/network admin",
+   "no VMware/Linux servers",
+   "no Apache/DNS/DHCP"
+  ]
+ },
+ "an-it-support-technische-kundenbetreuung-berlin-391213": {
+  "id": "an-it-support-technische-kundenbetreuung-berlin-391213",
+  "title": "IT Support / Technische Kundenbetreuung",
+  "company": "Projektron GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/projektron-gmbh/it-support-technische-kundenbetreuung-berlin-391213",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Generalist tools/Excel/SQL basics but no IT degree; German needs C1 not B1",
+  "english_ok": true,
+  "category": "IT Support",
+  "gaps": [
+   "German only B1",
+   "no IT/Informatics degree",
+   "XML/2nd-level support experience thin"
+  ]
+ },
+ "an-java-entwicklung-berlin-249318": {
+  "id": "an-java-entwicklung-berlin-249318",
+  "title": "Java Entwicklung",
+  "company": "Projektron GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/projektron-gmbh/java-entwicklung-berlin-249318",
+  "desc": null,
+  "mini": false,
+  "score": 25,
+  "reason": "No Java/CS background; compliance analyst, not developer",
+  "english_ok": true,
+  "category": "Java Dev",
+  "gaps": [
+   "no Java programming",
+   "no CS/MINT degree",
+   "German below C1"
+  ]
+ },
+ "an-werkstudentenstelle-technische-kundenbetreuung-it-support-berlin-401793": {
+  "id": "an-werkstudentenstelle-technische-kundenbetreuung-it-support-berlin-401793",
+  "title": "Werkstudentenstelle - Technische Kundenbetreuung / IT Support",
+  "company": "Projektron GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/projektron-gmbh/werkstudentenstelle-technische-kundenbetreuung-it-support-berlin-401793",
+  "desc": null,
+  "mini": false,
+  "score": 72,
+  "reason": "Student support role, English ok, admin and Excel skills transferable",
+  "english_ok": true,
+  "category": "IT Support",
+  "gaps": [
+   "No IT support experience",
+   "German B1 only",
+   "XML/software setup not shown"
+  ]
+ },
+ "an-senior-it-security-consultant-penetration-tester-berlin-266769": {
+  "id": "an-senior-it-security-consultant-penetration-tester-berlin-266769",
+  "title": "Senior IT-Security Consultant / Penetration Tester (m/w/d)",
+  "company": "Yekta IT GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/yekta-it-gmbh/senior-it-security-consultant-penetration-tester-berlin-266769",
+  "desc": null,
+  "mini": false,
+  "score": 18,
+  "reason": "AML analyst, not pentester; lacks OSCP, German C1; only adjacent compliance",
+  "english_ok": true,
+  "category": "IT Security",
+  "gaps": [
+   "no pentest experience",
+   "no OSCP cert",
+   "German only B1"
+  ]
+ },
+ "an-senior-project-manager-print-digital-bewegtbild-berlin-167568": {
+  "id": "an-senior-project-manager-print-digital-bewegtbild-berlin-167568",
+  "title": "Senior Project Manager (m/w/d) / Print, Digital & Bewegtbild",
+  "company": "Wppproduction",
+  "url": "https://www.arbeitnow.com/jobs/companies/wppproduction/senior-project-manager-print-digital-bewegtbild-berlin-167568",
+  "desc": null,
+  "mini": false,
+  "score": 30,
+  "reason": "Compliance/analyst background; lacks print/digital production and client PM depth",
+  "english_ok": true,
+  "category": "Project Mgmt",
+  "gaps": [
+   "no advertising production",
+   "German below C1",
+   "no campaign management"
+  ]
+ },
+ "an-growth-marketing-manager-fur-outbound-automation-100-remote-berlin-118775": {
+  "id": "an-growth-marketing-manager-fur-outbound-automation-100-remote-berlin-118775",
+  "title": "Growth Marketing Manager (m/w/d) für Outbound & Automation",
+  "company": "Koller & Lode GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/koller-lode-gmbh/growth-marketing-manager-fur-outbound-automation-100-remote-berlin-118775",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Strong analytical/outbound-adjacent skills but no cold-email marketing experience",
+  "english_ok": true,
+  "category": "Marketing",
+  "gaps": [
+   "no cold outreach experience",
+   "no Clay/Instantly tools",
+   "German B1 for copy"
+  ]
+ },
+ "an-senior-e-commerce-d2c-manager-berlin-211423": {
+  "id": "an-senior-e-commerce-d2c-manager-berlin-211423",
+  "title": "Senior E-Commerce / D2C Manager (m/w/d)",
+  "company": "Patronus",
+  "url": "https://www.arbeitnow.com/jobs/companies/patronus/senior-e-commerce-d2c-manager-berlin-211423",
+  "desc": null,
+  "mini": false,
+  "score": 20,
+  "reason": "Strong compliance/finance analyst, but lacks D2C, marketing, team-lead experience",
+  "english_ok": true,
+  "category": "E-Commerce",
+  "gaps": [
+   "No D2C/e-commerce experience",
+   "No performance marketing",
+   "German only B1"
+  ]
+ },
+ "an-werkstudent-social-media-politische-kommunikation-berlin-262747": {
+  "id": "an-werkstudent-social-media-politische-kommunikation-berlin-262747",
+  "title": "Werkstudent (m/w/d) Social Media & Politische Kommunikation",
+  "company": "SafeDriver Group GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/safedriver-group-gmbh/werkstudent-social-media-politische-kommunikation-berlin-262747",
+  "desc": null,
+  "mini": false,
+  "score": 58,
+  "reason": "Enrolled, digital outreach content, but German fluency and social media experience limited",
+  "english_ok": true,
+  "category": "Social Media",
+  "gaps": [
+   "German B1 not fluent",
+   "limited social media portfolio",
+   "no Canva/CapCut"
+  ]
+ },
+ "gh-grover-8015491003": {
+  "id": "gh-grover-8015491003",
+  "title": "Account Executive (B2B) (m/w/x)",
+  "company": "grover",
+  "url": "https://job-boards.greenhouse.io/grover/jobs/8015491003",
+  "desc": null,
+  "mini": false,
+  "score": 58,
+  "reason": "Strong finance/compliance background, client-facing skills, fluent English; B2B sales experience limited",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "No B2B sales track record",
+   "German only B1",
+   "No outbound prospecting experience"
+  ]
+ },
+ "gh-grover-7703111003": {
+  "id": "gh-grover-7703111003",
+  "title": "Account Executive DACH (C1+ German) (m/w/x)",
+  "company": "grover",
+  "url": "https://job-boards.greenhouse.io/grover/jobs/7703111003",
+  "desc": null,
+  "mini": false,
+  "score": 30,
+  "reason": "AML background, not B2B sales; German B1 below C1 requirement",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "German C1 required",
+   "No B2B sales experience",
+   "No quota closing record"
+  ]
+ },
+ "gh-grover-8035639003": {
+  "id": "gh-grover-8035639003",
+  "title": "B2B Key Account Manager (C1+ Deutsch) (m/w/d)",
+  "company": "grover",
+  "url": "https://job-boards.greenhouse.io/grover/jobs/8035639003",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Compliance exp, not German C1 sales role; no B2B account mgmt",
+  "english_ok": true,
+  "category": "Sales Admin",
+  "gaps": [
+   "German only B1",
+   "no B2B sales",
+   "no key account mgmt"
+  ]
+ },
+ "gh-grover-8035576003": {
+  "id": "gh-grover-8035576003",
+  "title": "B2B Key Account Manager (C1+ German) (m/w/x)",
+  "company": "grover",
+  "url": "https://job-boards.greenhouse.io/grover/jobs/8035576003",
+  "desc": null,
+  "mini": false,
+  "score": 25,
+  "reason": "Strong AML/ESG ops but no B2B sales; German only B1 vs C1 required",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "German below C1",
+   "no B2B sales experience",
+   "no account management"
+  ]
+ },
+ "gh-grover-8046300003": {
+  "id": "gh-grover-8046300003",
+  "title": "B2B Underwriter (m/w/x)",
+  "company": "grover",
+  "url": "https://job-boards.greenhouse.io/grover/jobs/8046300003",
+  "desc": null,
+  "mini": false,
+  "score": 72,
+  "reason": "AFC/AML screenings, KYC, financial analysis transfer well to B2B credit risk",
+  "english_ok": true,
+  "category": "Underwriting",
+  "gaps": [
+   "no B2B credit underwriting",
+   "limited German credit rules",
+   "no bureau data experience"
+  ]
+ },
+ "gh-grover-8011281003": {
+  "id": "gh-grover-8011281003",
+  "title": "Director of Category Management (m/w/x)",
+  "company": "grover",
+  "url": "https://job-boards.greenhouse.io/grover/jobs/8011281003",
+  "desc": null,
+  "mini": false,
+  "score": 30,
+  "reason": "Strong finance/compliance, but lacks category/supplier leadership experience",
+  "english_ok": true,
+  "category": "Category Mgmt",
+  "gaps": [
+   "No category management",
+   "No supplier negotiation",
+   "Not senior leadership"
+  ]
+ },
+ "gh-grover-8034382003": {
+  "id": "gh-grover-8034382003",
+  "title": "(Sr.) Legal/Commercial Counsel (C1+ German) (m/w/x)",
+  "company": "grover",
+  "url": "https://job-boards.greenhouse.io/grover/jobs/8034382003",
+  "desc": null,
+  "mini": false,
+  "score": 18,
+  "reason": "Legal Counsel needs German C1 and law degree; candidate lacks both",
+  "english_ok": true,
+  "category": "Legal",
+  "gaps": [
+   "no law degree",
+   "German only B1",
+   "no legal practice"
+  ]
+ },
+ "gh-grover-8042949003": {
+  "id": "gh-grover-8042949003",
+  "title": "Sr. Product Manager (m/w/x)",
+  "company": "grover",
+  "url": "https://job-boards.greenhouse.io/grover/jobs/8042949003",
+  "desc": null,
+  "mini": false,
+  "score": 20,
+  "reason": "Compliance analyst lacks product management; not urgent income role match",
+  "english_ok": true,
+  "category": "Product Mgmt",
+  "gaps": [
+   "no product management experience",
+   "no tech platform ownership",
+   "career break recent"
+  ]
+ },
+ "gh-wooga-8213462": {
+  "id": "gh-wooga-8213462",
+  "title": "Marketing Data Analyst (18-month contract)",
+  "company": "wooga",
+  "url": "https://job-boards.greenhouse.io/wooga/jobs/8213462",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Strong Excel/SQL basics; no Tableau or marketing analytics experience.",
+  "english_ok": true,
+  "category": "Data Analysis",
+  "gaps": [
+   "Tableau dashboards",
+   "Marketing analytics",
+   "A/B testing"
+  ]
+ },
+ "gh-wooga-8213368": {
+  "id": "gh-wooga-8213368",
+  "title": "Senior User Acquisition Manager",
+  "company": "wooga",
+  "url": "https://job-boards.greenhouse.io/wooga/jobs/8213368",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "AML analyst lacks UA/marketing; analytical and Excel skills modestly transferable",
+  "english_ok": true,
+  "category": "Marketing",
+  "gaps": [
+   "no user acquisition experience",
+   "no paid media background",
+   "no game marketing"
+  ]
+ },
+ "gh-scout24-8211004": {
+  "id": "gh-scout24-8211004",
+  "title": "Gutachter/Zertifzierter Sachverständiger für Immobilienbewertung - Spezialimmobilien (m/w/d)",
+  "company": "scout24",
+  "url": "https://www.scout24.com/en/career/jobs/8211004?gh_jid=8211004",
+  "desc": null,
+  "mini": false,
+  "score": 18,
+  "reason": "No property valuation experience; specialized certified appraiser role, poor fit.",
+  "english_ok": true,
+  "category": "Real Estate",
+  "gaps": [
+   "No Immobilienbewertung experience",
+   "Not certified Sachverständiger",
+   "German B1 only"
+  ]
+ },
+ "gh-scout24-8395793": {
+  "id": "gh-scout24-8395793",
+  "title": "Head of Payment Solutions (d/w/m)",
+  "company": "scout24",
+  "url": "https://www.scout24.com/en/career/jobs/8395793?gh_jid=8395793",
+  "desc": null,
+  "mini": false,
+  "score": 18,
+  "reason": "AML skills strong but Head of Payments seniority and German leadership mismatch",
+  "english_ok": true,
+  "category": "Compliance",
+  "gaps": [
+   "no payments leadership",
+   "German below C1",
+   "no team management"
+  ]
+ },
+ "gh-scout24-8232600": {
+  "id": "gh-scout24-8232600",
+  "title": "(Senior) Payroll Specialist (d/w/m) - Elternzeitvertretung",
+  "company": "scout24",
+  "url": "https://www.scout24.com/en/career/jobs/8232600?gh_jid=8232600",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Finance ops background, Excel skills, but no payroll experience and B1 German",
+  "english_ok": true,
+  "category": "Payroll/Finance",
+  "gaps": [
+   "no payroll experience",
+   "German B1 only",
+   "no DATEV/SAP payroll"
+  ]
+ },
+ "gh-scout24-7390756": {
+  "id": "gh-scout24-7390756",
+  "title": "Werkstudent Auftragsbearbeitung Service Center (m/w/d)   ",
+  "company": "scout24",
+  "url": "https://www.scout24.com/en/career/jobs/7390756?gh_jid=7390756",
+  "desc": null,
+  "mini": false,
+  "score": 78,
+  "reason": "Werkstudent service/order role fits admin skills; B1 German, Berlin, Minijob-eligible",
+  "english_ok": true,
+  "category": "Office Admin",
+  "gaps": [
+   "German customer calls",
+   "order processing tools",
+   "limited German fluency"
+  ]
+ },
+ "gh-scout24-8249299": {
+  "id": "gh-scout24-8249299",
+  "title": "Werkstudent Corporate Communications (m/w/d)",
+  "company": "scout24",
+  "url": "https://www.scout24.com/en/career/jobs/8249299?gh_jid=8249299",
+  "desc": null,
+  "mini": false,
+  "score": 72,
+  "reason": "Werkstudent; strong writing, research, digital outreach skills; B1 German suffices",
+  "english_ok": true,
+  "category": "Communications",
+  "gaps": [
+   "No PR/comms experience",
+   "B1 German only",
+   "No German market comms"
+  ]
+ },
+ "gh-scout24-8276216": {
+  "id": "gh-scout24-8276216",
+  "title": "Werkstudent Gutachtenbereich (m/w/d) ",
+  "company": "scout24",
+  "url": "https://www.scout24.com/en/career/jobs/8276216?gh_jid=8276216",
+  "desc": null,
+  "mini": false,
+  "score": 72,
+  "reason": "Student admin role; strong Excel/analysis, partial German fine",
+  "english_ok": true,
+  "category": "Admin Support",
+  "gaps": [
+   "German B1 only",
+   "limited appraisal experience",
+   "commute to Bonn"
+  ]
+ },
+ "gh-scout24-8349242": {
+  "id": "gh-scout24-8349242",
+  "title": "Werkstudent Partner- und Auftragsmanagement (m/w/d)",
+  "company": "scout24",
+  "url": "https://www.scout24.com/en/career/jobs/8349242?gh_jid=8349242",
+  "desc": null,
+  "mini": false,
+  "score": 55,
+  "reason": "Admin, Excel and CRM skills fit partner management; German B1 may limit client work",
+  "english_ok": true,
+  "category": "Office Support",
+  "gaps": [
+   "No real estate valuation",
+   "German B1 only",
+   "No CRM software"
+  ]
+ },
+ "gh-scout24-8302924": {
+  "id": "gh-scout24-8302924",
+  "title": "Werkstudent Social Media (m/w/d)",
+  "company": "scout24",
+  "url": "https://www.scout24.com/en/career/jobs/8302924?gh_jid=8302924",
+  "desc": null,
+  "mini": false,
+  "score": 75,
+  "reason": "Strong social media outreach and project management, English-speaking, B1 German",
+  "english_ok": true,
+  "category": "Social Media",
+  "gaps": [
+   "German social media",
+   "Real estate knowledge",
+   "Scout24 tools"
+  ]
+ },
+ "gh-freenow-7832177": {
+  "id": "gh-freenow-7832177",
+  "title": "General Manager - Germany ",
+  "company": "freenow",
+  "url": "https://job-boards.greenhouse.io/freenow/jobs/7832177",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Strong AML/ops background but no GM leadership or P&L ownership experience",
+  "english_ok": true,
+  "category": "Operations",
+  "gaps": [
+   "No P&L ownership",
+   "No team leadership",
+   "No mobility sector"
+  ]
+ },
+ "gh-freenow-8359109": {
+  "id": "gh-freenow-8359109",
+  "title": "Partnership Manager - Autonomous Vehicle",
+  "company": "freenow",
+  "url": "https://job-boards.greenhouse.io/freenow/jobs/8359109",
+  "desc": null,
+  "mini": false,
+  "score": 32,
+  "reason": "Strong stakeholder and compliance skills, but no AV partnership or BD experience",
+  "english_ok": true,
+  "category": "Partnerships",
+  "gaps": [
+   "no AV industry experience",
+   "no partnership BD track record",
+   "no European BD network"
+  ]
+ },
+ "gh-freenow-8382343": {
+  "id": "gh-freenow-8382343",
+  "title": "Senior Program & Partnerships Manager - Autonomous Vehicle ",
+  "company": "freenow",
+  "url": "https://job-boards.greenhouse.io/freenow/jobs/8382343",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Strong ops/analytics but lacks AV partnership program experience",
+  "english_ok": true,
+  "category": "Program Mgmt",
+  "gaps": [
+   "no AV industry experience",
+   "no external partnership mgmt",
+   "German B1 limits local roles"
+  ]
+ },
+ "gh-mongodb-8147945": {
+  "id": "gh-mongodb-8147945",
+  "title": "Enterprise Account Executive, AI Natives",
+  "company": "mongodb",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8147945",
+  "desc": null,
+  "mini": false,
+  "score": 28,
+  "reason": "AML/compliance background, no enterprise sales or AI startup experience",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "no sales experience",
+   "no SaaS/tech sales",
+   "no VC network"
+  ]
+ },
+ "gh-mongodb-7219021": {
+  "id": "gh-mongodb-7219021",
+  "title": "Enterprise Account Executive, Growth",
+  "company": "mongodb",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=7219021",
+  "desc": null,
+  "mini": false,
+  "score": 25,
+  "reason": "AML analyst background, no enterprise tech sales quota experience",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "no quota-carrying sales",
+   "no SaaS closing experience",
+   "not technical sales profile"
+  ]
+ },
+ "gh-mongodb-7887608": {
+  "id": "gh-mongodb-7887608",
+  "title": "Principal Partner Specialist",
+  "company": "mongodb",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=7887608",
+  "desc": null,
+  "mini": false,
+  "score": 30,
+  "reason": "Compliance background, no partner sales or tech sales experience",
+  "english_ok": true,
+  "category": "Sales/Compliance",
+  "gaps": [
+   "No partner/channel sales",
+   "No database/tech sales",
+   "German B2+ needed"
+  ]
+ },
+ "gh-hellofresh-8204057": {
+  "id": "gh-hellofresh-8204057",
+  "title": "Senior Product Delivery Manager, Production (f/m/x)",
+  "company": "hellofresh",
+  "url": "https://careers.hellofresh.com/global/en/job/8204057?gh_jid=8204057",
+  "desc": null,
+  "mini": false,
+  "score": 32,
+  "reason": "Strong AML/ops and project skills, but lacks DC production and Lean rollout experience",
+  "english_ok": true,
+  "category": "Compliance Ops",
+  "gaps": [
+   "No warehouse production design",
+   "No Lean/DC rollout experience",
+   "Limited project management scale"
+  ]
+ },
+ "lv-spotify-93b9a474-0e4e-4214-9c9a-974496478068": {
+  "id": "lv-spotify-93b9a474-0e4e-4214-9c9a-974496478068",
+  "title": "Artist & Label Partnerships Manager - GSA (15-month fixed-term)",
+  "company": "spotify",
+  "url": "https://jobs.lever.co/spotify/93b9a474-0e4e-4214-9c9a-974496478068",
+  "desc": null,
+  "mini": false,
+  "score": 30,
+  "reason": "Compliance/admin background; partnership and music marketing experience lacking",
+  "english_ok": true,
+  "category": "Admin",
+  "gaps": [
+   "no music industry experience",
+   "no partnership management",
+   "German B1 only"
+  ]
+ },
+ "ab-getyourguide-439355c8-cd11-4a5b-87c1-ae69f05d2c38": {
+  "id": "ab-getyourguide-439355c8-cd11-4a5b-87c1-ae69f05d2c38",
+  "title": "Workplace Operations Specialist",
+  "company": "getyourguide",
+  "url": "https://jobs.ashbyhq.com/GetYourGuide/439355c8-cd11-4a5b-87c1-ae69f05d2c38",
+  "desc": null,
+  "mini": false,
+  "score": 85,
+  "reason": "Admin/Excel, help desk, vendor coordination, budgeting, English C2, service mindset fit well",
+  "english_ok": true,
+  "category": "Workplace Ops",
+  "gaps": [
+   "No facilities/vendor experience",
+   "Limited G-Suite specifics",
+   "German B1 only"
+  ]
+ },
+ "ab-getyourguide-2dced45d-40c3-454e-bb13-d368aa2b7732": {
+  "id": "ab-getyourguide-2dced45d-40c3-454e-bb13-d368aa2b7732",
+  "title": "Senior Knowledge and Process Specialist",
+  "company": "getyourguide",
+  "url": "https://jobs.ashbyhq.com/GetYourGuide/2dced45d-40c3-454e-bb13-d368aa2b7732",
+  "desc": null,
+  "mini": false,
+  "score": 72,
+  "reason": "Strong process,knowledge base,Excel,workflow improvement; AML-adjacent; seniority stretch",
+  "english_ok": true,
+  "category": "Process/Knowledge",
+  "gaps": [
+   "No Zendesk/KB platform",
+   "No AI tooling exp",
+   "Seniority gap",
+   "Limited care ops"
+  ]
+ },
+ "ab-forto-5d01ec39-43a3-4fc9-8653-575f184acaba": {
+  "id": "ab-forto-5d01ec39-43a3-4fc9-8653-575f184acaba",
+  "title": "Team Lead Group Reporting & General Ledger (f/m/d)",
+  "company": "forto",
+  "url": "https://jobs.ashbyhq.com/forto/5d01ec39-43a3-4fc9-8653-575f184acaba",
+  "desc": null,
+  "mini": false,
+  "score": 25,
+  "reason": "Strong finance/AML background but lacks IFRS/HGB group reporting leadership experience",
+  "english_ok": true,
+  "category": "Finance",
+  "gaps": [
+   "No group reporting experience",
+   "No IFRS/HGB consolidation",
+   "No team leadership in accounting"
+  ]
+ },
+ "ab-forto-2bc276e4-42d8-44db-a95a-230fc6560747": {
+  "id": "ab-forto-2bc276e4-42d8-44db-a95a-230fc6560747",
+  "title": "Sales Development Representative (f/m/d) - South & East",
+  "company": "forto",
+  "url": "https://jobs.ashbyhq.com/forto/2bc276e4-42d8-44db-a95a-230fc6560747",
+  "desc": null,
+  "mini": false,
+  "score": 45,
+  "reason": "Transferable client-facing skills but native German required",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "German only B1",
+   "No cold calling sales",
+   "No Salesforce CRM"
+  ]
+ },
+ "ab-babbel-b47063db-27c9-465c-b4d5-ed447feaf48a": {
+  "id": "ab-babbel-b47063db-27c9-465c-b4d5-ed447feaf48a",
+  "title": "Senior Product Manager - AI Content Creation (all genders)",
+  "company": "babbel",
+  "url": "https://jobs.ashbyhq.com/babbel/b47063db-27c9-465c-b4d5-ed447feaf48a",
+  "desc": null,
+  "mini": false,
+  "score": 25,
+  "reason": "Strong compliance background, no AI product management experience",
+  "english_ok": true,
+  "category": "Product Mgmt",
+  "gaps": [
+   "no product management experience",
+   "no generative AI workflows",
+   "no roadmap ownership"
+  ]
+ },
+ "ab-babbel-dd99c522-b820-4bca-a779-648138bba47d": {
+  "id": "ab-babbel-dd99c522-b820-4bca-a779-648138bba47d",
+  "title": "Head of Design, AI Builder (all genders)",
+  "company": "babbel",
+  "url": "https://jobs.ashbyhq.com/babbel/dd99c522-b820-4bca-a779-648138bba47d",
+  "desc": null,
+  "mini": false,
+  "score": 18,
+  "reason": "Strong AML/compliance background, but no product design leadership fit.",
+  "english_ok": true,
+  "category": "Compliance",
+  "gaps": [
+   "no UI/UX design",
+   "no SwiftUI/HTML prototyping",
+   "no design leadership"
+  ]
+ },
+ "ab-babbel-f74444aa-f169-4529-a4ce-8c5337eb4fe7": {
+  "id": "ab-babbel-f74444aa-f169-4529-a4ce-8c5337eb4fe7",
+  "title": "Head of Pricing & Monetization (m/f/d)",
+  "company": "babbel",
+  "url": "https://jobs.ashbyhq.com/babbel/f74444aa-f169-4529-a4ce-8c5337eb4fe7",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "Strong AML/analytics background but lacks pricing/monetization senior leadership experience",
+  "english_ok": true,
+  "category": "Finance Ops",
+  "gaps": [
+   "No pricing strategy experience",
+   "Not senior monetization lead",
+   "No subscription SaaS pricing"
+  ]
+ },
+ "ab-enpal-83a76458-4dfb-4db5-b1ec-270697a3aaad": {
+  "id": "ab-enpal-83a76458-4dfb-4db5-b1ec-270697a3aaad",
+  "title": "Mobiler Ausbilder für Wärmepumpen (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/83a76458-4dfb-4db5-b1ec-270697a3aaad",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "No SHK trade qualification or heat pump training background",
+  "english_ok": true,
+  "category": "Training",
+  "gaps": [
+   "No SHK Ausbildung",
+   "No Wärmepumpen experience",
+   "No Class B licence stated"
+  ]
+ },
+ "ab-enpal-97e3ab00-c222-4e0b-aed7-0a13170a6607": {
+  "id": "ab-enpal-97e3ab00-c222-4e0b-aed7-0a13170a6607",
+  "title": "Sales Manager (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/97e3ab00-c222-4e0b-aed7-0a13170a6607",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Compliance analyst, not sales; German B1 short of fluent requirement",
+  "english_ok": false,
+  "category": "Sales",
+  "gaps": [
+   "No sales/closing experience",
+   "German only B1",
+   "No CRM/phone sales"
+  ]
+ },
+ "ab-enpal-957f224f-cef5-48cd-887c-0e2d2d822435": {
+  "id": "ab-enpal-957f224f-cef5-48cd-887c-0e2d2d822435",
+  "title": "Inhouse Consulting Internship (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/957f224f-cef5-48cd-887c-0e2d2d822435",
+  "desc": null,
+  "mini": false,
+  "score": 55,
+  "reason": "Analytical Excel, finance and project experience fit consulting intern; German B1 below fluent need",
+  "english_ok": true,
+  "category": "Consulting",
+  "gaps": [
+   "German needs fluency",
+   "Must be enrolled student",
+   "No consulting experience"
+  ]
+ },
+ "ab-enpal-3c14f911-928c-4715-83c5-928534c0fcd9": {
+  "id": "ab-enpal-3c14f911-928c-4715-83c5-928534c0fcd9",
+  "title": "Sales Manager (w/m/d) Wärmepumpe",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/3c14f911-928c-4715-83c5-928534c0fcd9",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Has finance/analysis background but no direct sales experience",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "no proven sales record",
+   "German B1 for client calls",
+   "no heat pump or energy background"
+  ]
+ },
+ "ab-enpal-26dd9ac1-c79a-4179-abb1-18694453ccb4": {
+  "id": "ab-enpal-26dd9ac1-c79a-4179-abb1-18694453ccb4",
+  "title": "Strategic Projects Internship (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/26dd9ac1-c79a-4179-abb1-18694453ccb4",
+  "desc": null,
+  "mini": false,
+  "score": 72,
+  "reason": "Analytical, Excel-strong, strategy-ready; German B1 may suit supportive intern role",
+  "english_ok": true,
+  "category": "Internship",
+  "gaps": [
+   "German not fluent (B1)",
+   "No Go-to-Market experience",
+   "Solar/energy sector new"
+  ]
+ },
+ "ab-enpal-76c3ebdd-3ae0-43c9-a96b-ecb647c2fa23": {
+  "id": "ab-enpal-76c3ebdd-3ae0-43c9-a96b-ecb647c2fa23",
+  "title": "Partner Manager (m/w/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/76c3ebdd-3ae0-43c9-a96b-ecb647c2fa23",
+  "desc": null,
+  "mini": false,
+  "score": 58,
+  "reason": "Analytical finance/KYC skills fit partner ops; German B1 limits sales role",
+  "english_ok": false,
+  "category": "Partner Mgmt",
+  "gaps": [
+   "No partner/sales experience",
+   "German B1 below fluent",
+   "No installer/B2B growth"
+  ]
+ },
+ "ab-enpal-b9eefbe6-8dc0-42de-8a93-c16f0e9040e8": {
+  "id": "ab-enpal-b9eefbe6-8dc0-42de-8a93-c16f0e9040e8",
+  "title": "Elektriker:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/b9eefbe6-8dc0-42de-8a93-c16f0e9040e8",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "No electrician training; compliance/finance background mismatches skilled trade",
+  "english_ok": true,
+  "category": "Electrical",
+  "gaps": [
+   "no electrician qualification",
+   "no PV experience",
+   "no driver's license B stated"
+  ]
+ },
+ "ab-enpal-cbcd1fa5-d2ea-4e84-bec1-e76f9eef7a2e": {
+  "id": "ab-enpal-cbcd1fa5-d2ea-4e84-bec1-e76f9eef7a2e",
+  "title": "Praktikant:in (w/m/d) - für Integration und Deutschsprachlehre",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/cbcd1fa5-d2ea-4e84-bec1-e76f9eef7a2e",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "No Spanish B2 or DaF teaching; B1 German limits language training role",
+  "english_ok": true,
+  "category": "Teaching",
+  "gaps": [
+   "No Spanish B2",
+   "No DaF teaching experience",
+   "German only B1"
+  ]
+ },
+ "ab-enpal-d50ad31b-b5b8-458b-90ff-5f8b5c7760e3": {
+  "id": "ab-enpal-d50ad31b-b5b8-458b-90ff-5f8b5c7760e3",
+  "title": "Business Operation Manager:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/d50ad31b-b5b8-458b-90ff-5f8b5c7760e3",
+  "desc": null,
+  "mini": false,
+  "score": 58,
+  "reason": "Strong process/analytics and finance-ops background; German B1 may suffice for ops coordination",
+  "english_ok": true,
+  "category": "Operations",
+  "gaps": [
+   "limited SQL/Power BI",
+   "no German ops experience",
+   "no energy sector"
+  ]
+ },
+ "ab-enpal-01d697a0-6c0c-4e2e-8bd1-296c71e4494a": {
+  "id": "ab-enpal-01d697a0-6c0c-4e2e-8bd1-296c71e4494a",
+  "title": "Growth Intern (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/01d697a0-6c0c-4e2e-8bd1-296c71e4494a",
+  "desc": null,
+  "mini": false,
+  "score": 72,
+  "reason": "Business/finance background fits growth intern; German B1 borderline but English C2 strong",
+  "english_ok": true,
+  "category": "Internship",
+  "gaps": [
+   "German fluency required",
+   "no growth/marketing exp",
+   "venture dev unfamiliar"
+  ]
+ },
+ "ab-enpal-b75bf6b5-f1af-4a3c-9ead-33e9ab819b85": {
+  "id": "ab-enpal-b75bf6b5-f1af-4a3c-9ead-33e9ab819b85",
+  "title": "Business Operations Internship (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/b75bf6b5-f1af-4a3c-9ead-33e9ab819b85",
+  "desc": null,
+  "mini": false,
+  "score": 72,
+  "reason": "Process optimization, analytics, Excel fit; B1 German borderline; internship suits upskilling.",
+  "english_ok": true,
+  "category": "Operations Intern",
+  "gaps": [
+   "German B1 not fluent",
+   "Not enrolled student",
+   "No solar/energy background"
+  ]
+ },
+ "ab-enpal-582558e4-d040-4d0a-9a7b-a3095667b087": {
+  "id": "ab-enpal-582558e4-d040-4d0a-9a7b-a3095667b087",
+  "title": "Head of SEO (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/582558e4-d040-4d0a-9a7b-a3095667b087",
+  "desc": null,
+  "mini": false,
+  "score": 15,
+  "reason": "No SEO or team leadership; only transferable analytics and Excel.",
+  "english_ok": true,
+  "category": "SEO Marketing",
+  "gaps": [
+   "no SEO experience",
+   "no team leadership",
+   "German below C1"
+  ]
+ },
+ "ab-enpal-0eb6d07d-31da-4c3d-bf8f-91d661d65b28": {
+  "id": "ab-enpal-0eb6d07d-31da-4c3d-bf8f-91d661d65b28",
+  "title": "SEO & GEO Lead (w/m/d) ",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/0eb6d07d-31da-4c3d-bf8f-91d661d65b28",
+  "desc": null,
+  "mini": false,
+  "score": 18,
+  "reason": "AML analyst, no SEO or marketing leadership; only adjacent research skills",
+  "english_ok": true,
+  "category": "SEO",
+  "gaps": [
+   "no SEO experience",
+   "no team leadership",
+   "German B1 vs fluent"
+  ]
+ },
+ "ab-enpal-c748fc80-30c4-4cdc-903f-1140edda408b": {
+  "id": "ab-enpal-c748fc80-30c4-4cdc-903f-1140edda408b",
+  "title": "Montageprüfer:in (w/m/d) für den Großraum Berlin",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/c748fc80-30c4-4cdc-903f-1140edda408b",
+  "desc": null,
+  "mini": false,
+  "score": 38,
+  "reason": "Generalist fit weak; German B1 limits customer-facing technical role.",
+  "english_ok": false,
+  "category": "Field Inspection",
+  "gaps": [
+   "No EU driving licence",
+   "German B1 not fluent",
+   "No solar/technical experience"
+  ]
+ },
+ "ab-enpal-d53d9f32-ba52-4bcd-8bb1-65501dcaf41d": {
+  "id": "ab-enpal-d53d9f32-ba52-4bcd-8bb1-65501dcaf41d",
+  "title": "Kundenbetreuer:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/d53d9f32-ba52-4bcd-8bb1-65501dcaf41d",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Strong client-facing experience but German C1 required vs B1",
+  "english_ok": false,
+  "category": "Customer Service",
+  "gaps": [
+   "German B1 not C1",
+   "limited phone customer support",
+   "no energy sector experience"
+  ]
+ },
+ "ab-enpal-f19492f3-eb9a-418c-b67c-fd73a8340759": {
+  "id": "ab-enpal-f19492f3-eb9a-418c-b67c-fd73a8340759",
+  "title": "Projektingenieur:in Energiespeicher (BESS) (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/f19492f3-eb9a-418c-b67c-fd73a8340759",
+  "desc": null,
+  "mini": false,
+  "score": 20,
+  "reason": "No electrical/power engineering background; energy storage role mismatched",
+  "english_ok": true,
+  "category": "Engineering",
+  "gaps": [
+   "no electrical engineering degree",
+   "no BESS experience",
+   "no grid integration skills"
+  ]
+ },
+ "ab-enpal-c71751f7-1807-40ba-a12b-7d85e29d806c": {
+  "id": "ab-enpal-c71751f7-1807-40ba-a12b-7d85e29d806c",
+  "title": "Ausbilder:in für Elektriker:innen (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/c71751f7-1807-40ba-a12b-7d85e29d806c",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "Trainer role needs electrician qualification and German; not matched",
+  "english_ok": false,
+  "category": "Teaching",
+  "gaps": [
+   "No electrician training",
+   "No PV/heat pump experience",
+   "German below fluent"
+  ]
+ },
+ "ab-enpal-daaf830c-3b4a-4efa-8079-16c7922df61c": {
+  "id": "ab-enpal-daaf830c-3b4a-4efa-8079-16c7922df61c",
+  "title": "Key Account Manager - B2B (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/daaf830c-3b4a-4efa-8079-16c7922df61c",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "No B2B sales/Key Account experience; German B1 below fluent client negotiation",
+  "english_ok": false,
+  "category": "B2B Sales",
+  "gaps": [
+   "No B2B sales track record",
+   "German B1 not negotiation-level",
+   "No CRM/solar sector experience"
+  ]
+ },
+ "ab-enpal-856e9499-8434-4de0-96e5-a40c0d2716b7": {
+  "id": "ab-enpal-856e9499-8434-4de0-96e5-a40c0d2716b7",
+  "title": "B2B Sales Manager (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/856e9499-8434-4de0-96e5-a40c0d2716b7",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Strong finance/compliance background but lacks German B2B sales and language",
+  "english_ok": false,
+  "category": "B2B Sales",
+  "gaps": [
+   "no B2B sales experience",
+   "German B1 insufficient",
+   "no PV/electrical knowledge"
+  ]
+ },
+ "ab-enpal-4f6dbc90-16d7-450a-aebd-0662b46b1b30": {
+  "id": "ab-enpal-4f6dbc90-16d7-450a-aebd-0662b46b1b30",
+  "title": "Principal Venture Development – Sales Innovation (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/4f6dbc90-16d7-450a-aebd-0662b46b1b30",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "Strong AML/compliance analyst, lacks venture/sales channel-building experience",
+  "english_ok": true,
+  "category": "Venture Dev",
+  "gaps": [
+   "no sales venture experience",
+   "not strategy consulting",
+   "no channel building"
+  ]
+ },
+ "ab-enpal-025a05a6-5b6b-45a4-aa46-59d00b5b2c68": {
+  "id": "ab-enpal-025a05a6-5b6b-45a4-aa46-59d00b5b2c68",
+  "title": "Bauleiter:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/025a05a6-5b6b-45a4-aa46-59d00b5b2c68",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Ops and compliance experience but no site leadership, German B1 too low for Bauleiter",
+  "english_ok": false,
+  "category": "Construction",
+  "gaps": [
+   "No Bauleitung experience",
+   "German below required",
+   "No PV/construction background"
+  ]
+ },
+ "ab-enpal-cf91fb6d-6684-4e38-ac0e-b17233d97347": {
+  "id": "ab-enpal-cf91fb6d-6684-4e38-ac0e-b17233d97347",
+  "title": "Partner Sales Manager (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/cf91fb6d-6684-4e38-ac0e-b17233d97347",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Compliance/finance background, not partner sales; German B1 weak for role",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "No sales partner experience",
+   "German B1 too low",
+   "No PV/energy sector"
+  ]
+ },
+ "ab-enpal-4d2b140e-a564-45b5-af1e-a758d678620c": {
+  "id": "ab-enpal-4d2b140e-a564-45b5-af1e-a758d678620c",
+  "title": "AC Ausbilder:in (w/m/d) für die Akademie",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/4d2b140e-a564-45b5-af1e-a758d678620c",
+  "desc": null,
+  "mini": false,
+  "score": 30,
+  "reason": "Trainer role but lacks electrician background and German fluency",
+  "english_ok": false,
+  "category": "Training",
+  "gaps": [
+   "no electrician qualification",
+   "no PV/heat pump experience",
+   "German only B1"
+  ]
+ },
+ "ab-enpal-08eb8f44-a27c-4297-8bd5-c899c3d7984f": {
+  "id": "ab-enpal-08eb8f44-a27c-4297-8bd5-c899c3d7984f",
+  "title": "Inside Sales Manager (w/m/d) ",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/08eb8f44-a27c-4297-8bd5-c899c3d7984f",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Strong finance but sales role needs excellent German, only B1",
+  "english_ok": false,
+  "category": "Sales",
+  "gaps": [
+   "German C-level required",
+   "no direct sales experience",
+   "B1 not fluent German"
+  ]
+ },
+ "ab-enpal-0670c386-b631-4969-88d0-31d487338763": {
+  "id": "ab-enpal-0670c386-b631-4969-88d0-31d487338763",
+  "title": "Technical SEO Lead (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/0670c386-b631-4969-88d0-31d487338763",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "Strong AML analyst, no SEO or leadership experience; German B1 limits role",
+  "english_ok": true,
+  "category": "SEO",
+  "gaps": [
+   "no SEO experience",
+   "no team leadership",
+   "German below C1"
+  ]
+ },
+ "ab-enpal-0250cce8-3f82-4ab5-bf61-46765581f78c": {
+  "id": "ab-enpal-0250cce8-3f82-4ab5-bf61-46765581f78c",
+  "title": "Operations Manager:in Baustellen (m/w/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/0250cce8-3f82-4ab5-bf61-46765581f78c",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Has ops/finance and process skills, but lacks construction-site leadership and B2+ German.",
+  "english_ok": true,
+  "category": "Operations",
+  "gaps": [
+   "No Baustelle experience",
+   "German only B1",
+   "No team leadership on sites"
+  ]
+ },
+ "ab-enpal-eaafccd3-2136-4d6b-af5d-9c21bb0b1902": {
+  "id": "ab-enpal-eaafccd3-2136-4d6b-af5d-9c21bb0b1902",
+  "title": "(Senior) Communications Manager:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/eaafccd3-2136-4d6b-af5d-9c21bb0b1902",
+  "desc": null,
+  "mini": false,
+  "score": 32,
+  "reason": "Compliance/analyst background; no comms or PR experience, German only B1",
+  "english_ok": true,
+  "category": "Comms",
+  "gaps": [
+   "No comms/PR experience",
+   "German below C1",
+   "No tech product comms"
+  ]
+ },
+ "ab-enpal-de38af5e-38e2-45e3-ae91-96c4828424c7": {
+  "id": "ab-enpal-de38af5e-38e2-45e3-ae91-96c4828424c7",
+  "title": "Accounting & Reporting Manager (f/m/x)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/de38af5e-38e2-45e3-ae91-96c4828424c7",
+  "desc": null,
+  "mini": false,
+  "score": 40,
+  "reason": "Finance background but lacks HGB/IFRS accounting manager depth",
+  "english_ok": true,
+  "category": "Finance Ops",
+  "gaps": [
+   "No HGB/IFRS closing",
+   "No audit coordination",
+   "Not accounting manager level"
+  ]
+ },
+ "ab-enpal-f744989a-e9a5-4484-ae53-faf6d343d757": {
+  "id": "ab-enpal-f744989a-e9a5-4484-ae53-faf6d343d757",
+  "title": "Business Operations & Growth Manager (m/w/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/f744989a-e9a5-4484-ae53-faf6d343d757",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Transferable AML ops, KPI tracking, Excel and stakeholder skills; German likely below fluent requirement",
+  "english_ok": true,
+  "category": "Operations",
+  "gaps": [
+   "German B1 not fluent",
+   "No venture sales experience",
+   "Limited external partner management"
+  ]
+ },
+ "ab-enpal-b8f180ba-4429-49e6-866d-59e4379dfda4": {
+  "id": "ab-enpal-b8f180ba-4429-49e6-866d-59e4379dfda4",
+  "title": "Werkstudent:in Customer Success Manager:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/b8f180ba-4429-49e6-866d-59e4379dfda4",
+  "desc": null,
+  "mini": false,
+  "score": 45,
+  "reason": "Werkstudent customer success; German C1 required, candidate B1 with service potential",
+  "english_ok": false,
+  "category": "Customer Service",
+  "gaps": [
+   "German C1 required",
+   "Student enrollment unclear",
+   "Limited phone service experience"
+  ]
+ },
+ "ab-enpal-17d79dfa-552e-4e0b-9843-184c540073e0": {
+  "id": "ab-enpal-17d79dfa-552e-4e0b-9843-184c540073e0",
+  "title": "Go-to-Market Manager:in – Commercial Energy Solutions (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/17d79dfa-552e-4e0b-9843-184c540073e0",
+  "desc": null,
+  "mini": false,
+  "score": 38,
+  "reason": "B2B sales gap but finance/compliance analytical skills transferable to commercial role",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "No B2B sales experience",
+   "German only B1 needed higher",
+   "No energy sector background"
+  ]
+ },
+ "ab-enpal-d3eecfa2-e0c5-4637-a65d-60c18a7ff27e": {
+  "id": "ab-enpal-d3eecfa2-e0c5-4637-a65d-60c18a7ff27e",
+  "title": "(Junior) Litigation Manager:in (w/m/d) ",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/d3eecfa2-e0c5-4637-a65d-60c18a7ff27e",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Compliance/AML background, German B1 but role needs C-level German",
+  "english_ok": true,
+  "category": "Legal/Admin",
+  "gaps": [
+   "C-level German required",
+   "No litigation experience",
+   "No German law degree"
+  ]
+ },
+ "ab-enpal-39f5bf3d-25c9-4a16-a0f0-00ded93339ec": {
+  "id": "ab-enpal-39f5bf3d-25c9-4a16-a0f0-00ded93339ec",
+  "title": "Analyst New Venture Strategy  (w/m/d) ",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/39f5bf3d-25c9-4a16-a0f0-00ded93339ec",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Analytical finance background fits growth analytics, but lacks marketing/German fluency",
+  "english_ok": true,
+  "category": "Strategy",
+  "gaps": [
+   "no growth/marketing experience",
+   "German B1 only",
+   "top-tier school unclear"
+  ]
+ },
+ "ab-enpal-8559f379-de35-4388-8bfc-c52653ddd93b": {
+  "id": "ab-enpal-8559f379-de35-4388-8bfc-c52653ddd93b",
+  "title": "Principal Venture Development Manager (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/8559f379-de35-4388-8bfc-c52653ddd93b",
+  "desc": null,
+  "mini": false,
+  "score": 18,
+  "reason": "Senior ops leadership role; candidate lacks field ops and team leadership",
+  "english_ok": true,
+  "category": "Operations",
+  "gaps": [
+   "No field service ops",
+   "No team leadership",
+   "German B1 below native"
+  ]
+ },
+ "ab-enpal-a79f7b9a-abd3-4d52-95bb-3ec3441df743": {
+  "id": "ab-enpal-a79f7b9a-abd3-4d52-95bb-3ec3441df743",
+  "title": "Elektriker:in für Klimaanlagen (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/a79f7b9a-abd3-4d52-95bb-3ec3441df743",
+  "desc": null,
+  "mini": false,
+  "score": 15,
+  "reason": "Requires hands-on AC installation experience, which candidate lacks",
+  "english_ok": false,
+  "category": "HVAC Technician",
+  "gaps": [
+   "No AC installation experience",
+   "No Kälteschein certification",
+   "German role needs B2+"
+  ]
+ },
+ "ab-enpal-a6fa38e8-dc5f-4509-a57a-9b18144303ca": {
+  "id": "ab-enpal-a6fa38e8-dc5f-4509-a57a-9b18144303ca",
+  "title": "Mechatroniker:in für Kälte- und Klimatechnik (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/a6fa38e8-dc5f-4509-a57a-9b18144303ca",
+  "desc": null,
+  "mini": false,
+  "score": 15,
+  "reason": "No refrigeration or HVAC installation experience; compliance background unrelated",
+  "english_ok": false,
+  "category": "HVAC Technician",
+  "gaps": [
+   "No HVAC installation experience",
+   "No Kälteschein certification",
+   "Requires German-driving travel role"
+  ]
+ },
+ "ab-enpal-e02bb57f-8882-42b0-aea9-9c36d1f765df": {
+  "id": "ab-enpal-e02bb57f-8882-42b0-aea9-9c36d1f765df",
+  "title": "Project Manager:in - Marktpartner (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/e02bb57f-8882-42b0-aea9-9c36d1f765df",
+  "desc": null,
+  "mini": false,
+  "score": 25,
+  "reason": "Strong PM/account skills but German C2 required; B1 insufficient",
+  "english_ok": true,
+  "category": "Project Mgmt",
+  "gaps": [
+   "German C2 needed",
+   "no energy sector exp",
+   "no Smart Metering exp"
+  ]
+ },
+ "ab-enpal-25036f67-59ea-45cd-ba15-db7eed3c9df1": {
+  "id": "ab-enpal-25036f67-59ea-45cd-ba15-db7eed3c9df1",
+  "title": "Senior SEA Manager:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/25036f67-59ea-45cd-ba15-db7eed3c9df1",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "No paid-search/SEA experience; analytical, compliance background only",
+  "english_ok": true,
+  "category": "Marketing/SEA",
+  "gaps": [
+   "No Google Ads/SEA experience",
+   "No campaign budget ownership",
+   "German B1 for client work"
+  ]
+ },
+ "ab-enpal-a76f6683-3718-4473-81f1-85efa0175fdb": {
+  "id": "ab-enpal-a76f6683-3718-4473-81f1-85efa0175fdb",
+  "title": "Senior Growth Development Manager:in (w/m/d) ",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/a76f6683-3718-4473-81f1-85efa0175fdb",
+  "desc": null,
+  "mini": false,
+  "score": 38,
+  "reason": "Analytical finance ops background, no marketing/growth or top-tier school fit.",
+  "english_ok": true,
+  "category": "Growth Marketing",
+  "gaps": [
+   "No performance marketing",
+   "No growth experience",
+   "German B1 only"
+  ]
+ },
+ "ab-enpal-3ff3820b-f049-4784-a855-a38f6928e48d": {
+  "id": "ab-enpal-3ff3820b-f049-4784-a855-a38f6928e48d",
+  "title": "Web Analytics & Marketing Technology Lead (w/m/d) ",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/3ff3820b-f049-4784-a855-a38f6928e48d",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Strong Excel/SQL base but lacks web analytics/tracking tool experience",
+  "english_ok": true,
+  "category": "Analytics",
+  "gaps": [
+   "no GA4/GTM",
+   "no CRM tooling",
+   "limited German"
+  ]
+ },
+ "ab-enpal-3ac89b12-b6d8-4c81-940a-90ae03cc8788": {
+  "id": "ab-enpal-3ac89b12-b6d8-4c81-940a-90ae03cc8788",
+  "title": "(Junior) Litigation Counsel (w/m/d) ",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/3ac89b12-b6d8-4c81-940a-90ae03cc8788",
+  "desc": null,
+  "mini": false,
+  "score": 15,
+  "reason": "No law degree; requires 1st State Exam; German C1/C2 needed",
+  "english_ok": true,
+  "category": "Legal",
+  "gaps": [
+   "no law degree",
+   "no Staatsexamen",
+   "German only B1"
+  ]
+ },
+ "ab-enpal-c102d7be-f24e-4582-99d9-97eedcd6d3bd": {
+  "id": "ab-enpal-c102d7be-f24e-4582-99d9-97eedcd6d3bd",
+  "title": "Team Lead Sales - New Venture (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/c102d7be-f24e-4582-99d9-97eedcd6d3bd",
+  "desc": null,
+  "mini": false,
+  "score": 25,
+  "reason": "AML analyst, no sales leadership or German sales experience for greenfield team",
+  "english_ok": true,
+  "category": "Sales Leadership",
+  "gaps": [
+   "no sales leadership",
+   "no team scaling",
+   "German B1 insufficient"
+  ]
+ },
+ "ab-enpal-267b03bb-c20e-4066-b34a-95c66284fc5d": {
+  "id": "ab-enpal-267b03bb-c20e-4066-b34a-95c66284fc5d",
+  "title": "Sales Manager (w/m/d) ",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/267b03bb-c20e-4066-b34a-95c66284fc5d",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Strong compliance/analytical base but lacks German B2C sales; German B1 too low",
+  "english_ok": false,
+  "category": "Sales",
+  "gaps": [
+   "No B2C sales experience",
+   "German below native/B2",
+   "No CRM/closing track record"
+  ]
+ },
+ "ab-enpal-8d052056-d3c0-4f97-a6d4-a90c335761d9": {
+  "id": "ab-enpal-8d052056-d3c0-4f97-a6d4-a90c335761d9",
+  "title": "Legal Counsel - Commercial Law & Contracts (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/8d052056-d3c0-4f97-a6d4-a90c335761d9",
+  "desc": null,
+  "mini": false,
+  "score": 12,
+  "reason": "Not a lawyer; compliance background adjacent but lacks law exams",
+  "english_ok": true,
+  "category": "Legal",
+  "gaps": [
+   "no German law degree",
+   "no Staatsexamina",
+   "no contract law practice"
+  ]
+ },
+ "ab-enpal-0d3b806b-258e-42fc-baaa-985e3537f5ce": {
+  "id": "ab-enpal-0d3b806b-258e-42fc-baaa-985e3537f5ce",
+  "title": "Quality Control Manager:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/0d3b806b-258e-42fc-baaa-985e3537f5ce",
+  "desc": null,
+  "mini": false,
+  "score": 25,
+  "reason": "Lacks electrical training; German C1/C2 required, she has B1",
+  "english_ok": false,
+  "category": "QC Manager",
+  "gaps": [
+   "no electrician qualification",
+   "German C1/C2 needed",
+   "no Zählerschrank experience"
+  ]
+ },
+ "ab-enpal-d17ee397-1ef1-40a2-806c-0001c1e33657": {
+  "id": "ab-enpal-d17ee397-1ef1-40a2-806c-0001c1e33657",
+  "title": "Operations Manager:in - Marktpartnerkommunikation (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/d17ee397-1ef1-40a2-806c-0001c1e33657",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Relevant ops/compliance/stakeholder skills but role needs strong German",
+  "english_ok": false,
+  "category": "Operations",
+  "gaps": [
+   "German likely below C1",
+   "No energy market experience",
+   "Customer-facing German communication"
+  ]
+ },
+ "ab-enpal-4171bf01-44c5-4272-a209-7bfe6a966d52": {
+  "id": "ab-enpal-4171bf01-44c5-4272-a209-7bfe6a966d52",
+  "title": "Teamleiter Sales - Klima (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/4171bf01-44c5-4272-a209-7bfe6a966d52",
+  "desc": null,
+  "mini": false,
+  "score": 25,
+  "reason": "Compliance background, no HVAC sales leadership or team-building experience",
+  "english_ok": true,
+  "category": "Sales Leadership",
+  "gaps": [
+   "no sales leadership",
+   "no team scaling",
+   "German B1 only"
+  ]
+ },
+ "ab-enpal-5e284def-06e3-4344-9e19-2e62247fcd4d": {
+  "id": "ab-enpal-5e284def-06e3-4344-9e19-2e62247fcd4d",
+  "title": "Projektleiter Klimaanlagen / Kältetechnik (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/5e284def-06e3-4344-9e19-2e62247fcd4d",
+  "desc": null,
+  "mini": false,
+  "score": 18,
+  "reason": "No HVAC/refrigeration or SHK trade experience; compliance background mismatched",
+  "english_ok": true,
+  "category": "HVAC",
+  "gaps": [
+   "no HVAC training",
+   "no SHK qualification",
+   "no site experience"
+  ]
+ },
+ "ab-enpal-e05ae834-0479-4f2a-bf22-58bfa550bdad": {
+  "id": "ab-enpal-e05ae834-0479-4f2a-bf22-58bfa550bdad",
+  "title": "Growth Development Manager (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/e05ae834-0479-4f2a-bf22-58bfa550bdad",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Analytical finance ops and project lead, but no growth/sales track record",
+  "english_ok": true,
+  "category": "Growth/Operations",
+  "gaps": [
+   "No offline growth experience",
+   "Limited German B1",
+   "No startup/consulting role"
+  ]
+ },
+ "ab-enpal-f2defc7b-21a1-4454-97cc-cb15903112a0": {
+  "id": "ab-enpal-f2defc7b-21a1-4454-97cc-cb15903112a0",
+  "title": "Analyst CGO Office  (w/m/d) ",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/f2defc7b-21a1-4454-97cc-cb15903112a0",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Analytical finance/compliance background, not growth marketing; no GTM experience",
+  "english_ok": true,
+  "category": "Growth",
+  "gaps": [
+   "no growth marketing",
+   "no GTM strategy",
+   "German B1 only"
+  ]
+ },
+ "ab-enpal-bbb30554-5b5d-49c3-8f03-63d3183e33a5": {
+  "id": "ab-enpal-bbb30554-5b5d-49c3-8f03-63d3183e33a5",
+  "title": "Paid Social & Growth Development Manager:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/bbb30554-5b5d-49c3-8f03-63d3183e33a5",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Analytical finance-ops skills but no paid search/SEA experience; German B1 limits senior marketing",
+  "english_ok": true,
+  "category": "Marketing",
+  "gaps": [
+   "No Google Ads/SEA experience",
+   "No paid social experience",
+   "German B1 below role level"
+  ]
+ },
+ "ab-enpal-4f6520a0-a016-4665-8be1-a521e0d8fbd1": {
+  "id": "ab-enpal-4f6520a0-a016-4665-8be1-a521e0d8fbd1",
+  "title": "Principal Venture Development – Sales & New Channels (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/4f6520a0-a016-4665-8be1-a521e0d8fbd1",
+  "desc": null,
+  "mini": false,
+  "score": 25,
+  "reason": "Strong finance ops but lacks venture dev/sales experience for this senior role",
+  "english_ok": true,
+  "category": "Sales Strategy",
+  "gaps": [
+   "no venture development",
+   "no sales channel building",
+   "limited German"
+  ]
+ },
+ "ab-enpal-35ff0a1a-3fd4-419b-bf42-8b53f7079247": {
+  "id": "ab-enpal-35ff0a1a-3fd4-419b-bf42-8b53f7079247",
+  "title": "Senior Associate - Go-to-Market Dämmung (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/35ff0a1a-3fd4-419b-bf42-8b53f7079247",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Strong analytical/process skills; lacks German GTM/Dämmung and venture experience",
+  "english_ok": true,
+  "category": "Business Dev",
+  "gaps": [
+   "No venture dev exp",
+   "German B1 only",
+   "No construction/GTM"
+  ]
+ },
+ "ab-enpal-357cb083-1697-476e-9e6b-2c821df0d7cf": {
+  "id": "ab-enpal-357cb083-1697-476e-9e6b-2c821df0d7cf",
+  "title": "SEA Marketing Manager:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/357cb083-1697-476e-9e6b-2c821df0d7cf",
+  "desc": null,
+  "mini": false,
+  "score": 28,
+  "reason": "No SEA/Google Ads experience; analytics and reporting transferable",
+  "english_ok": true,
+  "category": "Marketing",
+  "gaps": [
+   "No Google Ads/SEA experience",
+   "No paid marketing campaigns",
+   "German B1 below fluent"
+  ]
+ },
+ "ab-enpal-beac5649-9885-493b-8816-0e02c6332b9d": {
+  "id": "ab-enpal-beac5649-9885-493b-8816-0e02c6332b9d",
+  "title": "Paid Search Manager:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/beac5649-9885-493b-8816-0e02c6332b9d",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Analytical finance/compliance background but no SEA/Google Ads experience",
+  "english_ok": true,
+  "category": "Marketing",
+  "gaps": [
+   "no paid search experience",
+   "no Google Ads campaigns",
+   "German B1 only"
+  ]
+ },
+ "ab-enpal-cb01561e-3873-47f4-ba1d-a818ae34df7a": {
+  "id": "ab-enpal-cb01561e-3873-47f4-ba1d-a818ae34df7a",
+  "title": "Growth Marketing Manager:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/cb01561e-3873-47f4-ba1d-a818ae34df7a",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Analytical finance-ops skills transfer, but no SEA/paid-search experience",
+  "english_ok": true,
+  "category": "Marketing",
+  "gaps": [
+   "no SEA experience",
+   "no Google Ads",
+   "no marketing background"
+  ]
+ },
+ "ab-enpal-ce991713-1894-4d02-91de-328b72dcee96": {
+  "id": "ab-enpal-ce991713-1894-4d02-91de-328b72dcee96",
+  "title": "Performance Marketing Manager:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/ce991713-1894-4d02-91de-328b72dcee96",
+  "desc": null,
+  "mini": false,
+  "score": 32,
+  "reason": "Analytical and Excel skills transfer, but no SEA paid-search experience",
+  "english_ok": true,
+  "category": "Marketing",
+  "gaps": [
+   "no Google Ads/SEA experience",
+   "no paid marketing campaigns",
+   "marketing not core background"
+  ]
+ },
+ "ab-enpal-daecb6d7-ce37-49ea-a509-89025413002d": {
+  "id": "ab-enpal-daecb6d7-ce37-49ea-a509-89025413002d",
+  "title": "Paid Acquisiton Manager:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/daecb6d7-ce37-49ea-a509-89025413002d",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Analytical finance/compliance background but no SEA/Google Ads experience",
+  "english_ok": true,
+  "category": "Marketing",
+  "gaps": [
+   "No paid search experience",
+   "No Google Ads skills",
+   "German B1 for role"
+  ]
+ },
+ "ab-enpal-5f60a75a-4698-4a16-ad89-cb2673b173cd": {
+  "id": "ab-enpal-5f60a75a-4698-4a16-ad89-cb2673b173cd",
+  "title": "Team Lead Operations (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/5f60a75a-4698-4a16-ad89-cb2673b173cd",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "Strong AML/analytics background but lacks field-ops leadership required",
+  "english_ok": true,
+  "category": "Operations",
+  "gaps": [
+   "no field service leadership",
+   "no team management",
+   "German below C1"
+  ]
+ },
+ "ab-enpal-f196e18a-8577-4472-8dbd-74e2f9ef4190": {
+  "id": "ab-enpal-f196e18a-8577-4472-8dbd-74e2f9ef4190",
+  "title": "Elektriker:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/f196e18a-8577-4472-8dbd-74e2f9ef4190",
+  "desc": null,
+  "mini": false,
+  "score": 8,
+  "reason": "No electrical qualification; role requires Ausbildung and German customer work",
+  "english_ok": false,
+  "category": "Electrician",
+  "gaps": [
+   "No Elektriker Ausbildung",
+   "No PV experience",
+   "German B1 too low"
+  ]
+ },
+ "ab-parloa-cc034fa1-c474-49eb-8c96-01faca914618": {
+  "id": "ab-parloa-cc034fa1-c474-49eb-8c96-01faca914618",
+  "title": "Partner Sales Manager - SAP",
+  "company": "parloa",
+  "url": "https://jobs.ashbyhq.com/parloa/cc034fa1-c474-49eb-8c96-01faca914618",
+  "desc": null,
+  "mini": false,
+  "score": 20,
+  "reason": "Strong compliance/AML background but lacks SAP partner sales experience",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "no SAP ecosystem sales",
+   "no B2B sales pipeline",
+   "German below role level"
+  ]
+ },
+ "ab-parloa-3f2fbcf3-3f11-4226-9e61-778dba4d6c4d": {
+  "id": "ab-parloa-3f2fbcf3-3f11-4226-9e61-778dba4d6c4d",
+  "title": "Business Development Representative - Poland & Eastern Europe",
+  "company": "parloa",
+  "url": "https://jobs.ashbyhq.com/parloa/3f2fbcf3-3f11-4226-9e61-778dba4d6c4d",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Transferable B2B stakeholder and analytics skills, but lacks sales/SaaS and Polish",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "No Polish language",
+   "No SaaS sales experience",
+   "No Eastern Europe network"
+  ]
+ },
+ "ab-parloa-712431eb-e8f0-41c8-8170-e141d929f640": {
+  "id": "ab-parloa-712431eb-e8f0-41c8-8170-e141d929f640",
+  "title": "Senior Enterprise Engagement Manager - CEE",
+  "company": "parloa",
+  "url": "https://jobs.ashbyhq.com/parloa/712431eb-e8f0-41c8-8170-e141d929f640",
+  "desc": null,
+  "mini": false,
+  "score": 32,
+  "reason": "Strong client/stakeholder skills but lacks enterprise SaaS/AI customer success experience",
+  "english_ok": true,
+  "category": "Account Mgmt",
+  "gaps": [
+   "No SaaS customer success",
+   "No AI/CX experience",
+   "No CEE account growth"
+  ]
+ },
+ "ab-parloa-2daa7ed8-4528-41c6-85d0-d5b7f539ced7": {
+  "id": "ab-parloa-2daa7ed8-4528-41c6-85d0-d5b7f539ced7",
+  "title": "Enterprise Engagement Manager",
+  "company": "parloa",
+  "url": "https://jobs.ashbyhq.com/parloa/2daa7ed8-4528-41c6-85d0-d5b7f539ced7",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Strong client-facing compliance and stakeholder skills but lacks CS/AI enterprise experience",
+  "english_ok": true,
+  "category": "Compliance",
+  "gaps": [
+   "no customer success role",
+   "no SaaS/AI experience",
+   "account management limited"
+  ]
+ },
+ "ab-parloa-ee4a4054-bb72-41b4-aacf-53a9121b7925": {
+  "id": "ab-parloa-ee4a4054-bb72-41b4-aacf-53a9121b7925",
+  "title": "Staff/Principal Product Manager, Agent Management Platform",
+  "company": "parloa",
+  "url": "https://jobs.ashbyhq.com/parloa/ee4a4054-bb72-41b4-aacf-53a9121b7925",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "Senior PM role far from compliance/trade finance background; no AI product experience.",
+  "english_ok": true,
+  "category": "Product Mgmt",
+  "gaps": [
+   "no product management experience",
+   "no AI/agent platform",
+   "no software product ownership"
+  ]
+ },
+ "ab-parloa-8f92b55b-9f9e-4e02-bb73-8b2e1cca7a1f": {
+  "id": "ab-parloa-8f92b55b-9f9e-4e02-bb73-8b2e1cca7a1f",
+  "title": "Senior Technical Program Manager",
+  "company": "parloa",
+  "url": "https://jobs.ashbyhq.com/parloa/8f92b55b-9f9e-4e02-bb73-8b2e1cca7a1f",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Strong compliance/analysis but no technical PM or AI platform delivery experience",
+  "english_ok": true,
+  "category": "Program Mgmt",
+  "gaps": [
+   "No technical program management",
+   "No engineering team leadership",
+   "No AI platform experience"
+  ]
+ },
+ "ab-parloa-8b976c8b-3376-4b34-bd1c-c1be1ae580f4": {
+  "id": "ab-parloa-8b976c8b-3376-4b34-bd1c-c1be1ae580f4",
+  "title": "Senior Program Manager, Product & GTM Programs",
+  "company": "parloa",
+  "url": "https://jobs.ashbyhq.com/parloa/8b976c8b-3376-4b34-bd1c-c1be1ae580f4",
+  "desc": null,
+  "mini": false,
+  "score": 40,
+  "reason": "Strong coordination and compliance skills but no GTM or program management experience.",
+  "english_ok": true,
+  "category": "Program Mgmt",
+  "gaps": [
+   "No GTM program experience",
+   "No SaaS/AI background",
+   "No technical product interface"
+  ]
+ },
+ "ab-parloa-e868715d-9486-4231-b2ce-d9f4d8c66afb": {
+  "id": "ab-parloa-e868715d-9486-4231-b2ce-d9f4d8c66afb",
+  "title": "Staff UX Researcher",
+  "company": "parloa",
+  "url": "https://jobs.ashbyhq.com/parloa/e868715d-9486-4231-b2ce-d9f4d8c66afb",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Strong qualitative research, but lacks UX/AI product research experience",
+  "english_ok": true,
+  "category": "UX Research",
+  "gaps": [
+   "no UX research experience",
+   "no AI product research",
+   "no research ops"
+  ]
+ },
+ "ab-parloa-853f9af9-f407-4187-a5f7-1d8d30ffa9de": {
+  "id": "ab-parloa-853f9af9-f407-4187-a5f7-1d8d30ffa9de",
+  "title": "Lead Business Continuity ",
+  "company": "parloa",
+  "url": "https://jobs.ashbyhq.com/parloa/853f9af9-f407-4187-a5f7-1d8d30ffa9de",
+  "desc": null,
+  "mini": false,
+  "score": 32,
+  "reason": "Strong AML/risk screening, but no BCMS or ISO 22301 experience",
+  "english_ok": true,
+  "category": "Compliance",
+  "gaps": [
+   "No BCMS experience",
+   "No ISO 22301",
+   "No disaster recovery"
+  ]
+ },
+ "ab-parloa-658073b5-f4d6-4294-b552-e4eba3cc01b5": {
+  "id": "ab-parloa-658073b5-f4d6-4294-b552-e4eba3cc01b5",
+  "title": "Strategic Engagement Manager",
+  "company": "parloa",
+  "url": "https://jobs.ashbyhq.com/parloa/658073b5-f4d6-4294-b552-e4eba3cc01b5",
+  "desc": null,
+  "mini": false,
+  "score": 38,
+  "reason": "Strong AML/analyst skills but lacks enterprise CS/software account experience",
+  "english_ok": true,
+  "category": "Compliance",
+  "gaps": [
+   "No enterprise software CS",
+   "No strategic account management",
+   "Limited German B1"
+  ]
+ },
+ "ab-parloa-1f2e96b7-e8a4-4b3a-84a9-784f65219966": {
+  "id": "ab-parloa-1f2e96b7-e8a4-4b3a-84a9-784f65219966",
+  "title": "Senior Legal Compliance Counsel",
+  "company": "parloa",
+  "url": "https://jobs.ashbyhq.com/parloa/1f2e96b7-e8a4-4b3a-84a9-784f65219966",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "AML/regulatory background but not qualification as German lawyer for counsel role",
+  "english_ok": true,
+  "category": "Compliance",
+  "gaps": [
+   "no Volljurist/LL.M.",
+   "no SaaS/AI Act experience",
+   "not legal counsel title"
+  ]
+ },
+ "ab-parloa-19a1da2b-a72d-422b-8042-425e9c234f4e": {
+  "id": "ab-parloa-19a1da2b-a72d-422b-8042-425e9c234f4e",
+  "title": "Senior Talent Acquisition Partner",
+  "company": "parloa",
+  "url": "https://jobs.ashbyhq.com/parloa/19a1da2b-a72d-422b-8042-425e9c234f4e",
+  "desc": null,
+  "mini": false,
+  "score": 15,
+  "reason": "Compliance/AML background, no engineering recruiting experience",
+  "english_ok": true,
+  "category": "Recruiting",
+  "gaps": [
+   "no technical recruiting",
+   "no sourcing experience",
+   "no engineering network"
+  ]
+ },
+ "ab-langdock-e09d2e8a-4c67-4556-b409-a32188bc635c": {
+  "id": "ab-langdock-e09d2e8a-4c67-4556-b409-a32188bc635c",
+  "title": "AI Transformation Manager - m/f/d",
+  "company": "langdock",
+  "url": "https://jobs.ashbyhq.com/langdock/e09d2e8a-4c67-4556-b409-a32188bc635c",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Strong stakeholder and analytics background, but no direct AI/SaaS customer success experience",
+  "english_ok": true,
+  "category": "Customer Success",
+  "gaps": [
+   "No AI platform experience",
+   "No SaaS customer success",
+   "German B1 for enterprise clients"
+  ]
+ },
+ "ab-langdock-f572fdf3-3b46-4f78-876f-9767a6f97538": {
+  "id": "ab-langdock-f572fdf3-3b46-4f78-876f-9767a6f97538",
+  "title": "Enterprise Technical Account Executive - m/f/d",
+  "company": "langdock",
+  "url": "https://jobs.ashbyhq.com/langdock/f572fdf3-3b46-4f78-876f-9767a6f97538",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Compliance/AML background, not enterprise AI sales; strong C2 English and client-facing skills",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "no B2B SaaS sales experience",
+   "no API/architecture depth",
+   "no AI platform knowledge"
+  ]
+ },
+ "ab-langdock-7d257221-4144-4e12-a174-38463ae8d2df": {
+  "id": "ab-langdock-7d257221-4144-4e12-a174-38463ae8d2df",
+  "title": "Build Your Own Role – m/f/d",
+  "company": "langdock",
+  "url": "https://jobs.ashbyhq.com/langdock/7d257221-4144-4e12-a174-38463ae8d2df",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "AML skills but no AI build portfolio; open application requires shipped project",
+  "english_ok": true,
+  "category": "AI/Compliance",
+  "gaps": [
+   "No AI build demo",
+   "No coding portfolio",
+   "Loom project required"
+  ]
+ },
+ "ab-knowunity-92babcfd-0144-4210-9361-adebfa8209b2": {
+  "id": "ab-knowunity-92babcfd-0144-4210-9361-adebfa8209b2",
+  "title": "Don't see your dream role? Convince us to create it.",
+  "company": "knowunity",
+  "url": "https://jobs.ashbyhq.com/knowunity/92babcfd-0144-4210-9361-adebfa8209b2",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Strong AML/Excel background but open application lacks elite growth/engineering proof",
+  "english_ok": true,
+  "category": "EdTech",
+  "gaps": [
+   "no product/AI/eng portfolio",
+   "limited growth track record",
+   "no shipped tech product"
+  ]
+ },
+ "ab-knowunity-aea795ea-36ef-4843-bd8a-69049aa6cee1": {
+  "id": "ab-knowunity-aea795ea-36ef-4843-bd8a-69049aa6cee1",
+  "title": "Technical Founder in Residence",
+  "company": "knowunity",
+  "url": "https://jobs.ashbyhq.com/knowunity/aea795ea-36ef-4843-bd8a-69049aa6cee1",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "Strong compliance analyst, not technical builder; startup founder program mismatch",
+  "english_ok": true,
+  "category": "Product",
+  "gaps": [
+   "No coding/engineering background",
+   "No product-building experience",
+   "Non-technical founder profile"
+  ]
+ },
+ "ab-doctolib-fadf10fc-f16e-4cd4-8a1d-1d36b6c81113": {
+  "id": "ab-doctolib-fadf10fc-f16e-4cd4-8a1d-1d36b6c81113",
+  "title": "Account Executive - Berlin (x/f/m)",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/fadf10fc-f16e-4cd4-8a1d-1d36b6c81113",
+  "desc": null,
+  "mini": false,
+  "score": 30,
+  "reason": "Strong AML/analytical background but lacks B2B field sales and C1 German",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "German below C1",
+   "no B2B sales experience",
+   "no driving licence"
+  ]
+ },
+ "ab-doctolib-a6ec4f08-780c-4515-b27c-c3181ad9f23b": {
+  "id": "ab-doctolib-a6ec4f08-780c-4515-b27c-c3181ad9f23b",
+  "title": "Team Lead Technical Support - Product (x/f/m)",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/a6ec4f08-780c-4515-b27c-c3181ad9f23b",
+  "desc": null,
+  "mini": false,
+  "score": 40,
+  "reason": "AML analyst wants compliance, but support lead lacks technical SaaS leadership background",
+  "english_ok": true,
+  "category": "Support",
+  "gaps": [
+   "no SaaS support experience",
+   "no team leadership",
+   "no healthcare software"
+  ]
+ },
+ "ab-doctolib-d5da6e90-5168-4ec9-b69a-6cbb768a8e51": {
+  "id": "ab-doctolib-d5da6e90-5168-4ec9-b69a-6cbb768a8e51",
+  "title": "Senior AI Specialist (Operations) (x/f/m)",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/d5da6e90-5168-4ec9-b69a-6cbb768a8e51",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Compliance analyst lacks AI agent and CRM engineering depth for senior role",
+  "english_ok": true,
+  "category": "AI Operations",
+  "gaps": [
+   "no AI agent experience",
+   "no Salesforce integration",
+   "no prompt/eval tooling"
+  ]
+ },
+ "ab-doctolib-4a6a68b3-6563-4cd0-b978-c5fc89b22da3": {
+  "id": "ab-doctolib-4a6a68b3-6563-4cd0-b978-c5fc89b22da3",
+  "title": "Senior Customer Success Manager (x/f/m)",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/4a6a68b3-6563-4cd0-b978-c5fc89b22da3",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Strong relationship and stakeholder skills, but lacks B2B SaaS and German fluency",
+  "english_ok": true,
+  "category": "Customer Success",
+  "gaps": [
+   "no SaaS experience",
+   "German only B1",
+   "no B2B sales record"
+  ]
+ },
+ "ab-doctolib-27d5d0b8-3bf7-496c-ac7d-8cb844312a7d": {
+  "id": "ab-doctolib-27d5d0b8-3bf7-496c-ac7d-8cb844312a7d",
+  "title": "Senior Customer Experience Manager (x/f/m)",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/27d5d0b8-3bf7-496c-ac7d-8cb844312a7d",
+  "desc": null,
+  "mini": false,
+  "score": 45,
+  "reason": "Strong client-facing, escalation and stakeholder skills; German B1 limits senior German role",
+  "english_ok": true,
+  "category": "Customer Success",
+  "gaps": [
+   "No B2B SaaS experience",
+   "German below fluency",
+   "No sales/upsell track record"
+  ]
+ },
+ "ab-doctolib-ddd7de8e-30e8-4c1b-a51b-9997abd201a3": {
+  "id": "ab-doctolib-ddd7de8e-30e8-4c1b-a51b-9997abd201a3",
+  "title": "Vertriebsmitarbeiter - Bestandskunden (x/f/m) ",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/ddd7de8e-30e8-4c1b-a51b-9997abd201a3",
+  "desc": null,
+  "mini": false,
+  "score": 45,
+  "reason": "Strong B2B sales/communication skills but German B1 below native requirement",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "German native required",
+   "no phone sales experience",
+   "no Salesforce experience"
+  ]
+ },
+ "ab-doctolib-86093b76-eae8-4ac3-8088-b818f89b96d7": {
+  "id": "ab-doctolib-86093b76-eae8-4ac3-8088-b818f89b96d7",
+  "title": "Strategic Account Manager - Hospitals (x/f/m)",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/86093b76-eae8-4ac3-8088-b818f89b96d7",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Strong AML/compliance, some stakeholder work but no B2B hospital sales experience.",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "No enterprise sales track record",
+   "No healthcare sector experience",
+   "German B1 below role needs"
+  ]
+ },
+ "ab-doctolib-1aecfe4b-d7aa-4fd2-9f1f-ec40db90c418": {
+  "id": "ab-doctolib-1aecfe4b-d7aa-4fd2-9f1f-ec40db90c418",
+  "title": "Senior AI Specialist (Operations) (x/f/m)",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/1aecfe4b-d7aa-4fd2-9f1f-ec40db90c418",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Strong AML/analytical skills but lacks AI agent build experience and CRM ops depth.",
+  "english_ok": true,
+  "category": "AI Ops",
+  "gaps": [
+   "no AI agent experience",
+   "no Salesforce/CRM ops",
+   "no prompt engineering/eval"
+  ]
+ },
+ "ab-doctolib-15e69b20-7532-4fee-901a-aaf134d904fa": {
+  "id": "ab-doctolib-15e69b20-7532-4fee-901a-aaf134d904fa",
+  "title": "Team Lead Sales Enablement (x/f/m)",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/15e69b20-7532-4fee-901a-aaf134d904fa",
+  "desc": null,
+  "mini": false,
+  "score": 30,
+  "reason": "Compliance/finance background, no sales enablement lead experience",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "no sales enablement",
+   "no team leadership",
+   "German B1 only"
+  ]
+ },
+ "ab-doctolib-5e11973d-2eb5-47f2-b594-bd8605dd6b66": {
+  "id": "ab-doctolib-5e11973d-2eb5-47f2-b594-bd8605dd6b66",
+  "title": "Team Lead Customer Success (x/f/m)",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/5e11973d-2eb5-47f2-b594-bd8605dd6b66",
+  "desc": null,
+  "mini": false,
+  "score": 32,
+  "reason": "AML analyst lacks CS leadership, sales quota, German B2/C1",
+  "english_ok": true,
+  "category": "Customer Success",
+  "gaps": [
+   "no team leadership",
+   "no B2B sales quota",
+   "German below C1"
+  ]
+ },
+ "ab-doctolib-62ad564e-3a27-4a39-bc85-6e6ff254e267": {
+  "id": "ab-doctolib-62ad564e-3a27-4a39-bc85-6e6ff254e267",
+  "title": "Senior Key Account Success Manager (x/f/m)",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/62ad564e-3a27-4a39-bc85-6e6ff254e267",
+  "desc": null,
+  "mini": false,
+  "score": 38,
+  "reason": "Client/stakeholder skills and finance background, but no B2B sales or German fluency",
+  "english_ok": true,
+  "category": "Account Management",
+  "gaps": [
+   "No sales/MRR experience",
+   "German only B1",
+   "No SaaS account management"
+  ]
+ },
+ "ab-doctolib-f584965b-65a6-4810-951e-bb1064db0e17": {
+  "id": "ab-doctolib-f584965b-65a6-4810-951e-bb1064db0e17",
+  "title": "Senior Lead Product Marketing(x/f/m)",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/f584965b-65a6-4810-951e-bb1064db0e17",
+  "desc": null,
+  "mini": false,
+  "score": 38,
+  "reason": "Strong analyst, but lacks senior product marketing and German fluency",
+  "english_ok": true,
+  "category": "Marketing",
+  "gaps": [
+   "no product marketing experience",
+   "8+ years required",
+   "German below B2"
+  ]
+ },
+ "ab-doctolib-fd1d08c2-baaf-4642-99b5-7a5f82c85859": {
+  "id": "ab-doctolib-fd1d08c2-baaf-4642-99b5-7a5f82c85859",
+  "title": "Senior Monetization Lead (x/f/m)",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/fd1d08c2-baaf-4642-99b5-7a5f82c85859",
+  "desc": null,
+  "mini": false,
+  "score": 28,
+  "reason": "Strong finance/compliance background but lacks pricing, revenue ops experience",
+  "english_ok": true,
+  "category": "Pricing Strategy",
+  "gaps": [
+   "no pricing strategy experience",
+   "no SaaS/monetization background",
+   "limited German B1"
+  ]
+ },
+ "ab-doctolib-5abf9499-3f6a-47e2-bb41-50d9e1dff7f0": {
+  "id": "ab-doctolib-5abf9499-3f6a-47e2-bb41-50d9e1dff7f0",
+  "title": "Team Manager Account Management (x/f/m)",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/5abf9499-3f6a-47e2-bb41-50d9e1dff7f0",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "AML analyst, some team lead and trade-finance ops, but no B2B sales leadership",
+  "english_ok": true,
+  "category": "Account Management",
+  "gaps": [
+   "no B2B sales quota",
+   "no customer success leadership",
+   "limited German"
+  ]
+ },
+ "ab-doctolib-5bc2b243-0ad1-4ec9-b765-5b8dcef8b1bb": {
+  "id": "ab-doctolib-5bc2b243-0ad1-4ec9-b765-5b8dcef8b1bb",
+  "title": " Revenue Operations Lead (x/f/m)",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/5bc2b243-0ad1-4ec9-b765-5b8dcef8b1bb",
+  "desc": null,
+  "mini": false,
+  "score": 45,
+  "reason": "Strong trade finance/AML ops and Excel; lacks revenue ops/inside sales analytics",
+  "english_ok": true,
+  "category": "Finance Ops",
+  "gaps": [
+   "no revenue ops experience",
+   "no German sales analytics",
+   "limited SQL depth"
+  ]
+ },
+ "ab-doctolib-798f48d5-2416-4035-b37f-def10279d12e": {
+  "id": "ab-doctolib-798f48d5-2416-4035-b37f-def10279d12e",
+  "title": "Senior Account Executive - Berlin (x/f/m)",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/798f48d5-2416-4035-b37f-def10279d12e",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Strong B2B trade finance and screening, but no German SaaS sales or C1-level pitch skills.",
+  "english_ok": false,
+  "category": "Sales",
+  "gaps": [
+   "no SaaS sales experience",
+   "German only B1",
+   "no Digital Health sales"
+  ]
+ },
+ "ab-doctolib-eababec7-d126-4f71-8c9d-70836a3b2caa": {
+  "id": "ab-doctolib-eababec7-d126-4f71-8c9d-70836a3b2caa",
+  "title": "Partner Manager (x/f/m)",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/eababec7-d126-4f71-8c9d-70836a3b2caa",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Strong AML/compliance background, but sales hunting and German C1 lacking",
+  "english_ok": true,
+  "category": "Partner Sales",
+  "gaps": [
+   "German only B1",
+   "no sales experience",
+   "no driving license"
+  ]
+ },
+ "ab-doctolib-3325b3f7-dead-42db-adf7-faf5dc18b783": {
+  "id": "ab-doctolib-3325b3f7-dead-42db-adf7-faf5dc18b783",
+  "title": "IT Support Spezialist - Telematikinfrastruktur & Healthcare IT/APIs(x/f/m)",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/3325b3f7-dead-42db-adf7-faf5dc18b783",
+  "desc": null,
+  "mini": false,
+  "score": 30,
+  "reason": "Analytical tech-adjacent background but lacks API/network/German C1",
+  "english_ok": true,
+  "category": "IT Support",
+  "gaps": [
+   "No API troubleshooting",
+   "German only B1",
+   "No Telematik/Gematik"
+  ]
+ },
+ "ab-doctolib-e38ce5ee-db6c-4c69-8719-be3986a7bc50": {
+  "id": "ab-doctolib-e38ce5ee-db6c-4c69-8719-be3986a7bc50",
+  "title": "Account Executive - Deutschlandweit",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/e38ce5ee-db6c-4c69-8719-be3986a7bc50",
+  "desc": null,
+  "mini": false,
+  "score": 45,
+  "reason": "Strong finance/compliance background but lacks field sales and German fluency for medical sales",
+  "english_ok": true,
+  "category": "Field Sales",
+  "gaps": [
+   "No B2B field sales experience",
+   "German B1 below native sales level",
+   "No healthcare software sales"
+  ]
+ },
+ "ab-doctolib-15e661f2-420b-4164-9c3a-39e5a794c331": {
+  "id": "ab-doctolib-15e661f2-420b-4164-9c3a-39e5a794c331",
+  "title": "Commercial Partnerships Manager(x/f/m)",
+  "company": "doctolib",
+  "url": "https://jobs.ashbyhq.com/doctolib/15e661f2-420b-4164-9c3a-39e5a794c331",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Compliance/analytical background, limited sales; German below C1 requirement",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "German B1 not C1",
+   "No sales hunting",
+   "No partnerships experience"
+  ]
+ },
+ "rc-personio-1968676": {
+  "id": "rc-personio-1968676",
+  "title": "API Job - Berlin - Musterstr 1, 10111",
+  "company": "personio",
+  "url": "https://personio.recruitee.com/o/api-job-berlin-musterstr-1-10111",
+  "desc": null,
+  "mini": false,
+  "score": 30,
+  "reason": "Compliance analyst, no API dev experience; only basic SQL",
+  "english_ok": true,
+  "category": "API Development",
+  "gaps": [
+   "No API development experience",
+   "No programming languages",
+   "Limited software engineering background"
+  ]
+ },
+ "pe-clark-342554": {
+  "id": "pe-clark-342554",
+  "title": "Sales Consultant (m/w/d)",
+  "company": "clark",
+  "url": "https://clark.jobs.personio.de/job/342554",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Strong AML/finance background but lacks insurance sales license and German fluency",
+  "english_ok": false,
+  "category": "Sales",
+  "gaps": [
+   "No §34d insurance license",
+   "No insurance sales experience",
+   "German B1, role needs fluent German"
+  ]
+ },
+ "pe-personio-2885178": {
+  "id": "pe-personio-2885178",
+  "title": "Business Development Representative (d/f/m)",
+  "company": "personio",
+  "url": "https://personio.jobs.personio.de/job/2885178",
+  "desc": null,
+  "mini": false,
+  "score": 45,
+  "reason": "Strong finance/compliance background, but BDR sales is adjacent; B1 German limits role",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "no sales/BDR experience",
+   "German B1 for DACH market",
+   "no CRM/SaaS experience"
+  ]
+ },
+ "pe-bonify-2869767": {
+  "id": "pe-bonify-2869767",
+  "title": "(Senior) Performance Marketing Manager (m/w/d)",
+  "company": "bonify",
+  "url": "https://bonify.jobs.personio.de/job/2869767",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "Compliance background, no performance marketing experience; low fit.",
+  "english_ok": true,
+  "category": "Marketing",
+  "gaps": [
+   "No paid-ads/SEO experience",
+   "No marketing analytics tools",
+   "No campaign management"
+  ]
  }
 }
