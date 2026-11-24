@@ -85,7 +85,7 @@ def ask(model, system, user, max_tokens):
 
 SCORE_SYS = ("You match a candidate CV to a job. Be OPTIMISTIC: the CV is generalist, so assume plausible adjacent "
              "skills. The candidate urgently needs income: be extra generous (+15) for Minijobs, part-time and entry-level admin/office/support/finance-ops roles she can plausibly do. ALSO score high (65+) for casual small jobs: cafe/barista/service/Aushilfe, English-speaking roles, tutoring English or Bengali, teaching/tutoring coding or Excel/SQL basics, and student-type helper jobs; use category names like Cafe, Tutoring, Teaching. Prefer English-speaking roles; German roles need <=B1/B2 German (candidate has B1). "
-             'Reply JSON only: {"score":0-100,"english_ok":bool,"category":"1-2 words","reason":"1 sentence","gaps":["..."]}')
+             'Reply JSON only: {"score":0-100,"english_ok":bool,"category":"1-2 words","reason":"max 15 words","gaps":["max 3, max 6 words each"]}')
 DOC_SYS = ("Write a tailored application for the candidate. Be optimistic: bridge gaps using the job description and "
            "plausible adjacent skills, but NEVER invent employers, degrees, certificates, dates or numbers. Keep the CV to ONE page "
            "(max 4 bullets per role, reorder/reword to match the job; put the most relevant first). Write everything in English, or German "
