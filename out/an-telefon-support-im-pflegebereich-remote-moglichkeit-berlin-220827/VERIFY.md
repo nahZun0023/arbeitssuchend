@@ -1,0 +1,12 @@
+# Verify before sending
+- [ ] Keine Erfahrung im Telefonsupport oder Kundenkontakt per Telefon in der CV genannt. Die Bereitschaft dazu und Erfahrung mit Kundenanfragen müssen bestätigt werden.
+- [ ] Eskalationsmanagement bei HSBC als Brücke zu Reklamationsbearbeitung; keine Reklamationsarbeit ist in der CV genannt.
+- [ ] Empathie und Gesprächsführung als Eigenschaften und Fähigkeiten: nicht ausdrücklich in der CV belegt.
+- [ ] Konfliktlösung als Fähigkeit aus dem Studium Friedens- und Konfliktstudien abgeleitet.
+- [ ] Kein Pflege- oder Gesundheitshintergrund in der CV; im Anschreiben wird keiner behauptet, Interesse am Bereich ist aber geäußert.
+- [ ] Remote-Arbeit und stabile Internetverbindung: nicht in der CV genannt; Verfügbarkeit für den Start in Berlin (Potsdamer Platz) muss bestätigt werden.
+- [ ] Anfängerkenntnisse in SQL: als Lernen beschrieben, nicht als Berufserfahrung.
+- [ ] Erfahrung mit Dokumentation in Compliance wird auf die Aidshilfe-Tätigkeit übertragen; die Dokumentation dort wurde nicht als Compliance-Arbeit beschrieben.
+- [ ] Die Aussage, dass Informationen für junge Menschen verständlich aufbereitet wurden, ist eine Umformulierung der Social-Media-Kampagne.
+- [ ] Die Deutsch-Niveauangabe B1 entspricht der CV; ob das Zertifikat aktuell ist, sollte bestätigt werden.
+- [ ] Keine Angabe zu Minijob oder Teilzeit im Anschreiben; die Offenheit für Nebenjobs aus den Zusatzfakten wurde nicht verwendet.
