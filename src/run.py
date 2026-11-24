@@ -152,7 +152,7 @@ def dashboard():
     rows = sorted(db.values(), key=lambda j: -j["score"])
     hit = [j for j in rows if j["score"] >= thr(j)]
     cnt = lambda k: sum(1 for j in hit if prs.get("job/" + j["id"], {}).get("state") == k)
-    out = [f"# Berlin job dashboard\n\nScanned **{len(rows)}** · matched ≥{MIN}: **{len(hit)}** · 📝 to apply **{cnt('OPEN')}** · ✅ applied **{cnt('MERGED')}** · ⏭ skipped **{cnt('CLOSED')}**\n",
+    out = [f"# Berlin job dashboard\n\nScanned **{len(rows)}** · matched: **{len(hit)}** · 📝 to apply **{cnt('OPEN')}** · ✅ applied **{cnt('MERGED')}** · ⏭ skipped **{cnt('CLOSED')}**\n",
            "_Workflow: open PR = ready to review/send. **Merge the PR once you've applied**; close it to skip._\n",
            "| Score | Job | Company | Category | Status | PR |\n|---|---|---|---|---|---|"]
     for j in hit:
@@ -164,22 +164,22 @@ if __name__ == "__main__":
     make_pr = "--pr" in sys.argv
     new = [j for j in fetch() if j["id"] not in db and not JUNK.search(j["title"]) and (KEEP.search(j["title"]) or not SKIP.search(j["title"]))]
     print(len(new), "new Berlin jobs")
-    docs = 0
     try:
+        scored = []
         for j in new:
             full = j["desc"]
-            try:
-                s = process(j)
-            except Exception as e:
-                print("score fail", j["id"], e); continue
+            try: process(j)
+            except Exception as e: print("score fail", j["id"], e); continue
             print(j["score"], j["title"], "@", j["company"])
+            scored.append((j, full))
+        docs = 0  # best matches first; rest (and failures) are not saved -> retried next run
+        for j, full in sorted(scored, key=lambda x: -(x[0]["score"] - thr(x[0]))):
             if j["score"] >= thr(j):
-                if docs >= MAX_DOCS: continue  # over cap: not saved, retried next run
+                if docs >= MAX_DOCS: continue
                 try:
                     o, _ = write_docs(j, full)
                     if make_pr: pr(j, o)
-                except Exception as e:
-                    print("docs fail", j["id"], e); continue  # not saved, retried next run
+                except Exception as e: print("docs fail", j["id"], e); continue
                 docs += 1
             db[j["id"]] = j
     finally:
