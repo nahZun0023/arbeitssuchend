@@ -1,5 +1,5 @@
 """Structured JSON -> professional LaTeX-style PDFs (weasyprint)."""
-import html, weasyprint
+import html, re, weasyprint
 e = lambda s: html.escape(str(s or ""))
 CSS = """@page{size:A4;margin:12mm 16mm}
 body{font:9.6pt/1.3 'Latin Modern Roman','CMU Serif','Times New Roman',serif;color:#1a1a1a}
@@ -12,8 +12,15 @@ h2{font-size:11pt;font-weight:bold;font-variant:small-caps;letter-spacing:1pt;bo
 .L{font-size:10.5pt;line-height:1.5}.L .from{text-align:right;font-size:9.5pt;margin-bottom:22pt}.L .to{margin-bottom:14pt}
 .L .sub{font-weight:bold;margin:12pt 0 12pt}.L p{margin:0 0 9pt;text-align:justify}"""
 
-def pdf(body, path):
-    weasyprint.HTML(string=f"<meta charset=utf-8><style>{CSS}</style><body>{body}").write_pdf(path)
+def scale(k):  # scale every pt/mm value (weasyprint ignores CSS zoom)
+    return re.sub(r"([\d.]+)(pt|mm)", lambda m: f"{float(m[1]) * k:.2f}{m[2]}", CSS)
+
+def pdf(body, path, fit=False):
+    # fit=True: shrink in small steps until a single page (CV only)
+    for k in ((1, .97, .94, .91, .88, .85, .82) if fit else (1,)):
+        doc = weasyprint.HTML(string=f"<meta charset=utf-8><style>{scale(k)}</style><body>{body}").render()
+        if len(doc.pages) == 1: break
+    doc.write_pdf(path)
 
 def row(a, b, c=""): return f"<div class=r><span><b>{e(a)}</b></span><span><i>{e(c)}</i></span></div><p class=o>{e(b)}</p>"
 

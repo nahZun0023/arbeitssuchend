@@ -71,7 +71,7 @@ def process(j):
 def write_docs(j, full):
     d = ask(SONNET, DOC_SYS, f"CV:\n{cv}\n\nEXTRA TRUE FACTS (also usable):\n{extra}\n\nJOB: {j['title']} @ {j['company']} ({j['url']})\n{full}", 12000)
     o = R / "out" / j["id"]; o.mkdir(parents=True, exist_ok=True)
-    render.pdf(render.cv(d["cv"]), o / "CV.pdf")
+    render.pdf(render.cv(d["cv"]), o / "CV.pdf", fit=True)
     render.pdf(render.letter(d["cv"], d["cover_letter"]), o / "Cover_Letter.pdf")
     render.pdf(render.email(d["email_to"] or j["url"], d["email_subject"], d["email_body"]), o / "Email.pdf")
     (o / "VERIFY.md").write_text("# Verify before sending\n" + "\n".join(f"- [ ] {v}" for v in d["verify"]))
