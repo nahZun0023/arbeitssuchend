@@ -1,6 +1,7 @@
 """Fetch Berlin jobs -> Haiku score -> Sonnet docs for score>=MIN -> optional PR per job."""
-import json, os, re, markdown, weasyprint, subprocess, sys, html, pathlib, requests, anthropic
+import json, os, re, subprocess, sys, html, pathlib, requests, anthropic
 from docx import Document
+import render
 
 R = pathlib.Path(__file__).parent.parent
 MIN, MAX_DOCS = 50, 25          # ponytail: fixed caps, make env vars if needed
@@ -21,7 +22,7 @@ def get(url):
     except Exception as e:
         print("skip", url, e); return None
 
-def clean(s): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+def clean(s): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or "")))[:6000].strip()
 
 def fetch():
     jobs = []
@@ -49,31 +50,29 @@ SCORE_SYS = ("You match a candidate CV to a job. Be OPTIMISTIC: the CV is genera
              "skills. The candidate urgently needs income: be extra generous (+15) for Minijobs, part-time and entry-level admin/office/support/finance-ops roles she can plausibly do. Prefer English-speaking roles; German roles need <=B1/B2 German (candidate has B1). "
              'Reply JSON only: {"score":0-100,"english_ok":bool,"category":"1-2 words","reason":"1 sentence","gaps":["..."]}')
 DOC_SYS = ("Write a tailored application for the candidate. Be optimistic: bridge gaps using the job description and "
-           "plausible adjacent skills, but NEVER invent employers, degrees, certificates, dates or numbers. "
-           "Write in English, or German (simple, B1-friendly) if the posting is German. Reply JSON only: "
-           '{"language":"en|de","cv_markdown":"...","cover_letter":"...","email_to":"address from posting or empty",'
-           '"email_subject":"...","email_body":"...","verify":["each claim you added that is not in the CV"]}')
+           "plausible adjacent skills, but NEVER invent employers, degrees, certificates, dates or numbers. Keep the CV to ONE page "
+           "(max 4 bullets per role, reorder/reword to match the job; put the most relevant first). Write everything in English, or German "
+           "(simple, B1-friendly) if the posting is German. Reply JSON only: "
+           '{"cv":{"name":"","contact":["email","phone","linkedin","Berlin, Germany"],"summary":"2-3 lines",'
+           '"experience":[{"title":"","org":"","place":"","dates":"","bullets":[""]}],'
+           '"education":[{"title":"","org":"","place":"","dates":"","detail":""}],'
+           '"skills":[{"label":"","items":"comma separated"}],"languages":["English (C2)"]},'
+           '"cover_letter":{"recipient":"company name","subject":"","salutation":"","paragraphs":["3-4 short paragraphs"],"closing":""},'
+           '"email_to":"address from posting or empty","email_subject":"","email_body":"short, paragraphs separated by blank line",'
+           '"verify":["each claim you added that is not in the CV"]}')
 
-MINI = re.compile(r"mini-?job|geringf(ü|ue)gig|450.?€|538.?€|556.?€|603.?€|520.?€", re.I)
 def process(j):
     s = ask(HAIKU, SCORE_SYS, f"CV:\n{cv}\n\nEXTRA TRUE FACTS (also usable):\n{extra}\n\nJOB: {j['title']} @ {j['company']}\n{j['desc'][:2500]}", 2000)
     mini = bool(MINI.search(j["title"] + " " + (j["desc"] or "")[:3000]))
     j.update(mini=mini, score=s["score"], reason=s["reason"], english_ok=s["english_ok"], category="Minijob" if mini else s.get("category", ""), gaps=s["gaps"], desc=None)
     return s
 
-CSS = """@page{size:A4;margin:18mm 20mm}body{font:10.5pt/1.4 'Latin Modern Roman','Times New Roman',serif;color:#111}
-h1{text-align:center;font-size:20pt;margin:0 0 2pt;font-variant:small-caps}h1+p{text-align:center;font-size:9.5pt;margin:0 0 8pt}
-h2{font-size:11.5pt;font-variant:small-caps;border-bottom:.8pt solid #111;margin:11pt 0 4pt;padding-bottom:1pt}
-h3{font-size:10.5pt;margin:6pt 0 1pt}ul{margin:2pt 0 4pt;padding-left:14pt}li{margin:1pt 0}p{margin:3pt 0}a{color:#111;text-decoration:none}"""
-def pdf(md, path):
-    weasyprint.HTML(string=f"<meta charset=utf-8><style>{CSS}</style>" + markdown.markdown(md)).write_pdf(path)
-
 def write_docs(j, full):
-    d = ask(SONNET, DOC_SYS, f"CV:\n{cv}\n\nEXTRA TRUE FACTS (also usable):\n{extra}\n\nJOB: {j['title']} @ {j['company']} ({j['url']})\n{full[:6000]}", 12000)
+    d = ask(SONNET, DOC_SYS, f"CV:\n{cv}\n\nEXTRA TRUE FACTS (also usable):\n{extra}\n\nJOB: {j['title']} @ {j['company']} ({j['url']})\n{full}", 12000)
     o = R / "out" / j["id"]; o.mkdir(parents=True, exist_ok=True)
-    em = f"**To:** {d['email_to'] or j['url']}  \n**Subject:** {d['email_subject']}\n\n{d['email_body']}"
-    for n, t in (("cv", d["cv_markdown"]), ("cover_letter", d["cover_letter"]), ("email", em)):
-        (o / f"{n}.md").write_text(t); pdf(t, o / f"{n}.pdf")
+    render.pdf(render.cv(d["cv"]), o / "CV.pdf")
+    render.pdf(render.letter(d["cv"], d["cover_letter"]), o / "Cover_Letter.pdf")
+    render.pdf(render.email(d["email_to"] or j["url"], d["email_subject"], d["email_body"]), o / "Email.pdf")
     (o / "VERIFY.md").write_text("# Verify before sending\n" + "\n".join(f"- [ ] {v}" for v in d["verify"]))
     return o, d
 
@@ -83,7 +82,7 @@ def pr(j, o):
     sh("git", "checkout", "-q", "-B", b, "main"); sh("git", "add", str(o))
     sh("git", "commit", "-q", "-m", f"{j['title']} @ {j['company']} ({j['score']})")
     sh("git", "push", "-q", "-f", "origin", b)
-    body = f"**Score {j['score']}** — {j['reason']}\n\n{j['url']}\n\nGaps: {', '.join(j['gaps'])}\n\nSee VERIFY.md before sending."
+    body = f"**Score {j['score']}** — {j['reason']}\n\n{j['url']}\n\nGaps: {', '.join(j['gaps'])}\n\nFiles: CV.pdf, Cover_Letter.pdf, Email.pdf (built in Actions). See VERIFY.md before sending."
     subprocess.run(["gh", "pr", "create", "-B", "main", "-H", b, "-t", f"[{j['score']}] {j['title']} @ {j['company']}", "-b", body], cwd=R)
     sh("git", "checkout", "-q", "main")
 
