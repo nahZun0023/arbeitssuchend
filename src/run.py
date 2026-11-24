@@ -6,7 +6,7 @@ import render
 R = pathlib.Path(__file__).parent.parent
 MIN, MAX_DOCS = 50, 25          # ponytail: fixed caps, make env vars if needed
 HAIKU, SONNET = "claude-haiku-5-5", "claude-sonnet-5-5"
-GREENHOUSE = ["n26", "raisin", "wise", "traderepublic", "sumup", "adyen", "stripe", "bitpanda", "tomorrow", "taxfix", "getyourguide", "celonis"]  # board tokens; 404s skipped
+GREENHOUSE = ["n26", "raisin", "wise", "traderepublic", "sumup", "adyen", "stripe", "bitpanda", "tomorrow", "getyourguide", "celonis"]  # board tokens; 404s skipped
 LEVER = []
 cl = anthropic.Anthropic()
 cv = "\n".join(p.text for p in Document(next((R / "cv").glob("*.docx"))).paragraphs)
@@ -61,6 +61,7 @@ DOC_SYS = ("Write a tailored application for the candidate. Be optimistic: bridg
            '"email_to":"address from posting or empty","email_subject":"","email_body":"short, paragraphs separated by blank line",'
            '"verify":["each claim you added that is not in the CV"]}')
 
+MINI = re.compile(r"mini-?job|geringf(ü|ue)gig|450.?€|538.?€|556.?€|603.?€|520.?€", re.I)
 def process(j):
     s = ask(HAIKU, SCORE_SYS, f"CV:\n{cv}\n\nEXTRA TRUE FACTS (also usable):\n{extra}\n\nJOB: {j['title']} @ {j['company']}\n{j['desc'][:2500]}", 2000)
     mini = bool(MINI.search(j["title"] + " " + (j["desc"] or "")[:3000]))

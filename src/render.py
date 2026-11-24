@@ -1,12 +1,12 @@
 """Structured JSON -> professional LaTeX-style PDFs (weasyprint)."""
 import html, weasyprint
 e = lambda s: html.escape(str(s or ""))
-CSS = """@page{size:A4;margin:16mm 18mm}
-body{font:10pt/1.38 'Latin Modern Roman','CMU Serif','Times New Roman',serif;color:#1a1a1a}
+CSS = """@page{size:A4;margin:12mm 16mm}
+body{font:9.6pt/1.3 'Latin Modern Roman','CMU Serif','Times New Roman',serif;color:#1a1a1a}
 h1{text-align:center;font-size:25pt;font-weight:normal;font-variant:small-caps;letter-spacing:1.5pt;margin:0}
 .ct{text-align:center;font-size:9pt;margin:3pt 0 6pt;color:#333}.ct span+span:before{content:'  ·  '}
-h2{font-size:11pt;font-weight:bold;font-variant:small-caps;letter-spacing:1pt;border-bottom:.7pt solid #1a1a1a;margin:10pt 0 4pt;padding-bottom:1pt}
-.r{display:flex;justify-content:space-between;margin-top:5pt}.r b{font-size:10.5pt}.r i,.r em{font-size:9.5pt}
+h2{font-size:11pt;font-weight:bold;font-variant:small-caps;letter-spacing:1pt;border-bottom:.7pt solid #1a1a1a;margin:7pt 0 3pt;padding-bottom:1pt}
+.r{display:flex;justify-content:space-between;margin-top:3.5pt}.r b{font-size:10.5pt}.r i,.r em{font-size:9.5pt}
 .o{font-style:italic;margin:0}ul{margin:2pt 0 2pt;padding-left:13pt}li{margin:1pt 0}p{margin:2pt 0}
 .sk{margin:1.5pt 0}.sk b{display:inline-block;min-width:92pt}
 .L{font-size:10.5pt;line-height:1.5}.L .from{text-align:right;font-size:9.5pt;margin-bottom:22pt}.L .to{margin-bottom:14pt}
