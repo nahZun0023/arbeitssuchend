@@ -1,5 +1,5 @@
 """Fetch Berlin jobs -> Haiku score -> Sonnet docs for score>=MIN -> optional PR per job."""
-import json, os, re, xml.etree.ElementTree as ET, subprocess, sys, html, pathlib, requests, anthropic
+import json, os, re, time, xml.etree.ElementTree as ET, subprocess, sys, html, pathlib, requests, anthropic
 from docx import Document
 import render
 
@@ -24,10 +24,14 @@ db_f = R / "jobs.json"
 db = json.loads(db_f.read_text()) if db_f.exists() else {}
 
 def get(url):
-    try:
-        r = requests.get(url, timeout=30); r.raise_for_status(); return r.json()
-    except Exception as e:
-        print("skip", url, e); return None
+    for i in range(3):
+        try:
+            r = requests.get(url, timeout=30)
+            if r.status_code == 429: time.sleep(5 * (i + 1)); continue
+            r.raise_for_status(); return r.json()
+        except Exception as e:
+            print("skip", url, e); return None
+    print("skip (429)", url)
 
 def clean(s): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or "")))[:6000].strip()
 
@@ -36,6 +40,7 @@ berlin = lambda x: "berlin" in (x or "").lower()
 def fetch():
     jobs = []
     for p in range(1, 16):
+        time.sleep(1)  # be polite to Arbeitnow
         page = (get(f"https://www.arbeitnow.com/api/job-board-api?page={p}") or {}).get("data", [])
         if not page: break
         for j in page:
@@ -76,7 +81,7 @@ def ask(model, system, user, max_tokens):
     else:
         r = cl.messages.create(model=model, max_tokens=max_tokens, system=system, messages=[{"role": "user", "content": user}])
         t = "".join(b.text for b in r.content if b.type == "text"); TOK[0] += r.usage.input_tokens; TOK[1] += r.usage.output_tokens
-    return json.loads(re.search(r"\{.*\}", t, re.S).group(0))
+    return json.JSONDecoder().raw_decode(t[t.index("{"):])[0]
 
 SCORE_SYS = ("You match a candidate CV to a job. Be OPTIMISTIC: the CV is generalist, so assume plausible adjacent "
              "skills. The candidate urgently needs income: be extra generous (+15) for Minijobs, part-time and entry-level admin/office/support/finance-ops roles she can plausibly do. ALSO score high (65+) for casual small jobs: cafe/barista/service/Aushilfe, English-speaking roles, tutoring English or Bengali, teaching/tutoring coding or Excel/SQL basics, and student-type helper jobs; use category names like Cafe, Tutoring, Teaching. Prefer English-speaking roles; German roles need <=B1/B2 German (candidate has B1). "
@@ -140,18 +145,23 @@ if __name__ == "__main__":
     new = [j for j in fetch() if j["id"] not in db and not JUNK.search(j["title"]) and (KEEP.search(j["title"]) or not SKIP.search(j["title"]))]
     print(len(new), "new Berlin jobs")
     docs = 0
-    for j in new:
-        full = j["desc"]
-        try:
-            s = process(j)
-        except Exception as e:
-            print("score fail", j["id"], e); continue
-        print(j["score"], j["title"], "@", j["company"])
-        if j["score"] >= MIN and docs >= MAX_DOCS: continue  # over cap: not saved, retried next run
-        db[j["id"]] = j
-        if j["score"] >= MIN:
-            docs += 1
-            o, _ = write_docs(j, full)
-            if make_pr: pr(j, o)
-    db_f.write_text(json.dumps(db, indent=1, ensure_ascii=False)); dashboard()
+    try:
+        for j in new:
+            full = j["desc"]
+            try:
+                s = process(j)
+            except Exception as e:
+                print("score fail", j["id"], e); continue
+            print(j["score"], j["title"], "@", j["company"])
+            if j["score"] >= MIN:
+                if docs >= MAX_DOCS: continue  # over cap: not saved, retried next run
+                try:
+                    o, _ = write_docs(j, full)
+                    if make_pr: pr(j, o)
+                except Exception as e:
+                    print("docs fail", j["id"], e); continue  # not saved, retried next run
+                docs += 1
+            db[j["id"]] = j
+    finally:
+        db_f.write_text(json.dumps(db, indent=1, ensure_ascii=False)); dashboard()
     print(f"tokens in={TOK[0]} out={TOK[1]}")
