@@ -1,0 +1,15 @@
+# Verify before sending
+- [ ] Added 'Business student' in summary to align with Werkstudent role; actually holds a Master's degree, not currently enrolled.
+- [ ] Mentioned 'contract documentation' in summary; CV does not explicitly list contract management experience, though document review is implied.
+- [ ] Claimed 'SAP and contract management skills' in summary; these are not in the CV and should be verified.
+- [ ] Stated 'experienced in contract documentation' in summary; CV does not specify contracts, though trade finance documents are mentioned.
+- [ ] Highlighted 'stakeholder communication' in HSBC bullet; CV mentions senior-stakeholder communication, but the bullet rephrases it.
+- [ ] Added 'flexible early start' in cover letter; actual availability from 01.02.2027 per job posting, but user may be available earlier – verify.
+- [ ] Mentioned 'SQL (basic)' in skills; CV states 'Learning SQL', so level is basic.
+- [ ] Used 'offer and price research' in skills; CV does not explicitly mention offer/price research, though trade finance experience may include similar tasks.
+- [ ] Claimed 'presentation preparation' in skills; CV mentions 'preparing presentations' not explicitly, but has 'presenting investigative findings' and 'presentations' in cover letter – verify.
+- [ ] Stated 'zero-breach compliance record' in bullets; CV includes it, so it's accurate.
+- [ ] Added 'reducing escalation handling time by approximately 30%' in bullets; CV includes this, so it's accurate.
+- [ ] Claimed 'increasing youth engagement through targeted social media content' in bullets; CV includes it, so it's accurate.
+- [ ] Mentioned 'customer tax certificates for 50+ accounts' in bullets; CV includes it, so it's accurate.
+- [ ] Stated 'self-studying German AML regulation and SQL' in bullets; CV includes it, so it's accurate.
