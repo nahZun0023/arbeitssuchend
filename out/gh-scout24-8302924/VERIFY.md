@@ -1,0 +1,10 @@
+# Verify before sending
+- [ ] Deutschkenntnisse auf B1-Niveau (nicht C2, wie in der Stellenanzeige gefordert)
+- [ ] Canva und CapCut als Grundkenntnisse (nicht explizit im CV genannt)
+- [ ] Erfahrung mit TikTok und Facebook (nicht explizit im CV genannt, nur Instagram)
+- [ ] Immatrikulationsstatus an einer Hochschule für mindestens ein weiteres Jahr (nicht im CV angegeben)
+- [ ] Verfügbarkeit für 20 Stunden pro Woche (nicht im CV angegeben)
+- [ ] Bereitschaft, die Marke vor der Kamera zu repräsentieren (nicht im CV angegeben)
+- [ ] Erfahrung mit KI-Tools (nicht im CV angegeben)
+- [ ] Positive Ausstrahlung und Freude an Kameraarbeit (nicht im CV angegeben)
+- [ ] Bereitschaft, das Social-Media-Team auch außerhalb von Berlin zu unterstützen (nicht im CV angegeben)
