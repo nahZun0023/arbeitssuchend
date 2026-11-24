@@ -1113,27 +1113,6 @@
    "Posting is in German and requires customer-facing work, while the candidate holds B1 German"
   ]
  },
- "an-finance-manager-berlin-265593": {
-  "id": "an-finance-manager-berlin-265593",
-  "title": "Finance Manager (m/f/x)",
-  "company": "Nickel",
-  "url": "https://www.arbeitnow.com/jobs/companies/nickel/finance-manager-berlin-265593",
-  "desc": null,
-  "mini": false,
-  "score": 52,
-  "reason": "Her finance degree, HSBC trade-finance and KYC/tax-certificate work, and C2 English give a partial fit, but the role needs hands-on accounting close, budgeting, cash-flow control and German tax/HGB reporting, which her CV lacks.",
-  "english_ok": true,
-  "category": "Finance Management",
-  "gaps": [
-   "No hands-on accounting, month-end/year-end close, or financial statement experience",
-   "No budgeting, FP&A, or P&L/ROI challenge experience",
-   "No German tax or financial regulatory reporting knowledge (HGB, German tax rules)",
-   "No treasury or cash-flow management experience",
-   "No external auditor liaison experience",
-   "Manager-level role; her experience is analyst-level",
-   "German at B1 may limit German-language reporting and stakeholder work"
-  ]
- },
  "an-werkstudent-kundensupport-berlin-293146": {
   "id": "an-werkstudent-kundensupport-berlin-293146",
   "title": "Werkstudent Kundensupport (m/w/d)",
@@ -2551,44 +2530,6 @@
    "No demonstrated consumer-facing or creative marketing track record beyond a small social media pilot"
   ]
  },
- "gh-raisin-4949391101": {
-  "id": "gh-raisin-4949391101",
-  "title": "AFC Advisory Manager (f/m/d)",
-  "company": "raisin",
-  "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/4949391101",
-  "desc": null,
-  "mini": false,
-  "score": 64,
-  "reason": "Strong hands-on AML/CTF, sanctions and KYC background from HSBC, with some team-leadership and audit-readiness exposure, but limited senior/manager scope, no direct outsourcing or framework-governance experience, and only B1 German for a Berlin role.",
-  "english_ok": true,
-  "category": "AML Compliance",
-  "gaps": [
-   "No formal people-management or manager-level title; the role is an Advisory Manager position",
-   "No direct experience with AML outsourcing governance or third-party oversight",
-   "Limited hands-on experience with framework/policy development and governance",
-   "German regulatory knowledge (GwG, BaFin) is self-study only, and German is B1",
-   "Audit coordination experience is mainly inspection support, not leading internal/external audits"
-  ]
- },
- "gh-raisin-5017767101": {
-  "id": "gh-raisin-5017767101",
-  "title": "B2B Partner Operations Manager (m/f/d)",
-  "company": "raisin",
-  "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5017767101",
-  "desc": null,
-  "mini": false,
-  "score": 55,
-  "reason": "Her HSBC process-optimisation, knowledge-base building, team leadership and Excel/reporting background map plausibly onto a process-scaling partner ops role, but she lacks direct B2B partner, CRM, and SLA-management experience and the posting is largely in German at a level above her B1.",
-  "english_ok": true,
-  "category": "Operations Management",
-  "gaps": [
-   "No direct B2B partner or relationship-management experience",
-   "No CRM platform experience mentioned (e.g., Salesforce, HubSpot)",
-   "German at B1 versus a posting written largely in German",
-   "No outsourcing controlling or SLA management background",
-   "Limited automation experience beyond Excel (SQL still in progress)"
-  ]
- },
  "gh-raisin-4950903101": {
   "id": "gh-raisin-4950903101",
   "title": "Corporate Communications Manager (m/f/d)",
@@ -2663,42 +2604,6 @@
    "No vendor or third-party management experience",
    "Team leadership limited to 8-10 analysts, below the scale this role requires",
    "Recent career break with self-study rather than current operational work"
-  ]
- },
- "gh-raisin-5043710101": {
-  "id": "gh-raisin-5043710101",
-  "title": "(Junior) CS Operations Manager - Legal and Complaints (m/f/d)",
-  "company": "raisin",
-  "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5043710101",
-  "desc": null,
-  "mini": false,
-  "score": 60,
-  "reason": "Her AML/KYC case-escalation, documentation and stakeholder-communication experience transfers well to complaint and legal case management, though the role's German-language customer work and lack of GDPR or complaints-handling experience are real gaps.",
-  "english_ok": true,
-  "category": "Compliance Operations",
-  "gaps": [
-   "German at B1 likely falls short of the B2/C1 needed for complaints in German-speaking markets",
-   "No direct complaints-handling or customer-service case management experience",
-   "No documented GDPR/data-privacy request handling experience",
-   "No formal legal background for legal triage",
-   "Limited evidence of root-cause analysis or operations-management experience"
-  ]
- },
- "gh-raisin-5009694101": {
-  "id": "gh-raisin-5009694101",
-  "title": "(Junior) Customer Service Complaints Agent - German Speaking (m/f/d)",
-  "company": "raisin",
-  "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5009694101",
-  "desc": null,
-  "mini": false,
-  "score": 58,
-  "reason": "Her banking operations, escalation handling, and root-cause documentation are good adjacent skills for a junior complaints role at a Berlin fintech, but the role needs German-speaking customer communication and she holds only B1.",
-  "english_ok": true,
-  "category": "Customer Service",
-  "gaps": [
-   "German at B1 may fall short of the fluency needed for German-speaking complaint handling (C1 or native is often expected)",
-   "No direct customer complaints or call-centre experience on the CV",
-   "Posting is truncated, so the full German language requirement is unconfirmed"
   ]
  },
  "gh-raisin-5030090101": {
@@ -3710,25 +3615,6 @@
    "No design systems experience",
    "Senior-level role requires years of hands-on product design, which the CV does not show",
    "Qualitative research skills (interviews, thematic coding) are only partially transferable to usability testing and behavioural analysis"
-  ]
- },
- "gh-bitpanda-5025155101": {
-  "id": "gh-bitpanda-5025155101",
-  "title": "Senior Specialist, Assurance and Audit Coordination",
-  "company": "bitpanda",
-  "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5025155101",
-  "desc": null,
-  "mini": false,
-  "score": 62,
-  "reason": "Her HSBC AML/KYC evidence-review and documentation work, plus Excel and audit-support experience, are a plausible fit for audit evidence coordination, though the role centres on ICT and security assurance she has not worked in.",
-  "english_ok": true,
-  "category": "Compliance Audit",
-  "gaps": [
-   "No direct audit coordination or audit-calendar administration experience",
-   "No ICT risk, information security, or TPRM background",
-   "Limited exposure to ISO 27001, SOC 2, or DORA frameworks",
-   "Career gap since 2018 in financial roles, with the Master's and recent self-study being non-operational",
-   "Senior-level title, while her most recent operational role was an analyst position"
   ]
  },
  "gh-bitpanda-5003324101": {
