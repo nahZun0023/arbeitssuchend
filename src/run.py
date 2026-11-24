@@ -89,7 +89,7 @@ def pr(j, o):
 
 def dashboard():
     try:
-        prs = {p["headRefName"]: p for p in json.loads(subprocess.run(["gh", "pr", "list", "--state", "all", "--limit", "500", "--json", "headRefName,state,number,url"], cwd=R, capture_output=True, text=True, check=True).stdout)}
+        prs = {p["headRefName"]: p for p in sorted(json.loads(subprocess.run(["gh", "pr", "list", "--state", "all", "--limit", "500", "--json", "headRefName,state,number,url"], cwd=R, capture_output=True, text=True, check=True).stdout), key=lambda p: ["CLOSED", "MERGED", "OPEN"].index(p["state"]))}
     except Exception: prs = {}
     st = {"OPEN": "📝 to apply", "MERGED": "✅ applied", "CLOSED": "⏭ skipped"}
     rows = sorted(db.values(), key=lambda j: -j["score"])
