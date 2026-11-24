@@ -22,7 +22,7 @@ if not PROVIDERS: sys.exit("set DEEPSEEK_API_KEY")
 cv = "\n".join(p.text for p in Document(next((R / "cv").glob("*.docx"))).paragraphs)
 extra = next(iter((R / "cv").glob("extra.md")), None)
 extra = extra.read_text() if extra else ""
-JUNK = re.compile(r"refer|open application|initiativ|talent pool|werkstudent.*(bau|stahl)", re.I)
+JUNK = re.compile(r"verdien|am tag|pro tag|schnell geld|heimarbeit|refer|open application|initiativ|talent pool|werkstudent.*(bau|stahl)", re.I)
 SKIP = re.compile(r"engineer|developer|devops|\bsre\b|architect|data scien|machine learning|designer|\bcto\b|software|frontend|backend|full.?stack|physic|chemi|mechanic|electric", re.I)
 KEEP = re.compile(r"teach|tutor|nachhilfe|trainer|instructor|lehr", re.I)
 TOK = [0, 0]
