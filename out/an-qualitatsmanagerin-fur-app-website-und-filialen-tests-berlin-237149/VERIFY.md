@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] No email address is given in the posting, so email_to is empty. Apply through the online form on Arbeitnow or the Probantica site.
+- [ ] Process testing and step-by-step checking: bridged from HSBC alert and case reviews. You have not done customer-facing app, website or branch tests.
+- [ ] Recording timestamps and screenshots: not in your CV. Only say this if you have done it, or it is a common part of your past documentation work.
+- [ ] Meeting deadlines and reliability: supported by your daily high-volume work, but not stated as a separate achievement.
+- [ ] Ability to write short, clear reports in German: based on your CV reports and case documentation. Your German is B1, so check the wording.
+- [ ] You own a smartphone or laptop with internet access. The posting requires this, but your CV does not say it. Confirm before applying.
+- [ ] Availability for a Minijob or part-time role (up to 20 hours per week): from your stated openness to casual work. Confirm your real availability.
+- [ ] SQL basics: your CV says you are learning SQL. Do not claim more than basic knowledge.
+- [ ] Claim that you ask questions when something is unclear: a general approach, not a stated fact. Confirm it fits you.
+- [ ] Your English tutoring and coding basics help were left out because they do not match this role.
