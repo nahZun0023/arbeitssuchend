@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] Claimed 3+ years at HSBC in CV
+- [ ] Claimed experience in managing pipelines, presenting to senior stakeholders (CV mentions senior-stakeholder communication)
+- [ ] Claimed exceeding targets (CV mentions processing 50-60 transactions, but not explicit target exceeding)
+- [ ] Claimed zero-error record (CV mentions zero-breach compliance record, similar)
+- [ ] Claimed building internal knowledge base cutting escalation time by 30% (CV mentions this)
+- [ ] Claimed German B1 certified (CV states B1, Certified)
+- [ ] Claimed English C2 (CV states C2)
+- [ ] Claimed degree in Peace and Conflict Studies and BBA Finance (from CV)
+- [ ] Claimed sales skills not explicitly in CV but derived from client-facing roles and communication
+- [ ] Claimed entrepreneurial mindset from CV? Not directly, but can be inferred from project leadership and initiative
