@@ -1,4 +1,4 @@
-"""Fetch Berlin jobs -> Haiku score -> Sonnet docs for score>=MIN -> optional PR per job."""
+"""Fetch Berlin jobs -> LLM score -> LLM docs for score>=MIN -> optional PR per job."""
 import json, os, re, time, xml.etree.ElementTree as ET, subprocess, sys, html, pathlib, requests
 from docx import Document
 import render
@@ -6,14 +6,19 @@ import render
 R = pathlib.Path(__file__).parent.parent
 MIN, MAX_DOCS = 50, 25          # ponytail: fixed caps, make env vars if needed
 HAIKU = SONNET = None  # legacy args of ask(); model chosen by provider below
-# Providers tried in order; falls through on error/limit. ponytail: no Anthropic any more, keys: OPENCODE_API_KEY, DEEPSEEK_API_KEY
+GREENHOUSE = "n26 raisin traderepublic bitpanda sumup wise adyen stripe grover wooga scout24 freenow mongodb solarisbank moonfare finom gocardless ebury coinbase ledgy complyadvantage fourthline idnow veriff feedzai pawapay alloy blockchain celonis contentful hellofresh".split()
+ASHBY = "qonto billie upvest moss pleo mollie trustly airwallex circle swan lunar sardine hawk quantexa getyourguide flink forto babbel enpal parloa langdock knowunity deepl steuerbot doctolib".split()
+RECRUITEE = ["bunq", "personio"]
+PERSONIO = ["penta", "vivid", "banxware", "clark", "personio", "orderbird", "bonify", "juna"]
+LEVER = ["alloy", "researchgate", "spotify"]
+WORKABLE = ["viva"]
+ADZUNA_Q = ["minijob", "aushilfe cafe", "barista", "nachhilfe", "english tutor", "teaching assistant coding", "werkstudent", "compliance", "aml", "kyc", "customer support english", "english speaking"]
+# Providers (OpenAI-compatible), tried in order. ponytail: DeepSeek only; add tuples to extend.
 PROVIDERS = [p for p in (
-    ("opencode", os.environ.get("OPENCODE_API_KEY"), "https://opencode.ai/inference/go/openai/v1/chat/completions",
-     os.environ.get("OC_MODEL", "deepseek-v4.1-flash"), {}),
     ("deepseek", os.environ.get("DEEPSEEK_API_KEY"), "https://api.deepseek.com/chat/completions",
      os.environ.get("DEEPSEEK_MODEL", "deepseek-flash"), {"thinking": {"type": "disabled"}, "response_format": {"type": "json_object"}}),
 ) if p[1]]
-if not PROVIDERS: sys.exit("set OPENCODE_API_KEY and/or DEEPSEEK_API_KEY")
+if not PROVIDERS: sys.exit("set DEEPSEEK_API_KEY")
 cv = "\n".join(p.text for p in Document(next((R / "cv").glob("*.docx"))).paragraphs)
 extra = next(iter((R / "cv").glob("extra.md")), None)
 extra = extra.read_text() if extra else ""
@@ -71,7 +76,16 @@ def fetch():
             if berlin(x.findtext("office")):
                 d = " ".join(v.text or "" for v in x.iter("value"))
                 jobs.append(dict(id=f"pe-{b}-{x.findtext('id')}", title=x.findtext("name"), company=b, url=f"https://{b}.jobs.personio.de/job/{x.findtext('id')}", desc=clean(d)))
-    return jobs
+    for b in WORKABLE:
+        for j in (get(f"https://apply.workable.com/api/v1/widget/accounts/{b}?details=true") or {}).get("jobs", []):
+            if berlin(j.get("city")):
+                jobs.append(dict(id=f"wk-{b}-{j['shortcode']}", title=j["title"], company=b, url=j["url"], desc=clean(j.get("description"))))
+    aid, akey = os.environ.get("ADZUNA_APP_ID"), os.environ.get("ADZUNA_APP_KEY")
+    for q in ADZUNA_Q if aid and akey else []:  # free key: developer.adzuna.com (aggregates many German boards)
+        for pg in (1, 2):
+            for j in (get(f"https://api.adzuna.com/v1/api/jobs/de/search/{pg}?app_id={aid}&app_key={akey}&where=Berlin&distance=15&results_per_page=50&max_days_old=14&what={requests.utils.quote(q)}") or {}).get("results", []):
+                jobs.append(dict(id=f"az-{j['id']}", title=clean(j["title"]), company=(j.get("company") or {}).get("display_name", ""), url=j["redirect_url"], desc=clean(j.get("description"))))
+    return list({j["id"]: j for j in jobs}.values())
 
 def ask(_model, system, user, max_tokens):
     err = None
