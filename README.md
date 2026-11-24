@@ -1,6 +1,6 @@
 # Berlin job dashboard
 
-Scanned **197** · matched ≥50: **17** · 📝 to apply **17** · ✅ applied **0** · ⏭ skipped **0**
+Scanned **208** · matched ≥50: **17** · 📝 to apply **17** · ✅ applied **0** · ⏭ skipped **0**
 
 _Workflow: open PR = ready to review/send. **Merge the PR once you've applied**; close it to skip._
 
