@@ -26,6 +26,8 @@ JUNK = re.compile(r"verdien|am tag|pro tag|schnell geld|heimarbeit|refer|open ap
 SKIP = re.compile(r"engineer|developer|devops|\bsre\b|architect|data scien|machine learning|designer|\bcto\b|software|frontend|backend|full.?stack|physic|chemi|mechanic|electric", re.I)
 KEEP = re.compile(r"teach|tutor|nachhilfe|trainer|instructor|lehr", re.I)
 TOK = [0, 0]
+SMALL = {"Minijob", "Cafe", "Tutoring", "Teaching"}
+def thr(j): return 40 if j.get("mini") or j.get("category") in SMALL else MIN  # optimistic bar for casual jobs
 db_f = R / "jobs.json"
 db = json.loads(db_f.read_text()) if db_f.exists() else {}
 
@@ -148,7 +150,7 @@ def dashboard():
     except Exception: prs = {}
     st = {"OPEN": "📝 to apply", "MERGED": "✅ applied", "CLOSED": "⏭ skipped"}
     rows = sorted(db.values(), key=lambda j: -j["score"])
-    hit = [j for j in rows if j["score"] >= MIN]
+    hit = [j for j in rows if j["score"] >= thr(j)]
     cnt = lambda k: sum(1 for j in hit if prs.get("job/" + j["id"], {}).get("state") == k)
     out = [f"# Berlin job dashboard\n\nScanned **{len(rows)}** · matched ≥{MIN}: **{len(hit)}** · 📝 to apply **{cnt('OPEN')}** · ✅ applied **{cnt('MERGED')}** · ⏭ skipped **{cnt('CLOSED')}**\n",
            "_Workflow: open PR = ready to review/send. **Merge the PR once you've applied**; close it to skip._\n",
@@ -171,7 +173,7 @@ if __name__ == "__main__":
             except Exception as e:
                 print("score fail", j["id"], e); continue
             print(j["score"], j["title"], "@", j["company"])
-            if j["score"] >= MIN:
+            if j["score"] >= thr(j):
                 if docs >= MAX_DOCS: continue  # over cap: not saved, retried next run
                 try:
                     o, _ = write_docs(j, full)
