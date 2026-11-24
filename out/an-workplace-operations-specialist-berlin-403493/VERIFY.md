@@ -1,0 +1,17 @@
+# Verify before sending
+- [ ] Summary phrase 'SLA-minded delivery' in skills: SLAs are not mentioned in the CV; it reframes HSBC service-standard work.
+- [ ] Skill 'vendor and partner communication': CV mentions screening tools (World-Check, SEA Search) but not vendor management.
+- [ ] Skill 'SLA-minded delivery' and 'escalation management' wording is reframed from CV content, not a stated SLA role.
+- [ ] 'Service coordination' and 'Admin & Finance' labels are reframed from team coordination and trade documentation; no facilities or building management experience is claimed.
+- [ ] 'Team huddles' and 'daily huddles' come from the CV; 'kept service delivery consistent and on schedule' is an inferred outcome.
+- [ ] 'Financial planning' in skills comes from the EXIST project description; no formal budgeting or purchase-order experience is claimed.
+- [ ] Cover letter: 'keen to learn Jira' is a stated interest, not experience.
+- [ ] Cover letter: 'build on my Microsoft 365 and Asana experience with G-Suite tools' implies transfer; no Google Workspace experience is in the CV.
+- [ ] Cover letter: 'enjoy working in English at a high level' is a soft claim based on English C2.
+- [ ] Cover letter: 'continuing to improve my German' reflects the CV's upskilling note and German B1 certification.
+- [ ] Cover letter: 'a federally funded scholarship project' is from the EXIST scholarship (BMWK) in the CV.
+- [ ] Cover letter: 'balanced many urgent demands at once' is an inferred soft-skill claim, not explicitly stated.
+- [ ] Cover letter: 'organise information for everyday users' is an inferred link from the knowledge database and outreach pilot.
+- [ ] Email body: no recipient address was in the posting, so email_to is empty and the message is for use once an address is found.
+- [ ] Removed from CV for space: the 2025–present career break entry and the open-to-casual-work and English-tutoring facts.
+- [ ] Relocation or availability to start: not stated; nothing added.
