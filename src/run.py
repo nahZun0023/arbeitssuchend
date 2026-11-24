@@ -1,18 +1,19 @@
 """Fetch Berlin jobs -> Haiku score -> Sonnet docs for score>=MIN -> optional PR per job."""
-import json, os, re, time, xml.etree.ElementTree as ET, subprocess, sys, html, pathlib, requests, anthropic
+import json, os, re, time, xml.etree.ElementTree as ET, subprocess, sys, html, pathlib, requests
 from docx import Document
 import render
 
 R = pathlib.Path(__file__).parent.parent
 MIN, MAX_DOCS = 50, 25          # ponytail: fixed caps, make env vars if needed
-HAIKU = SONNET = "claude-haiku-5-5"  # ponytail: Haiku for everything (cheapest); set OC_MODEL + OPENCODE_API_KEY to use OpenCode Go instead
-OC_KEY, OC_MODEL = os.environ.get("OPENCODE_API_KEY"), os.environ.get("OC_MODEL", "deepseek-v4.1-flash")
-GREENHOUSE = "n26 raisin traderepublic bitpanda sumup wise adyen stripe solarisbank moonfare finom gocardless ebury coinbase ledgy complyadvantage fourthline idnow veriff feedzai pawapay alloy blockchain celonis contentful hellofresh".split()
-ASHBY = "qonto billie upvest moss pleo mollie trustly airwallex circle swan lunar sardine hawk quantexa getyourguide flink".split()
-RECRUITEE = ["bunq"]
-PERSONIO = ["penta", "vivid", "banxware"]
-LEVER = ["alloy"]
-cl = None if OC_KEY else anthropic.Anthropic()
+HAIKU = SONNET = None  # legacy args of ask(); model chosen by provider below
+# Providers tried in order; falls through on error/limit. ponytail: no Anthropic any more, keys: OPENCODE_API_KEY, DEEPSEEK_API_KEY
+PROVIDERS = [p for p in (
+    ("opencode", os.environ.get("OPENCODE_API_KEY"), "https://opencode.ai/inference/go/openai/v1/chat/completions",
+     os.environ.get("OC_MODEL", "deepseek-v4.1-flash"), {}),
+    ("deepseek", os.environ.get("DEEPSEEK_API_KEY"), "https://api.deepseek.com/chat/completions",
+     os.environ.get("DEEPSEEK_MODEL", "deepseek-flash"), {"thinking": {"type": "disabled"}, "response_format": {"type": "json_object"}}),
+) if p[1]]
+if not PROVIDERS: sys.exit("set OPENCODE_API_KEY and/or DEEPSEEK_API_KEY")
 cv = "\n".join(p.text for p in Document(next((R / "cv").glob("*.docx"))).paragraphs)
 extra = next(iter((R / "cv").glob("extra.md")), None)
 extra = extra.read_text() if extra else ""
@@ -72,16 +73,19 @@ def fetch():
                 jobs.append(dict(id=f"pe-{b}-{x.findtext('id')}", title=x.findtext("name"), company=b, url=f"https://{b}.jobs.personio.de/job/{x.findtext('id')}", desc=clean(d)))
     return jobs
 
-def ask(model, system, user, max_tokens):
-    if OC_KEY:  # OpenCode Go, OpenAI-compatible; own UA as their docs ask
-        r = requests.post("https://opencode.ai/inference/go/openai/v1/chat/completions", timeout=180,
-                          headers={"Authorization": f"Bearer {OC_KEY}", "User-Agent": "arbeitssuchend/1.0"},
-                          json={"model": OC_MODEL, "max_tokens": max_tokens, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]})
-        r.raise_for_status(); t = r.json()["choices"][0]["message"]["content"]; u = r.json().get("usage", {}); TOK[0] += u.get("prompt_tokens", 0); TOK[1] += u.get("completion_tokens", 0)
-    else:
-        r = cl.messages.create(model=model, max_tokens=max_tokens, system=system, messages=[{"role": "user", "content": user}])
-        t = "".join(b.text for b in r.content if b.type == "text"); TOK[0] += r.usage.input_tokens; TOK[1] += r.usage.output_tokens
-    return json.JSONDecoder().raw_decode(t[t.index("{"):])[0]
+def ask(_model, system, user, max_tokens):
+    err = None
+    for name, key, url, model, extra in PROVIDERS:
+        try:
+            r = requests.post(url, timeout=240, headers={"Authorization": f"Bearer {key}", "User-Agent": "arbeitssuchend/1.0"},
+                              json={"model": model, "max_tokens": max_tokens, **extra,
+                                    "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]})
+            r.raise_for_status(); d = r.json(); t = d["choices"][0]["message"]["content"]
+            u = d.get("usage", {}); TOK[0] += u.get("prompt_tokens", 0); TOK[1] += u.get("completion_tokens", 0)
+            return json.JSONDecoder().raw_decode(t[t.index("{"):])[0]
+        except Exception as e:
+            err = e; print(f"{name} failed: {str(e)[:120]}")
+    raise err
 
 SCORE_SYS = ("You match a candidate CV to a job. Be OPTIMISTIC: the CV is generalist, so assume plausible adjacent "
              "skills. The candidate urgently needs income: be extra generous (+15) for Minijobs, part-time and entry-level admin/office/support/finance-ops roles she can plausibly do. ALSO score high (65+) for casual small jobs: cafe/barista/service/Aushilfe, English-speaking roles, tutoring English or Bengali, teaching/tutoring coding or Excel/SQL basics, and student-type helper jobs; use category names like Cafe, Tutoring, Teaching. Prefer English-speaking roles; German roles need <=B1/B2 German (candidate has B1). "
