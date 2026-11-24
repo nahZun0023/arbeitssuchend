@@ -1,14 +1,39 @@
 # Berlin job dashboard
 
-Scanned **937** · matched ≥50: **119** · 📝 to apply **118** · ✅ applied **0** · ⏭ skipped **0**
+Scanned **1108** · matched: **144** · 📝 to apply **143** · ✅ applied **0** · ⏭ skipped **0**
 
 _Workflow: open PR = ready to review/send. **Merge the PR once you've applied**; close it to skip._
 
 | Score | Job | Company | Category | Status | PR |
 |---|---|---|---|---|---|
+| 88 | [Appointment Setter / Studentische Aushilfe (m/w/d) – B2B-Vertrieb | Re](https://www.adzuna.de/details/5968806209?utm_medium=api&utm_source=87a4b16b) | fairplay-digital.com | Minijob | 📝 to apply | [#149](https://github.com/nahZun0023/arbeitssuchend/pull/149) |
+| 88 | [Servicekraft Gastronomie Berlin-Spandau](https://www.adzuna.de/details/5973686856?utm_medium=api&utm_source=87a4b16b) | Evangelisches Waldkrankenhaus Spandau | Cafe | 📝 to apply | [#150](https://github.com/nahZun0023/arbeitssuchend/pull/150) |
+| 88 | [Nachhilfelehrer/in](https://www.adzuna.de/details/5971822078?utm_medium=api&utm_source=87a4b16b) | Der Nachhilfe-Coach | Tutoring | 📝 to apply | [#151](https://github.com/nahZun0023/arbeitssuchend/pull/151) |
+| 88 | [Nachhilfelehrer in Berlin-Friedrichshain (m/w/d)](https://www.adzuna.de/details/5966174722?utm_medium=api&utm_source=87a4b16b) | Schülerhilfe & Co. KG | Tutoring | 📝 to apply | [#152](https://github.com/nahZun0023/arbeitssuchend/pull/152) |
+| 88 | [Nachhilfelehrer in Berlin-Karow (m/w/d)](https://www.adzuna.de/details/5964815148?utm_medium=api&utm_source=87a4b16b) | Schülerhilfe & Co. KG | Tutoring | 📝 to apply | [#153](https://github.com/nahZun0023/arbeitssuchend/pull/153) |
 | 85 | [Workplace Operations Specialist](https://jobs.ashbyhq.com/GetYourGuide/439355c8-cd11-4a5b-87c1-ae69f05d2c38) | getyourguide | Workplace Ops | 📝 to apply | [#91](https://github.com/nahZun0023/arbeitssuchend/pull/91) |
+| 85 | [Bürohilfskraft als Minijob (M/W/D)](https://www.adzuna.de/details/5970276817?utm_medium=api&utm_source=87a4b16b) | Sidra Rashrash Casemio | Minijob | 📝 to apply | [#154](https://github.com/nahZun0023/arbeitssuchend/pull/154) |
+| 85 | [UNBEFRISTET Spüler m/w/d gesucht für ein Café](https://www.adzuna.de/details/5960004134?utm_medium=api&utm_source=87a4b16b) | PerZukunft Arbeitsvermittlung GmbH & Co. KG | Cafe | 📝 to apply | [#155](https://github.com/nahZun0023/arbeitssuchend/pull/155) |
+| 85 | [Küchenhelfer (m/w/d) - kleines Berliner Café - Sucht Sie!](https://www.adzuna.de/details/5965381277?utm_medium=api&utm_source=87a4b16b) | PerZukunft Arbeitsvermittlung GmbH & Co. KG | Cafe | 📝 to apply | [#156](https://github.com/nahZun0023/arbeitssuchend/pull/156) |
+| 85 | [Servicekraft m/w/d - Cateringunternehmen Vollzeit](https://www.adzuna.de/details/5972584380?utm_medium=api&utm_source=87a4b16b) | PerZukunft Arbeitsvermittlung GmbH & Co. KG | Cafe | 📝 to apply | [#157](https://github.com/nahZun0023/arbeitssuchend/pull/157) |
+| 85 | [Cafelounge sucht Servicekraft (m/w/d) ohne Wochenende](https://www.adzuna.de/details/5965381679?utm_medium=api&utm_source=87a4b16b) | PerZukunft Arbeitsvermittlung GmbH & Co. KG | Cafe | 📝 to apply | [#158](https://github.com/nahZun0023/arbeitssuchend/pull/158) |
+| 85 | [Nachhilfelehrer/in](https://www.adzuna.de/details/5972460112?utm_medium=api&utm_source=87a4b16b) | Der Nachhilfe-Coach | Tutoring | 📝 to apply | [#159](https://github.com/nahZun0023/arbeitssuchend/pull/159) |
+| 85 | [Herrscherin](https://www.adzuna.de/details/5976238508?utm_medium=api&utm_source=87a4b16b) | MaikDienAG | Minijob | 📝 to apply | [#160](https://github.com/nahZun0023/arbeitssuchend/pull/160) |
+| 84 | [Küchenhelfer m/w/d - Café mit Imbiss - ab 17,38 €/ Stunde](https://www.adzuna.de/details/5972584489?utm_medium=api&utm_source=87a4b16b) | PerZukunft Arbeitsvermittlung GmbH & Co. KG | Cafe | 📝 to apply | [#161](https://github.com/nahZun0023/arbeitssuchend/pull/161) |
 | 82 | [Analyst Strategic Projects (w/m/d)](https://jobs.ashbyhq.com/enpal/56484971-c769-43fc-86c7-0c048ca3c808) | enpal | Analyst Projects | 📝 to apply | [#126](https://github.com/nahZun0023/arbeitssuchend/pull/126) |
 | 82 | [Working Student - IT Asset & Stock Management (x/f/m)](https://jobs.ashbyhq.com/doctolib/bc312b03-fa9f-4eb0-9e5e-11e14281f584) | doctolib | IT Support | 📝 to apply | [#147](https://github.com/nahZun0023/arbeitssuchend/pull/147) |
+| 82 | [Aushilfe Verkauf (m/w/d) Minijob](https://www.adzuna.de/details/5960566402?utm_medium=api&utm_source=87a4b16b) | McPaper AG | Minijob | 📝 to apply | [#162](https://github.com/nahZun0023/arbeitssuchend/pull/162) |
+| 82 | [Aushilfe Verkauf (m/w/d) Minijob](https://www.adzuna.de/details/5970664052?utm_medium=api&utm_source=87a4b16b) | McPaper AG | Minijob | 📝 to apply | [#163](https://github.com/nahZun0023/arbeitssuchend/pull/163) |
+| 82 | [Minijob / Aushilfe Verkauf (m/w/d)](https://www.adzuna.de/details/5964773026?utm_medium=api&utm_source=87a4b16b) | POCO Einrichtungsmärkte | Minijob | 📝 to apply | [#164](https://github.com/nahZun0023/arbeitssuchend/pull/164) |
+| 82 | [Servicekraft m/w/d - Cateringunternehmen](https://www.adzuna.de/details/5973674472?utm_medium=api&utm_source=87a4b16b) | PerZukunft Arbeitsvermittlung GmbH & Co. KG | Cafe | 📝 to apply | [#165](https://github.com/nahZun0023/arbeitssuchend/pull/165) |
+| 82 | [Nachhilfelehrer in Berlin-Baumschulenweg (m/w/d)](https://www.adzuna.de/details/5966170279?utm_medium=api&utm_source=87a4b16b) | Schülerhilfe & Co. KG | Tutoring | 📝 to apply | [#166](https://github.com/nahZun0023/arbeitssuchend/pull/166) |
+| 82 | [Nachhilfelehrer in Berlin-Köpenick (m/w/d)](https://www.adzuna.de/details/5964825834?utm_medium=api&utm_source=87a4b16b) | Schülerhilfe & Co. KG | Tutoring | 📝 to apply | [#167](https://github.com/nahZun0023/arbeitssuchend/pull/167) |
+| 80 | [Servicekraft Gastronomie | Minijob Berlin- Neukölln/ Tempelhof](https://www.adzuna.de/details/5970021153?utm_medium=api&utm_source=87a4b16b) | Pflege & Wohnen Sunpark | Minijob | 📝 to apply | [#168](https://github.com/nahZun0023/arbeitssuchend/pull/168) |
+| 80 | [Zeitung austragen, Vollzeitjob, Teilzeitjob oder Minijob in Berlin Ros](https://www.adzuna.de/details/5968530442?utm_medium=api&utm_source=87a4b16b) | GIZZImediaGmbH | Minijob | 📝 to apply | [#169](https://github.com/nahZun0023/arbeitssuchend/pull/169) |
+| 80 | [Kellner / Servicemitarbeiter m/w/d Gesucht](https://www.adzuna.de/details/5965381641?utm_medium=api&utm_source=87a4b16b) | PerZukunft Arbeitsvermittlung GmbH & Co. KG | Cafe | 📝 to apply | [#170](https://github.com/nahZun0023/arbeitssuchend/pull/170) |
+| 80 | [Servicekraft m/w/d - UNBEFRISTET!](https://www.adzuna.de/details/5968734288?utm_medium=api&utm_source=87a4b16b) | PerZukunft Arbeitsvermittlung GmbH & Co. KG | Cafe | 📝 to apply | [#171](https://github.com/nahZun0023/arbeitssuchend/pull/171) |
+| 80 | [Wir suchen DICH: Servicekraft - Kantine (m/w/d)](https://www.adzuna.de/details/5960004070?utm_medium=api&utm_source=87a4b16b) | PerZukunft Arbeitsvermittlung GmbH & Co. KG | Cafe | 📝 to apply | [#172](https://github.com/nahZun0023/arbeitssuchend/pull/172) |
+| 80 | [Servicekraft (m/w/d) Bankett-& Eventservice](https://www.adzuna.de/details/5976834066?utm_medium=api&utm_source=87a4b16b) | Einfach Personal Plauen GmbH | Minijob | 📝 to apply | [#173](https://github.com/nahZun0023/arbeitssuchend/pull/173) |
 | 78 | [Werkstudent Auftragsbearbeitung Service Center (m/w/d)   ](https://www.scout24.com/en/career/jobs/7390756?gh_jid=7390756) | scout24 | Office Admin | 📝 to apply | [#86](https://github.com/nahZun0023/arbeitssuchend/pull/86) |
 | 78 | [Finance Systems Intern](https://jobs.ashbyhq.com/parloa/6ed1789d-be4b-4337-9c0e-d8b9d49a40c1) | parloa | Finance Ops | 📝 to apply | [#134](https://github.com/nahZun0023/arbeitssuchend/pull/134) |
 | 78 | [CEO Office Intern - Special Projects](https://jobs.ashbyhq.com/knowunity/72721a4e-ffd9-4e7a-9345-db576b98900c) | knowunity | Office Intern | 📝 to apply | [#139](https://github.com/nahZun0023/arbeitssuchend/pull/139) |
