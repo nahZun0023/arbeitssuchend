@@ -1,0 +1,13 @@
+# Verify before sending
+- [ ] Added claim: 'Available immediately' – not explicitly stated in CV but implied by availability for Minijob/Teilzeit.
+- [ ] Added claim: 'willing to work shifts' – plausible for hospitality role, not in CV.
+- [ ] Added claim: 'experience in fast-paced, customer-facing environments' – inferred from HSBC and internship roles, though not explicitly described as customer-facing.
+- [ ] Added claim: 'excelled in customer service' – inferred from HSBC role but not directly stated.
+- [ ] Added claim: 'strong attention to detail' – inferred from zero-breach record and high-volume transaction processing.
+- [ ] Added claim: 'team collaboration' – inferred from team leadership and huddles.
+- [ ] Added claim: 'communication skills in German and English' – based on language proficiency listed.
+- [ ] Added claim: 'flexible' – not explicitly stated but plausible.
+- [ ] Added claim: 'ability to work in a team' – inferred from team experience.
+- [ ] Added claim: 'maintaining cleanliness and order' – not directly from CV but aligned with job requirements; no specific experience claimed.
+- [ ] Added claim: 'service-oriented' – inferred from internship and bank roles.
+- [ ] Note: The CV was tailored to emphasize transferable skills relevant to waiter role; no employers, dates, or education were altered.
