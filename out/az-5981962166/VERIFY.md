@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] Added claim: 'over 3 years of office and documentation experience' – not explicitly stated in CV; CV shows 3+ years in trade finance role with documentation tasks, so acceptable bridging.
+- [ ] Added claim: 'structuring workflows' – supported by CV bullet on building knowledge base and streamlining workflows.
+- [ ] Added claim: 'supporting stakeholders' – supported by CV bullet on senior-stakeholder communication.
+- [ ] Added claim: 'handling administrative tasks with accuracy' – inferred from zero-breach record and document review.
+- [ ] Added claim: 'seeking a part-time Bürokraft role to support students and families' – reasonable motivation based on job ad.
+- [ ] Added claim: 'native Bengali, C2 English, B1 German (certified)' – from CV languages section.
+- [ ] Added claim: 'available for 12.5 or 30 hours per week' – taken from job ad; not confirmed by candidate.
+- [ ] Added claim: 'long-term part-time interest' – not in CV; plausible but verify with candidate.
+- [ ] Added claim: 'routine use of MS Office, especially Excel' – from CV skills.
+- [ ] Added claim: 'flexible' – not explicitly in CV; plausible but verify.
