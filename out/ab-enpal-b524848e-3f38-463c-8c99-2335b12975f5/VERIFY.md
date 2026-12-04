@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] SQL and Excel skills are in learning phase, not professional experience
+- [ ] No direct experience in business development, strategy, or startups
+- [ ] No CRM/pipeline process optimization experience
+- [ ] German B1 is not 'sehr gute Deutschkenntnisse' as required
+- [ ] No mention of market analysis or competitor analysis experience
+- [ ] No partnerships evaluation experience
+- [ ] No go-to-market or market-entry project experience
+- [ ] No independent strategic project experience
+- [ ] Email address and phone number are from CV
+- [ ] No specific university ranking (renommiert) claim
