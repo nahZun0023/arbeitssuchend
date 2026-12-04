@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] Cover letter and CV summary state the candidate is ready to contribute to research; the CV does not say they are currently enrolled. The posting requires an enrolled student in economics, finance, or a related field. Confirm enrollment status or whether the role is open to recent graduates before applying.
+- [ ] Claim that the candidate has financial modelling skills: based on the Bachelor's coursework focus ('Financial Modeling'), not on a professional project.
+- [ ] Claim of 'structured reporting' and 'presenting findings': based on HSBC case documentation and presentations to senior officers, and on the Master's 'structured reporting' strength.
+- [ ] Claim of 'working with financial documents and screening data' and 'financial planning' in the EXIST project: from the CV's trade-finance and EXIST project descriptions.
+- [ ] Claim that the candidate 'takes ownership of deadlines' and 'works independently': inferred from the independent EXIST project lead role and daily high-volume HSBC work; not stated explicitly in the CV.
+- [ ] Claim of market, housing, tax, and retirement knowledge: the CV has no housing, tax, or retirement research experience. The cover letter expresses interest only and does not claim experience.
+- [ ] Claim that the candidate is 'currently building' SQL skills and 'researching German financial regulation': from the CV's career-break section.
+- [ ] Claim of 'personal analysis projects' in the career-break bullet: not stated in the CV; remove if not true.
+- [ ] Claim of 'comfortable presenting findings clearly in English and German': German is B1 certified; the claim of presenting in German is an inference and should be checked.
+- [ ] Claim that 'my tools include advanced Excel, MAXQDA' is accurate per the CV skills list; no other tool claims were added.
