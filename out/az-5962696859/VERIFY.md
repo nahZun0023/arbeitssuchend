@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] Motivated service professional with 3+ years of experience (derived from HSBC tenure, but service-specific experience not stated)
+- [ ] Seeking part-time service work in Berlin (based on job application context)
+- [ ] Customer service skill (not explicitly in CV but plausible from client-facing roles?)
+- [ ] Team collaboration skill (implied by team lead role)
+- [ ] Clear communication skill (implied by stakeholder communication)
+- [ ] Fast learner (stated in summary)
+- [ ] Social media content creation skill (from internship bullet)
+- [ ] Ability to start immediately (not explicitly stated; assumed from availability)
+- [ ] Comfortable with food handling and plating (no prior experience; expressed willingness to learn)
+- [ ] Flexible availability (not explicitly stated; assumed)
