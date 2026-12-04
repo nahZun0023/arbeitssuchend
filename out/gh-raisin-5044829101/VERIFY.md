@@ -1,0 +1,12 @@
+# Verify before sending
+- [ ] Summary and cover letter describe you as communications-minded and interested in media relations, LinkedIn and thought leadership. This motivation is not in your CV; please confirm it is true.
+- [ ] Skill 'written reporting' and 'Communication & Research' framing: inferred from your HSBC case reports, thesis and structured reporting. Confirm you are comfortable with it.
+- [ ] Describing HSBC adverse-media screening as relevant to media monitoring is a bridge, not a direct media-monitoring role.
+- [ ] Cover letter says you can synthesise material into 'media coverage reports and speaker profiles': this is a transferable claim, not prior experience.
+- [ ] Cover letter says you are 'learning German to professional standard': your CV only shows B1 certified. Confirm your learning plan.
+- [ ] The posting asks for a Communications, PR, Journalism, Marketing or related degree. Your degrees are in Finance and Peace and Conflict Studies; this gap is not hidden but is not claimed as a match.
+- [ ] The posting asks for fluent German. Your CV shows B1 only; the CV does not claim fluency.
+- [ ] Tools Slack, Confluence, Miro and ContentStack are not claimed because they are not in your CV. Add them only if you have used them.
+- [ ] Website updates, distribution lists and event management are in the job posting but not in your CV, so they are not claimed.
+- [ ] Career Break entry: 'Self-directed' is used as the organisation name because the CV lists none. Confirm or adjust.
+- [ ] Email to Raisin: no contact email is in the posting, so email_to is empty. Apply via the Greenhouse link.
