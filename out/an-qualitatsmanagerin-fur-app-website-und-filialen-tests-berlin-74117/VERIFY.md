@@ -1,0 +1,13 @@
+# Verify before sending
+- [ ] Smartphone oder Laptop mit Internetzugang: nicht im Lebenslauf; bitte bestätigen, dass Sie ein Gerät haben.
+- [ ] Mindestens 18 Jahre alt: nicht im Lebenslauf; bitte bestätigen.
+- [ ] Teilzeit bis 20 Stunden pro Woche: Sie haben nur Minijob/Gelegenheitsarbeit genannt; bitte bestätigen.
+- [ ] Verfügbarkeit für flexible Zeiten: nicht im Lebenslauf; bitte bestätigen.
+- [ ] 'Dokumentation von Prozessschritten' als Skill: abgeleitet aus Compliance-Dokumentation und Wissensdatenbanken, kein direkter Test-Job.
+- [ ] 'Prozessprüfung Schritt für Schritt' und 'Fehler dokumentieren' in der Anschreiben: Übertragung aus Prüfungstätigkeit bei HSBC, keine Erfahrung mit App- oder Filialtests.
+- [ ] 'Arbeit in einem deutschsprachigen Team': nicht im Lebenslauf; bitte bestätigen.
+- [ ] 'Lerne weiter': Sie lernen Deutsch und Compliance; allgemeine Aussage.
+- [ ] 'Ohne einen einzigen Compliance-Verstoß' (zero-breach): aus dem Lebenslauf, aber Formulierung im Anschreiben übernommen.
+- [ ] SQL als Grundkenntnisse: Lebenslauf sagt 'Learning SQL'; Niveau 'Grundkenntnisse' ist meine Einschätzung.
+- [ ] Die Ausschreibung nennt keine E-Mail-Adresse (Platzhalter '-----'); E-Mail-Feld bitte leer lassen oder prüfen. Bewerbungen laufen laut Anzeige nur über die Website, ohne Lebenslauf oder Anschreiben.
+- [ ] Nachhilfe Englisch und Grundlagen Programmieren aus den Zusatzfakten: bewusst nicht im Lebenslauf genutzt; bei Bedarf ergänzen.
