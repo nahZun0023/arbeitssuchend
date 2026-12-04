@@ -1,0 +1,14 @@
+# Verify before sending
+- [ ] Added claim: 'service-oriented professional with experience in customer-facing roles' – not explicitly in CV, inferred from internship and HSBC roles.
+- [ ] Added claim: 'friendly and professional demeanor' – not in CV, inferred from work experience.
+- [ ] Added claim: 'collaborated with team members to support service delivery' – not explicitly stated in CV internship bullet, but plausible.
+- [ ] Added claim: 'customer-facing support' in skills – not explicitly in CV, inferred from internship and HSBC roles.
+- [ ] Added claim: 'English tutoring, basic coding instruction' – from extra facts, not in CV.
+- [ ] Added claim: 'cross-cultural communication' – inferred from international experience.
+- [ ] Added claim: 'teamwork' – inferred from HSBC leadership and internship.
+- [ ] Cover letter claims: 'service-oriented personality', 'high standards of professionalism', 'passion for excellent service and hospitality' – not in CV, but plausible given application context.
+- [ ] Cover letter claim: 'communication skills, team skills, confident demeanor' – inferred from HSBC and internship.
+- [ ] Cover letter claim: 'flexible, reliable, willing to learn quickly' – not in CV, but standard and plausible.
+- [ ] Reordered HSBC bullets to prioritize stakeholder communication and process optimisation, but all bullets are from original CV.
+- [ ] Education: included EXIST program as education entry; in CV it's listed under education, but is a scholarship/project lead, not a degree. Detail condensed.
+- [ ] Skills: grouped and reworded; added 'customer-facing support' and 'teamwork' which are inferred, not verbatim from CV.
