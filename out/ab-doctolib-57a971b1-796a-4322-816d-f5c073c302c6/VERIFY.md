@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] German B1 certification (from CV)
+- [ ] Customer support experience at HSBC (inferred from CV bullets about client inquiries and escalations)
+- [ ] Data quality assurance (inferred from CV bullets about documentation and zero-breach compliance)
+- [ ] Team collaboration and daily huddles (from CV)
+- [ ] Knowledge base creation and 30% reduction (from CV)
+- [ ] SQL learning (from CV)
+- [ ] Advanced Excel (from CV)
+- [ ] Master's degree and EXIST program (from CV)
+- [ ] Language levels: German B1, English C2 (from CV)
+- [ ] Availability: full-time, start immediately (not explicitly stated in CV; assumed based on job posting and career break)
