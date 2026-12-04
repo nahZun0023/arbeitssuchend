@@ -1,0 +1,10 @@
+# Verify before sending
+- [ ] Claim that SQL is being learned (from CV: 'Learning SQL for transaction-data analysis')
+- [ ] Claim that Excel is advanced (from CV: 'strengthening Advanced Excel')
+- [ ] Claim of 30% reduction in handling time (from CV: 'cutting average escalation handling time by approximately 30%')
+- [ ] Claim of investigating 40–50 alerts daily (from CV: 'investigating 40–50 screening alerts daily')
+- [ ] Claim of zero-breach record (from CV: 'maintained a zero-breach compliance record')
+- [ ] Claim of building knowledge base (from CV: 'building an internal knowledge base ... cutting average escalation handling time by approximately 30%')
+- [ ] Claim of strong research and analytical abilities (inferred from Master's in Peace and Conflict Studies and thesis)
+- [ ] Claim of foundation in business processes (inferred from Bachelor's in Business Administration with Finance major)
+- [ ] Claim of alignment with Bundesdruckerei's mission (inferred from company description)
