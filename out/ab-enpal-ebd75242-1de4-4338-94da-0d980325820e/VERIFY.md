@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] Double-entry bookkeeping and account reconciliation skills added to CV skills—implied by HSBC transaction processing but not explicitly stated in original CV.
+- [ ] Advanced Excel explicitly stated in original CV.
+- [ ] SQL learning stated in original CV career break section.
+- [ ] German B1 certified stated in original CV languages.
+- [ ] Experience with international/multi-entity environment inferred from HSBC role but not explicitly stated as multi-entity.
+- [ ] Cover letter claims 'zero-breach compliance record' which is in original CV.
+- [ ] Cover letter claims 'reduced escalation handling time by ~30%' which is in original CV.
+- [ ] Cover letter mentions 'advanced Excel skills' which are in original CV.
+- [ ] No specific ERP system experience claimed—not in CV.
+- [ ] No German accounting software (DATEV, etc.) claimed—not in CV.
