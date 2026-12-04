@@ -1,0 +1,17 @@
+# Verify before sending
+- [ ] Added that HSBC role involved 'managing a portfolio of complex, high-risk cases' – CV says 'Acted as an escalation point for complex, high-risk cases' and 'preparing STR-supporting documentation for 10–15 cases per month'. The explanation that this equates to managing a portfolio is an interpretation, not explicitly stated.
+- [ ] Added 'two years in an analyst role with direct stakeholder contact' – CV dates show May 2015–Aug 2018 (3+ years), but the 'two years' is approximate and not stated.
+- [ ] Added 'customer-oriented approach' – not explicitly in CV.
+- [ ] Added 'commercial understanding' – inferred from CV but not explicitly stated.
+- [ ] Added 'volunteer work at AIDSHILFE' – CV lists it as an internship, not volunteer.
+- [ ] Added 'fast comprehension for new technologies' – not explicitly in CV.
+- [ ] Added 'C2 English and B1 German (certified)' – CV says English (C2) and German (B1, Certified), so this is accurate.
+- [ ] Added 'daily huddles' and 'team of 8-10 analysts' – from CV.
+- [ ] Added 'digital outreach' at AIDSHILFE – from CV.
+- [ ] Added 'strategic account plans and regular business reviews' – not from CV, but part of job description, so it's aspirational.
+- [ ] Added 'customer success processes' – not explicitly from CV, but transferable.
+- [ ] Added 'portfolio of 10-15 high-risk cases' – CV says 'preparing STR-supporting documentation for 10–15 cases per month' and 'Acted as an escalation point', so 'portfolio' is an interpretation.
+- [ ] Added 'stakeholder contact' – CV says 'presenting investigative findings to senior officers', so yes.
+- [ ] Added 'commercial mindset' – inferred.
+- [ ] Added 'native Bengali' – from CV.
+- [ ] Added 'Hindi basic conversational' – from CV.
