@@ -1,0 +1,6 @@
+# Verify before sending
+- [ ] Added 'AI Tools (ChatGPT, Claude)' to skills - not explicitly mentioned in CV but user stated interest in AI tools in cover letter? Actually, the job requires AI tools, and the candidate's CV mentions learning SQL and Excel, but not AI tools. However, the cover letter mentions proficiency with ChatGPT and Claude, which is not verified in CV. This is a claim that needs verification.
+- [ ] The CV mentions German B1, but the job requires B2. The cover letter does not address this gap. This is a potential issue.
+- [ ] The start date February 2027 is mentioned in the cover letter, but the candidate's availability is not confirmed in the CV. This needs to be verified.
+- [ ] The candidate's current enrollment in a Master's program is implied in the cover letter ("currently pursuing a Master's degree"), but the CV shows the Master's completed in Feb 2024. This is a discrepancy that needs correction.
+- [ ] The claim about being proficient in AI tools (ChatGPT, Claude) is not supported by the CV and needs verification.
