@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] No CRM experience is stated in the CV. The letter says I have not used a specific CRM but learn systems quickly, and the skills list shows no CRM. Add any CRM or ticketing tool you have used.
+- [ ] The CV states no phone, chat or social-media customer support experience. The letter links the social media outreach pilot to digital communication and presents the HSBC escalation and stakeholder work as customer-facing. Confirm this fairly reflects your duties.
+- [ ] HSBC bullet 1 combines the 50–60 daily transactions with the 40–50 alerts, which both come from the CV. Confirm they were handled in parallel.
+- [ ] I described the knowledge base as making responses more consistent, based on the CV's 'enhancing control consistency'.
+- [ ] 'Worked in a German-speaking team environment on a daily basis' at Aidshilfe is inferred from the German-based internship. Confirm the working language.
+- [ ] 'Studied in Germany' for the M.A. is inferred from the university's location.
+- [ ] The 'Career Break' org is shown as 'Self-directed'. The CV gives no organisation.
+- [ ] German is stated as B1 certified and 'improving every day', which reflects your self-study. I did not claim fluency, even though the posting asks for excellent German.
+- [ ] Availability for onsite work in Berlin is assumed from your location, and no start date is given.
+- [ ] I left out the AML-specific self-study details (AMLD5/AMLD6, STR mapping) to keep the CV relevant and within one page.
