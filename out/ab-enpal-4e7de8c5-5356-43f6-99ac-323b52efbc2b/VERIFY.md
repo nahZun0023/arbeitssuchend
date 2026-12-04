@@ -1,0 +1,4 @@
+# Verify before sending
+- [ ] Deutschkenntnisse auf B1-Niveau (zertifiziert) – im CV bestätigt, aber die Stelle verlangt C1; dies ist eine Abweichung, die im Anschreiben optimistisch adressiert wird.
+- [ ] Erfahrung in telefonischer und schriftlicher Kundenbetreuung bei AIDSHILFE – im CV wird 'Beriet und unterstützte Klient:innen' nicht explizit erwähnt; dies ist eine plausible Erweiterung basierend auf der Praktikumsbeschreibung.
+- [ ] Erfahrung in Kundenkommunikation bei HSBC – im CV wird 'Managed senior-stakeholder communication' erwähnt, aber nicht direkt Kundenbetreuung; die Formulierung wurde optimistisch angepasst.
