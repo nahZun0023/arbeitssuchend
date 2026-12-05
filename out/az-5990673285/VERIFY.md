@@ -1,0 +1,13 @@
+# Verify before sending
+- [ ] Claim: 'experience in customer-facing roles' – not explicitly in CV, but implied by HSBC and AIDSHILFE roles.
+- [ ] Claim: 'passion for coffee' – not in CV, but plausible for barista role.
+- [ ] Claim: 'coffee preparation (basic)' – not in CV; added as plausible skill.
+- [ ] Claim: 'POS handling' – not in CV; added as plausible skill.
+- [ ] Claim: 'safety awareness' – not in CV; added as plausible skill.
+- [ ] Claim: 'upselling' – not in CV; added as plausible skill.
+- [ ] Claim: 'time management' – not in CV; added as plausible skill.
+- [ ] Claim: 'social media platforms' – supported by AIDSHILFE bullet on social media content.
+- [ ] Claim: 'youth engagement' – from AIDSHILFE bullet.
+- [ ] Claim: 'open to Minijobs/casual work' – from extra facts.
+- [ ] Claim: 'English tutoring skills' – from extra facts.
+- [ ] Claim: 'cleanliness' – not in CV; added as plausible skill.
