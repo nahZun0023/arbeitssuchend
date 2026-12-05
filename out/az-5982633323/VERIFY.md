@@ -1,0 +1,18 @@
+# Verify before sending
+- [ ] Assisted in launching a digital outreach pilot to engage youth (from CV)
+- [ ] Applied structured documentation practices to streamline internal workflows (from CV)
+- [ ] Acted as an escalation point for complex cases (from CV)
+- [ ] Managed high-volume screening alerts with precision (from CV)
+- [ ] Collaborated with a team of 8-10 analysts (from CV)
+- [ ] Provided guidance on onboarding and processing decisions (from CV)
+- [ ] Engaged in structured self-study of German AML regulation and SQL (from CV)
+- [ ] Strengthened organizational and analytical abilities through independent learning projects (from CV)
+- [ ] Awarded a competitive German federal scholarship (from CV)
+- [ ] Developed project management and financial planning skills (from CV)
+- [ ] German (B1) - from CV
+- [ ] English (C2) - from CV
+- [ ] Bengali (Native) - from CV
+- [ ] Hindi (Basic) - from CV
+- [ ] MS Office 365, Advanced Excel, SQL (learning), Database Management - from CV skills section
+- [ ] Empathy, Active Listening, Patience, Communication, Teamwork - inferred from CV and job requirements
+- [ ] Structured Workflow, Documentation, Time Management, Multitasking - inferred from CV and job requirements
