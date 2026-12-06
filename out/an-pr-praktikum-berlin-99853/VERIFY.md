@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] Fluent German (B1) – CV states German B1, but job requires 'fließende Deutschkenntnisse'; claim adjusted to 'good German' in cover letter
+- [ ] Social media management experience – inferred from digital outreach pilot bullet in CV
+- [ ] Content creation – inferred from social media pilot and knowledge database design
+- [ ] Event support – not explicitly in CV; generalized from coordination tasks
+- [ ] Research and documentation skills – present in CV (knowledge base, investigative documentation)
+- [ ] Stakeholder communication – present in CV (senior-stakeholder communication)
+- [ ] MS Office 365 – listed in CV skills
+- [ ] Availability for 3-6 months – stated in CV summary as available, but not explicitly confirmed elsewhere
+- [ ] Interest in lifestyle brands – not in CV; expressed in cover letter, plausible from social media experience
+- [ ] Project management and financial planning – from EXIST programme in CV
