@@ -1,0 +1,4 @@
+# Verify before sending
+- [ ] Studentische Aushilfe / Tutorin (English, Coding Basics) bei Freiberuflich von 2024 bis heute – basierend auf 'EXTRA TRUE FACTS' (Nachhilfe in Englisch, gelegentliche Programmierhilfe), aber genaue Daten und Anstellung als freiberuflich sind nicht in der CV; bitte bestätigen.
+- [ ] Verfügbarkeit für Teilzeit im Retail-Bereich – nicht explizit in der CV, aber aus der Stellenausschreibung und den 'EXTRA TRUE FACTS' (offen für Minijobs) abgeleitet; bitte bestätigen.
+- [ ] Deutschkenntnisse auf B1-Niveau – in der CV als 'German (B1, Certified)' angegeben, aber Zertifikat nicht aufgeführt; bitte bestätigen.
