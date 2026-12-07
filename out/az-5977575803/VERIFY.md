@@ -1,0 +1,10 @@
+# Verify before sending
+- [ ] Customer service and sales skills (added to skills, not explicitly in CV)
+- [ ] Cash handling experience (inferred from finance background, not explicitly stated)
+- [ ] Availability for part-time, full-time, or minijob (stated in extra facts)
+- [ ] German language level B1 certified (from CV)
+- [ ] English C2 (from CV)
+- [ ] Experience with internal and external stakeholder communication (from HSBC role)
+- [ ] Digital outreach project leadership (from AIDSHILFE role)
+- [ ] Immediate availability (implied by 'open to minijobs' but not explicitly stated)
+- [ ] Friendly and service-oriented personality (soft claim, not verifiable)
