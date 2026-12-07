@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] SQL learning is mentioned in CV as 'Learning SQL for transaction-data analysis' – acceptable.
+- [ ] German AML regulation self-study is in CV under Career Break.
+- [ ] Zero-breach compliance record is stated in CV.
+- [ ] STR preparation for 10-15 cases/month is in CV.
+- [ ] Screening alerts 40-50 daily is in CV.
+- [ ] KYC/CDD checks and trade finance document assessment are in CV.
+- [ ] Knowledge base reducing escalation time by ~30% is in CV.
+- [ ] Language levels: English C2, German B1, Bengali Native, Hindi Basic are in CV.
+- [ ] No employer, degree, certificate, or date invented.
+- [ ] Availability for internship not explicitly stated – implied by application.
