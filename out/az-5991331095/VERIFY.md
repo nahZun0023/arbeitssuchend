@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] Added claim: 'empathy' and 'interest in early childhood development' not explicitly in CV.
+- [ ] Added claim: 'flexible shifts' and 'open to casual work' from extra true facts.
+- [ ] Added claim: 'strong organizational skills' inferred from documentation experience.
+- [ ] Added claim: 'activity planning' skill not in CV.
+- [ ] Added claim: 'patience' not in CV.
+- [ ] Added claim: 'teamwork' inferred from team lead role.
+- [ ] Cover letter: 'Bereitschaft, sich in Abläufe einzuarbeiten' not explicitly in CV.
+- [ ] Cover letter: 'zeitlich flexibel' from extra facts.
+- [ ] German language level B1 used as per CV.
+- [ ] No employers, degrees, certificates, dates, or numbers added beyond CV and extra true facts.
