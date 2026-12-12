@@ -1,0 +1,12 @@
+# Verify before sending
+- [ ] Current enrollment in a study program (Werkstudent status) – not stated in CV; user must confirm eligibility.
+- [ ] Availability up to 20 hours per week – not stated in CV; user must confirm.
+- [ ] German language level B1 certified – as per CV.
+- [ ] Residence in Berlin – as per CV.
+- [ ] Experience with MS Office and Excel – as per CV.
+- [ ] Bachelor's degree in Business Administration with Finance major – as per CV.
+- [ ] Work experience at HSBC – as per CV.
+- [ ] Tax certificates for 50+ accounts – as per CV.
+- [ ] Transaction volume 50–60 per day – as per CV.
+- [ ] Knowledge of German AML regulation (GwG, BaFin, FATF) – as per CV.
+- [ ] No specific dates or employers invented; all from CV.
