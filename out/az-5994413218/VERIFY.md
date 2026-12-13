@@ -1,0 +1,13 @@
+# Verify before sending
+- [ ] German language proficiency level (B1 certified) – not explicitly stated in CV but provided in extra facts.
+- [ ] SQL (learning) – mentioned in CV under career break.
+- [ ] Availability for Minijobs / casual work – not used in CV or cover letter.
+- [ ] Contact details (email, phone, LinkedIn, location) – taken from CV.
+- [ ] Dates of employment and education – taken from CV.
+- [ ] Zero-breach compliance record – stated in CV summary.
+- [ ] STR documentation for 10–15 cases per month – from CV experience.
+- [ ] Handling 40–50 screening alerts daily – from CV experience.
+- [ ] 30% reduction in escalation handling time – from CV experience.
+- [ ] KYC/CDD and trade finance experience – from CV experience.
+- [ ] EXIST Women Programme scholarship – from CV education.
+- [ ] Master’s thesis topic – from CV education.
