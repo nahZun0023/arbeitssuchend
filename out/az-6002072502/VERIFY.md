@@ -1,0 +1,4 @@
+# Verify before sending
+- [ ] The job posting was not provided in full; tailoring assumes the role focuses on customer success, platform support, and stakeholder communication based on the company description.
+- [ ] The cover letter states availability in Berlin and a customer-success orientation; the CV lists Berlin as the location but does not explicitly confirm current on-site availability.
+- [ ] The CV summary repositions prior experience toward customer success; all numbers (10–15 cases, 50–60 transactions, 8–10 analysts, 30% escalation time reduction, 50+ accounts) are taken directly from the original CV.
