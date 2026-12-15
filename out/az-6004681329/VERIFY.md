@@ -1,0 +1,7 @@
+# Verify before sending
+- [ ] Die Formulierung 'Unterstützte die Beratung und Ansprache von Klienten' ist im Lebenslauf nicht explizit enthalten (dort steht 'Designed a structured knowledge database ... Launched a digital outreach pilot'). Bitte streichen oder durch eine nachweisbare Tätigkeit ersetzen.
+- [ ] Die Aussage 'Diese Tätigkeiten haben meine Kommunikationsstärke, Empathie und mein Organisationstalent geschärft' ist eine Interpretation, keine belegte Tatsache. Im Anschreiben ist das als Einschätzung zulässig, sollte aber nicht als Faktum im CV erscheinen.
+- [ ] Der Satz 'Als ehemalige Transaction Services Analystin bei HSBC bringe ich zudem eine hohe Affinität zu komplexen Prozessen und die Fähigkeit mit, Inhalte verständlich zu vermitteln.' – die 'Fähigkeit, Inhalte verständlich zu vermitteln' ist nicht durch den Lebenslauf belegt (keine Lehrerfahrung). Bitte im Gespräch darauf vorbereitet sein.
+- [ ] Die Aussage 'Ich bin herzlich, engagiert und sozial' ist eine Selbsteinschätzung, keine überprüfbare Tatsache. Zulässig im Anschreiben, aber nicht als Faktum im CV.
+- [ ] Der Lebenslauf enthält keine Lehrerfahrung oder pädagogische Qualifikation. Die Bewerbung stützt sich auf übertragbare Fähigkeiten (Dokumentation, Kommunikation, Wissensvermittlung) – dies sollte transparent kommuniziert werden.
+- [ ] Die im Anschreiben erwähnte 'hohe Affinität zu komplexen Prozessen' ist eine Interpretation der HSBC-Erfahrung, keine direkte Aussage aus dem Lebenslauf.
