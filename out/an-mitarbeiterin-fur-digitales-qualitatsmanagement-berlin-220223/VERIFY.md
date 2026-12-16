@@ -1,0 +1,5 @@
+# Verify before sending
+- [ ] Die Aussage 'digitale Inhalte erstellt und überprüft' im Praktikum ist nicht explizit im CV genannt (CV erwähnt 'Launched a digital outreach pilot, increasing youth engagement... through targeted social media content' – Überprüfung nicht belegt).
+- [ ] Die Formulierung 'Daten und Dokumente sorgfältig geprüft' bei HSBC bezieht sich auf Screening-Alerts und Dokumente (im CV: 'investigating 40–50 screening alerts daily' und 'reviewed export bills, commercial invoices, and shipping documents').
+- [ ] Die Angabe 'B1, zertifiziert' ist im CV unter Sprachen genannt (German B1, Certified) – keine neue Zertifizierung.
+- [ ] Die Aussage 'Einen Computer mit Internetzugang besitze ich' ist eine neue Tatsache, die nicht im CV steht (aus den Extra-Fakten: 'Open to Minijobs / casual work' – aber Computer/Internet nicht explizit).
