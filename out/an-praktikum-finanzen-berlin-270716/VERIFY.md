@@ -1,0 +1,6 @@
+# Verify before sending
+- [ ] Skills 'invoice verification, account reconciliation, journal entry review, cost center allocation, tax rate checks, BWA analysis, liquidity monitoring' – these are inferred from the job description and the candidate's finance background; not explicitly stated in the CV. The CV mentions trade finance document checks, not BWA or liquidity monitoring.
+- [ ] Claim of 'structured self-study of DATEV and Agicap' – the CV mentions learning German AML regulation and SQL/Excel, but does not mention DATEV or Agicap. This is a plausible addition based on the job description.
+- [ ] Availability 'ab sofort für mindestens drei Monate in Vollzeit' – not stated in the CV. The candidate may need to confirm.
+- [ ] German level B1 certified is from the CV; fluent German in cover letter may overstate B1 – clarify if 'fließend' is appropriate for B1.
+- [ ] The CV does not mention 'BWA analysis' or 'liquidity monitoring'; these are added as relevant skills based on job requirements.
