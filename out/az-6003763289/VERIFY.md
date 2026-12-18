@@ -1,0 +1,12 @@
+# Verify before sending
+- [ ] Open to Minijobs/casual work — from extra facts, not in CV
+- [ ] Available to start immediately — not explicitly in CV; inferred from current 'Career Break & Professional Development' and open availability
+- [ ] German B1 certified — stated in CV languages
+- [ ] Zero-breach compliance record — stated in CV
+- [ ] Approximately 30% reduction in escalation handling time — stated in CV
+- [ ] Led daily huddles for 8–10 analysts — stated in CV
+- [ ] Investigating 40–50 screening alerts daily — stated in CV
+- [ ] 10–15 complex cases per month — stated in CV
+- [ ] SQL (learning) — stated in CV
+- [ ] Advanced Excel — stated in CV
+- [ ] Cross-cultural communication — inferred from international experience (HSBC, Germany, Bangladesh) but not explicitly listed as skill in CV
