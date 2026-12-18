@@ -1,0 +1,12 @@
+# Verify before sending
+- [ ] Added SQL (learning) to skills – this is in the CV (Professional Development).
+- [ ] Added 'open to Teilzeit- und Minijobs' – from extra true facts (user stated open to Minijobs/casual work; Teilzeit is implied by the job title and user's openness to casual work, but verify if she explicitly wants Teilzeit).
+- [ ] Added 'Workshops zu konzipieren' – not explicitly in CV; derived from internship experience (designed knowledge database, launched digital outreach pilot) and Master's studies. Verify if she has actual workshop design experience.
+- [ ] Added 'digitale Outreach-Maßnahmen' – from CV internship (launched digital outreach pilot).
+- [ ] Added 'zielgerichtet auf Menschen zuzugehen' – soft skill, not explicitly in CV but implied by internship and counseling services.
+- [ ] Added 'Begeisterung für Bildung und Entwicklung' – not in CV; inferred from application context. Verify.
+- [ ] Added 'erste Anlaufstelle für komplexe Fälle' – from CV (escalation point for complex high-risk cases).
+- [ ] Added 'Prozesse optimiert und Bearbeitungszeit um etwa 30% reduziert' – from CV.
+- [ ] Added 'Englisch (C2) und Deutsch (B1)' – from CV.
+- [ ] Added 'Master in Peace and Conflict Studies' – from CV.
+- [ ] Added 'AIDSHILFE SACHSEN-ANHALT NORD e.V.' – from CV.
