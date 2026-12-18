@@ -1,0 +1,14 @@
+# Verify before sending
+- [ ] Added mention of parenting/lifestyle interest and being a parent (if true, confirm; otherwise remove 'as a parent myself').
+- [ ] Added German B1 comfort with writing outreach messages using translation/AI tools.
+- [ ] Added ability to use Trello, AI tools – not explicitly in CV but plausible.
+- [ ] Added social media content creation and digital outreach skills from internship.
+- [ ] Added interest in parenting, family, fashion, or lifestyle.
+- [ ] Added proactive and quick learner traits.
+- [ ] Added ability to juggle multiple projects – inferred from HSBC and internship.
+- [ ] Added experience with stakeholder relationship building – inferred from HSBC escalation point and internship.
+- [ ] Added mention of being a Master's student – currently enrolled.
+- [ ] Added language skills: English C2, German B1 (from CV).
+- [ ] Added tools: Trello, AI tools – not explicitly in CV, but likely used.
+- [ ] Added soft skills: highly organised, proactive – inferred from CV.
+- [ ] Added 'parenting and lifestyle topics' interest – not explicitly in CV.
