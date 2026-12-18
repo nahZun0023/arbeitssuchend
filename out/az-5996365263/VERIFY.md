@@ -1,0 +1,12 @@
+# Verify before sending
+- [ ] Claim of 3+ years at HSBC (CV says May 2015 – Aug 2018, which is 3 years 4 months, so '3+ years' is accurate).
+- [ ] Claim of zero-breach compliance record (CV states this explicitly).
+- [ ] Claim of preparing STR-supporting documentation for 10–15 cases per month (CV states this).
+- [ ] Claim of investigating 40–50 screening alerts daily (CV states this).
+- [ ] Claim of building an internal knowledge base that cut escalation handling time by ~30% (CV states this).
+- [ ] Claim of advising on trade-finance onboarding and KYC/CDD checks (CV states this).
+- [ ] Claim of mapping HSBC STR experience to German Verdachtsmeldung process (CV states this).
+- [ ] Claim of learning SQL and strengthening Advanced Excel (CV states this).
+- [ ] Claim of project management, financial planning, and risk-based reporting under EXIST scholarship (CV states this).
+- [ ] Claim of being a fast learner and strong communicator (soft skill, inferred from CV and professional summary).
+- [ ] No new employers, dates, or numbers were invented; all claims are directly from the CV unless noted.
