@@ -1,0 +1,7 @@
+# Verify before sending
+- [ ] Die Aussage 'Durch meine internationale Erfahrung in der Kundenbetreuung und Kommunikation' basiert auf der HSBC-Erfahrung (Kundensteuerzertifikate, Stakeholder-Kommunikation) und dem Praktikum bei AIDSHilfe; eine direkte Servicekraft-Erfahrung im Gastgewerbe ist nicht belegt.
+- [ ] Die Formulierung 'offen für eine Anstellung im Rahmen eines Minijobs oder einer Teilzeitbeschäftigung' stammt aus den zusätzlichen Nutzerangaben (offen für Minijobs/kasuelle Arbeit) und ist nicht im CV enthalten.
+- [ ] Die Aussage 'flexibel einsetzbar' ist eine weiche Selbsteinschätzung ohne konkrete Belege im CV.
+- [ ] Die im CV genannten Sprachen (Deutsch B1, Englisch C2, Bengalisch Muttersprache, Hindi Grundkenntnisse) sind durch den CV belegt; die Einstufung 'zertifiziert' für Deutsch B1 entstammt dem CV.
+- [ ] Die Angabe 'Hygiene im Kundenbereich' als Skill ist eine Übertragung aus den Jobanforderungen; keine frühere berufliche Erfahrung in diesem Bereich ist im CV belegt.
+- [ ] Die Formulierung 'Gästebetreuung, Beratung, Kommunikation, Freundlichkeit, Umgangsformen, Teamfähigkeit' unter Kundenorientierung & Service sind aus den Jobanforderungen abgeleitete Kompetenzen, die durch die allgemeine Berufserfahrung (Kundenkommunikation, Teamarbeit) plausibel gestützt, aber nicht explizit im CV genannt sind.
