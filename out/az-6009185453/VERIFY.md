@@ -1,0 +1,2 @@
+# Verify before sending
+- [ ] I added customer-focused, onboarding, and training delivery claims to the summary and cover letter by reframing existing CV bullets about stakeholder communication, process documentation, and knowledge-sharing. No new employers, degrees, certificates, dates, or numbers were invented.
