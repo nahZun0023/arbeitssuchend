@@ -1,0 +1,16 @@
+# Verify before sending
+- [ ] SQL-Grundkenntnisse wurden nicht im CV erwähnt, aber in der Zusammenfassung und im Anschreiben als 'erworben' angegeben – bitte bestätigen.
+- [ ] Die Aussage 'Deutschkenntnisse auf B1-Niveau (zertifiziert)' stammt aus dem CV (German B1, Certified) – keine neue Behauptung.
+- [ ] Die Aussage 'Englisch fließend (C2)' stammt aus dem CV – keine neue Behauptung.
+- [ ] Die Aussage 'sehr gute Excel-Kenntnisse (Advanced Excel)' stammt aus dem CV – keine neue Behauptung.
+- [ ] Die Aussage 'Ich bin zuverlässig, detailorientiert und arbeite gerne im Team' ist eine Selbsteinschätzung, keine überprüfbare Tatsache.
+- [ ] Die Aussage 'Ich möchte gerne das Team im Pflegestützpunkt Neukölln unterstützen' ist eine Absichtserklärung, keine Tatsache.
+- [ ] Die Aussage 'Ihre Arbeit für Demokratie, Menschenrechte und Selbstbestimmung spricht mich sehr an' ist eine Meinung, keine Tatsache.
+- [ ] Die Aussage 'Ich habe SQL-Grundkenntnisse erworben' ist eine neue Behauptung, die nicht im CV steht – bitte bestätigen.
+- [ ] Die Aussage 'Ich habe eine interne Wissensdatenbank aufgebaut und gepflegt' steht im CV (Drove process optimisation by building an internal knowledge base) – keine neue Behauptung.
+- [ ] Die Aussage 'Was die Bearbeitungszeit um etwa 30 % reduzierte' steht im CV – keine neue Behauptung.
+- [ ] Die Aussage 'Auch bei AIDSHILFE Sachsen-Anhalt Nord e.V. habe ich eine strukturierte Wissensdatenbank entwickelt' steht im CV – keine neue Behauptung.
+- [ ] Die Aussage 'Ich verfüge über sehr gute Excel-Kenntnisse' steht im CV – keine neue Behauptung.
+- [ ] Die Aussage 'Deutsch spreche ich auf B1-Niveau (zertifiziert)' steht im CV – keine neue Behauptung.
+- [ ] Die Aussage 'Englisch fließend (C2)' steht im CV – keine neue Behauptung.
+- [ ] Die Aussage 'Ich bin zuverlässig und detailorientiert' ist eine Selbsteinschätzung, keine überprüfbare Tatsache.
