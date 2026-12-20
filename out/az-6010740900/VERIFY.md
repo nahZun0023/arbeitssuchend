@@ -1,0 +1,12 @@
+# Verify before sending
+- [ ] Die Aussage 'freundlich und zuverlässig' ist eine Selbsteinschätzung, nicht im CV belegt.
+- [ ] Die Aussage 'Erfahrung in der Kundenbetreuung und im Umgang mit Gästen' ist nicht direkt im CV belegt; die Formulierung wurde abgeschwächt, um keine falschen Tatsachen zu behaupten.
+- [ ] Die Aussage 'Freude daran, Gäste zu bedienen und Bestellungen schnell und korrekt zu bearbeiten' ist eine Motivation, nicht im CV belegt.
+- [ ] Die Aussage 'vergleichbar mit der Gästebetreuung und Bestellweiterleitung im Service' ist eine Interpretation, keine Tatsache.
+- [ ] Die Aussage 'Kommunizierte mit verschiedenen Zielgruppen und trug zu einem freundlichen, serviceorientierten Arbeitsumfeld bei' ist nicht explizit im CV belegt.
+- [ ] Die Aussage 'vergleichbar mit der schnellen und genauen Bearbeitung von Bestellungen' ist eine Analogie, keine Tatsache.
+- [ ] Die Aussage 'eine genaue und verlässliche Arbeitsweise, die im Service wichtig ist' ist eine Interpretation.
+- [ ] Die Aussage 'zeigt Lernbereitschaft und die Fähigkeit, sich schnell in neue Themen einzuarbeiten' ist eine Interpretation.
+- [ ] Die Aussage 'nützlich für Bestellverwaltung und Kassenabrechnung' ist eine Interpretation.
+- [ ] Die Verfügbarkeit für Vollzeit/Teilzeit und 2-Schicht-System ist nicht im CV belegt; sie wurde aus der Stellenanzeige übernommen und als Bereitschaft formuliert.
+- [ ] Die Telefonnummer und E-Mail-Adresse sind aus dem CV übernommen.
