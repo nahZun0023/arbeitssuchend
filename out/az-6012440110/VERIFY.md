@@ -1,0 +1,14 @@
+# Verify before sending
+- [ ] Claimed 'genuine commitment to hygiene and teamwork' – inferred from compliance background, not explicitly stated in CV.
+- [ ] Claimed 'quick to learn' – inferred from self-study and career break description.
+- [ ] Claimed 'eager to contribute to a clean, efficient kitchen environment' – inferred from application context, not in CV.
+- [ ] Claimed 'transferable to maintaining hygiene and cleaning logs' – reasonable extrapolation from documentation skills, not explicit.
+- [ ] Claimed 'directly applicable to fast-paced dishwashing' – reasonable extrapolation from high-volume task management, not explicit.
+- [ ] Claimed 'showing commitment to continuous learning' – inferred from self-study activities.
+- [ ] Claimed 'demonstrating responsibility, financial planning, and risk-based reporting' – paraphrased from CV education detail.
+- [ ] Claimed 'meticulous approach' – inferred from compliance experience, not explicitly stated.
+- [ ] Claimed 'available for full-time or Minijob work' – based on user statement that they are open to Minijobs/casual work, but full-time availability not explicitly confirmed; verify with candidate.
+- [ ] Claimed 'not worked as a dishwasher before' – inferred from CV lacking such experience; verify.
+- [ ] Claimed 'leading daily huddles and collaborating with colleagues' – from CV bullet on team communication, but specific 'collaborating' not explicit.
+- [ ] Claimed 'integrate smoothly into your kitchen staff' – speculative, not from CV.
+- [ ] All other claims are directly from CV or extra true facts provided.
