@@ -1,0 +1,25 @@
+# Verify before sending
+- [ ] Claim in CV summary: 'strong communication skills' – inferred from listed languages and HSBC stakeholder communication, but not explicitly stated as a customer-service skill.
+- [ ] Claim in CV summary: 'reliable' – supported by zero-breach record and high-volume work, but not explicitly stated as a personal trait.
+- [ ] Claim in CV summary: 'service-oriented' – not in original CV; inferred from communication and teamwork experience.
+- [ ] Claim in CV summary: 'ability to learn quickly' – original CV mentions 'fast learner' in professional summary, so this is supported.
+- [ ] Claim in first experience bullet: 'transferable to service operations' – interpreted as relevant, but not stated in original CV.
+- [ ] Claim in second experience bullet: 'creativity and customer-focused communication' – inferred from 'targeted social media content' and 'increasing youth engagement'; not explicitly stated.
+- [ ] Claim in third experience bullet: 'collaborated with team members' – implied by role context; not explicitly detailed in original CV.
+- [ ] Claim in HSBC bullet 1: 'proving reliability and attention to detail' – reasonable inference from zero-breach record and daily volume, but not explicitly stated as such.
+- [ ] Claim in HSBC bullet 2: 'clear communication and calm problem-solving' – inferred from 'presenting investigative findings' and 'escalation point'; not explicitly described as calm.
+- [ ] Claim in HSBC bullet 3: 'demonstrating team coordination and a supportive work style' – inferred from 'led daily huddles, process documentation, and knowledge-sharing for a team of 8–10 analysts'; not framed as supportive.
+- [ ] Claim in HSBC bullet 4: 'applicable to guest service and order handling' – a transferability statement not in original CV.
+- [ ] Claim in education detail (Master's): 'strengthened analytical and communication skills' – inferred from thesis and research methods; not explicitly stated.
+- [ ] Claim in education detail (Bachelor's): 'built strong numerical and teamwork foundations' – inferred from coursework; not explicitly stated.
+- [ ] Skill label 'Customer Service & Communication' – classification is new, though items are drawn from CV languages and inferred from experience.
+- [ ] Skill item 'active listening' – not in original CV; inferred as plausible from communication roles.
+- [ ] Skill item 'multitasking' – inferred from handling 50–60 transactions daily; not explicitly stated.
+- [ ] Skill item 'adaptability' – inferred from career break and upskilling; not explicitly stated.
+- [ ] Skill item 'cross-cultural communication' – inferred from international experience and languages; not explicitly stated.
+- [ ] Skill item 'conflict resolution' – inferred from Peace and Conflict Studies education; not explicitly listed as skill.
+- [ ] Skill item 'collaborative mindset' – inferred from team leadership; not explicitly stated.
+- [ ] Cover letter claim: 'Gäste mit Freundlichkeit und Sorgfalt zu betreuen' – not directly supported by CV; generic applicant statement.
+- [ ] Cover letter claim: 'bereit, auch in Stoßzeiten mitanzupacken' – not in CV; generic availability statement.
+- [ ] Cover letter claim: 'Die angebotene Teilzeitbeschäftigung passt sehr gut zu meiner aktuellen Situation' – inferred from open to Minijobs/casual work, but not explicitly about current situation.
+- [ ] Email/cover letter use of 'Frau Schneider' and phone number – from job posting, not CV.
