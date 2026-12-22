@@ -1,0 +1,13 @@
+# Verify before sending
+- [ ] Die Formulierung 'Ich bin mehrsprachig (Bengali Muttersprache, Englisch C2, Deutsch B1)' ist durch den CV gedeckt.
+- [ ] Die Aussage 'Ich bin ab sofort verfügbar' ist nicht im CV belegt – bitte bestätigen.
+- [ ] Die Aussage 'offen für Schichtarbeit' ist nicht im CV belegt – bitte bestätigen.
+- [ ] Die Aussage 'Ich arbeite strukturiert, lerne schnell und bleibe auch unter Zeitdruck ruhig' ist eine Selbsteinschätzung, die nicht wörtlich im CV steht – bitte prüfen.
+- [ ] Die Aussage 'In Berlin suche ich eine langfristige Rolle im Kundenservice' ist nicht im CV belegt – bitte bestätigen.
+- [ ] Die Aussage 'Die zweijährige Befristung sehe ich als Chance' ist eine Interpretation der Stellenanzeige – bitte prüfen.
+- [ ] Die Aussage 'Ich habe bei HSBC täglich 40–50 Alerts bearbeitet und komplexe Fälle an Vorgesetzte eskaliert' ist durch den CV gedeckt.
+- [ ] Die Aussage 'Ich war Ansprechpartner für schwierige Fälle' ist durch den CV gedeckt (Escalation Point).
+- [ ] Die Aussage 'Ich habe Gespräche mit Senior-Stakeholdern geführt und Prozesse dokumentiert' ist durch den CV gedeckt.
+- [ ] Die Aussage 'Deutsch B1, zertifiziert' ist durch den CV gedeckt.
+- [ ] Die Aussage 'SQL (Grundkenntnisse)' ist durch den CV gedeckt (Learning SQL).
+- [ ] Die Aussage 'Kundenbetreuung, Deeskalation' ist nicht explizit im CV belegt – bitte prüfen, ob diese Fähigkeiten aus der HSBC-Erfahrung abgeleitet werden können.
