@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] Currently upskilling in DATEV (not mentioned in CV; added as plausible adjacent skill based on job description)
+- [ ] Fluent in English (C2) and German (B1) (languages are in CV, but 'fluent' is an interpretation; German B1 is certified)
+- [ ] Familiarity with Asana (mentioned in CV skills)
+- [ ] Experience with Excel (mentioned in CV skills)
+- [ ] Zero-breach record at HSBC (in CV)
+- [ ] 30% reduction in escalation handling time (in CV)
+- [ ] Prepared customer tax certificates for 50+ accounts (in CV)
+- [ ] Studying GwG, BaFin, FATF, AMLD5/6 (in CV career break)
+- [ ] Mapping HSBC STR to German Verdachtsmeldung (in CV career break)
+- [ ] Learning SQL (in CV career break)
