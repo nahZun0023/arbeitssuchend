@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] I am currently enrolled at Otto-von-Guericke University Magdeburg and expected graduation date (Feb 2024) – the CV shows the Master’s program ended Feb 2024, but the job requires current enrollment for at least 12–24 months. This is a potential discrepancy; verify the actual enrollment status and expected graduation date.
+- [ ] Availability for 15–20 hours per week – not stated in CV, but user indicated openness to casual work; confirm.
+- [ ] Strong command of German (B1 certified) – CV states German B1 certified; job requires strong command of German. This may be a gap; verify if B1 is sufficient.
+- [ ] Proficiency in Advanced Excel (formulas, pivot tables) – CV lists Advanced Excel, but pivot tables not explicitly mentioned; plausible but verify.
+- [ ] Learning SQL – CV states learning SQL; plausible.
+- [ ] Familiarity with bookkeeping tools like DATEV, Lexoffice, Qonto – not in CV; not claimed in application, but cover letter says 'eager to learn' – acceptable.
+- [ ] Proactive, precise with numbers, happy to roll up sleeves – soft skills inferred from CV; plausible.
+- [ ] Comfortable working independently and remotely – not explicitly in CV; user indicated open to remote work? Not stated; plausible given self-study and internship.
+- [ ] Experience with process automation – CV mentions building knowledge base and streamlining workflows; plausible.
+- [ ] Interest in SaaS metrics, venture-backed companies, AI – not in CV; cover letter expresses interest; user can confirm.
