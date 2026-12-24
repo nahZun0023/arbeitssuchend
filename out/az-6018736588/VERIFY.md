@@ -1,0 +1,4 @@
+# Verify before sending
+- [ ] Claim: 'täglich Anrufe und Rückfragen koordiniert' – Im ursprünglichen Lebenslauf steht keine explizite Erfahrung mit eingehenden Telefonanrufen; die Formulierung ist eine plausible Interpretation der Kommunikations- und Eskalationsaufgaben bei HSBC, sollte aber im Gespräch bestätigt werden.
+- [ ] Claim: 'Ich bin flexibel verfügbar und kann sofort beginnen' – Die Verfügbarkeit ist nicht im Lebenslauf genannt; der Nutzer hat angegeben, offen für Minijobs zu sein, aber konkrete Verfügbarkeit sollte bestätigt werden.
+- [ ] Claim: 'Deutsch (B1)' – Im Lebenslauf steht 'German (B1, Certified)'; die Zertifizierung ist belegt, aber die fließende Telefonkommunikation auf B1-Niveau sollte im Gespräch überprüft werden.
