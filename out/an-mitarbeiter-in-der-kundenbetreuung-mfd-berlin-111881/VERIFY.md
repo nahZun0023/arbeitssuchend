@@ -1,0 +1,10 @@
+# Verify before sending
+- [ ] German B1 certified (from CV)
+- [ ] Open to remote work (from job posting, not explicitly in CV)
+- [ ] Flexible hours (from job posting, not explicitly in CV)
+- [ ] Native Bengali speaker (from CV languages)
+- [ ] C2 English (from CV)
+- [ ] 3+ years at HSBC (from CV)
+- [ ] Escalation point for complex cases (from CV)
+- [ ] Built knowledge base reducing handling time by 30% (from CV)
+- [ ] Collaborated across teams (from CV: led daily huddles and knowledge-sharing, worked with senior officers)
