@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] Claim of 'cut escalation handling time by approximately 30%' is from CV.
+- [ ] Claim of 'prepared STR-supporting documentation for 10–15 cases per month' is from CV.
+- [ ] Claim of 'investigated 40–50 screening alerts daily' is from CV.
+- [ ] Claim of 'led daily huddles for a team of 8–10 analysts' is from CV.
+- [ ] Claim of 'SQL (learning)' is from CV.
+- [ ] Claim of 'AI tools for automation' is not explicitly in CV; added based on job description and plausible tech-savviness.
+- [ ] Claim of 'digital outreach' is from CV.
+- [ ] Claim of 'German (B1)' is from CV.
+- [ ] Claim of 'English (C2)' is from CV.
+- [ ] Claim of 'Bengali (Native)' and 'Hindi (Basic Conversational)' is from CV.
