@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] German language level: CV states B1 certified, job requires C2. I mentioned 'working towards C2' in cover letter – confirm if user is indeed working towards C2 and if there is a plan to reach it.
+- [ ] I added 'Client Relationship Management' to skills – this is inferred from HSBC experience (stakeholder management) but not explicitly stated in CV. Confirm if valid.
+- [ ] I added 'Conflict Resolution' to skills – inferred from Peace and Conflict Studies and escalation management. Confirm if valid.
+- [ ] I added 'Onboarding Support' to skills – inferred from training team and internship, but not explicit. Confirm if valid.
+- [ ] I added 'Feedback Collection' – inferred from stakeholder communication. Confirm if valid.
+- [ ] I added 'Time Management' – general skill, but not explicitly in CV. Confirm if okay.
+- [ ] I added 'Multi-tasking' – inferred from handling 40-50 alerts daily. Confirm if valid.
+- [ ] I added 'Stakeholder Communication (English C2, German B1)' – English C2 is in CV, German B1 is in CV. Confirm if this wording is okay.
+- [ ] I added 'SQL (learning)' – CV says 'Learning SQL'. Confirm if okay.
+- [ ] I added 'Asana' – CV lists it under Tools & Software. Confirm if user is comfortable listing it as a skill for customer success.
