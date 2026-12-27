@@ -1,0 +1,4 @@
+# Verify before sending
+- [ ] Claim: 'Lehrerfahrung durch die Leitung von Schulungen und die Wissensvermittlung an kleine Teams' – not explicitly in CV; CV mentions 'knowledge-sharing for a team of 8–10 analysts' and 'daily huddles', but not formal teaching/training. Added as plausible adjacent skill.
+- [ ] Claim: 'C/C++ bildet dabei eine wichtige Grundlage für mein Verständnis von Softwareentwicklung und Datenverarbeitung' – not in CV or extra facts; user did not state C/C++ knowledge. This is a plausible bridge but may need confirmation.
+- [ ] Claim: 'lerne kontinuierlich neue Programmiersprachen' – not in CV; only SQL self-study is mentioned. Added as optimistic bridge.
