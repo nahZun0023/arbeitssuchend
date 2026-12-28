@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] Event planning (not in CV; inferred from internship and coordination experience)
+- [ ] Onboarding support (not in CV; inferred from knowledge-sharing and documentation roles)
+- [ ] Meeting setup (not in CV; inferred from organizational tasks)
+- [ ] Jira ticketing (not in CV; not mentioned in application)
+- [ ] German B1 certified (in CV)
+- [ ] Process documentation and knowledge base management (in CV)
+- [ ] Stakeholder coordination (in CV)
+- [ ] Advanced Excel, MS Office 365, Asana (in CV)
+- [ ] Office inventory and ordering (not in CV; not claimed in application)
+- [ ] Keycard allocation (not in CV; not claimed in application)
