@@ -84928,5 +84928,1416 @@
    "No presales/consulting experience",
    "No public sector Polizei/Bundeswehr exposure"
   ]
+ },
+ "az-6022573864": {
+  "id": "az-6022573864",
+  "title": "Gastronomie - Servicekraft - attraktive Vergütung (m/w/d)",
+  "company": "PerZukunft Arbeitsvermittlung GmbH & Co. KG",
+  "url": "https://www.adzuna.de/details/6022573864?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": false,
+  "score": 88,
+  "reason": "Casual service role; B1 German enough, open to Minijob, strong soft skills",
+  "english_ok": true,
+  "category": "Cafe",
+  "gaps": [
+   "No gastronomy experience",
+   "Service German may be limited",
+   "No food hygiene certificate listed"
+  ]
+ },
+ "az-6023281965": {
+  "id": "az-6023281965",
+  "title": "Servicekraft m/w/d - Berlin Friedrichshain",
+  "company": "PerZukunft Arbeitsvermittlung GmbH & Co. KG",
+  "url": "https://www.adzuna.de/details/6023281965?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": false,
+  "score": 82,
+  "reason": "Part-time cafe service; no German fluency required; open to casual work",
+  "english_ok": true,
+  "category": "Cafe",
+  "gaps": [
+   "Limited cafe experience",
+   "German B1 only",
+   "No barista training"
+  ]
+ },
+ "an-compliance-regulatory-coordinator-berlin-265297": {
+  "id": "an-compliance-regulatory-coordinator-berlin-265297",
+  "title": "Compliance & Regulatory Coordinator (w/m/d)",
+  "company": "capiton",
+  "url": "https://www.arbeitnow.com/jobs/companies/capiton/compliance-regulatory-coordinator-berlin-265297",
+  "desc": null,
+  "mini": false,
+  "score": 88,
+  "reason": "Strong AML/CTF screening background, Excel/SQL upskilling, B1 German, Berlin-based",
+  "english_ok": true,
+  "category": "Compliance",
+  "gaps": [
+   "German regulation experience limited",
+   "No PE fund compliance exposure",
+   "German B1 below fluent"
+  ]
+ },
+ "ab-enpal-a9c46a1e-8935-47c0-b271-a9a29d799817": {
+  "id": "ab-enpal-a9c46a1e-8935-47c0-b271-a9a29d799817",
+  "title": "Office Manager:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/a9c46a1e-8935-47c0-b271-a9a29d799817",
+  "desc": null,
+  "mini": false,
+  "score": 88,
+  "reason": "Strong admin, Excel, stakeholder coordination; extra boost for office/support role",
+  "english_ok": true,
+  "category": "Office Admin",
+  "gaps": [
+   "No Jira or event planning",
+   "No German office experience",
+   "Limited facility coordination"
+  ]
+ },
+ "az-6023137475": {
+  "id": "az-6023137475",
+  "title": "Bell Attendant (m/w/d) Minijob",
+  "company": "Grand Hyatt Berlin GmbH",
+  "url": "https://www.adzuna.de/details/6023137475?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": true,
+  "score": 78,
+  "reason": "Minijob service role, English-friendly hotel, customer-facing skills transferable",
+  "english_ok": true,
+  "category": "Minijob",
+  "gaps": [
+   "No hospitality experience",
+   "Limited German B1",
+   "No bell service training"
+  ]
+ },
+ "az-6023251833": {
+  "id": "az-6023251833",
+  "title": "Minijob Sozial- und Quartiersmanagement (m/w/d)",
+  "company": "GESOBAU AG",
+  "url": "https://www.adzuna.de/details/6023251833?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": true,
+  "score": 78,
+  "reason": "Minijob, contact/support work; prior counseling internship and B1 German fit well",
+  "english_ok": true,
+  "category": "Minijob",
+  "gaps": [
+   "Limited German fluency B1",
+   "No social work degree",
+   "No casework experience"
+  ]
+ },
+ "az-6019295692": {
+  "id": "az-6019295692",
+  "title": "Werkstudent Banksteuerung (m/w/d) Schwerpunkt Risikobestands­prozesse",
+  "company": "S-Kreditpartner GmbH",
+  "url": "https://www.adzuna.de/land/ad/6019295692?se=8r6tSQYD8hGpV4Cz6beofg&utm_medium=api&utm_source=87a4b16b&v=5C2B139A0F0F5776404E5661C150F932CC59E212",
+  "desc": null,
+  "mini": false,
+  "score": 88,
+  "reason": "AML/risk analyst fits bank risk role; B1 German, part-time student friendly",
+  "english_ok": true,
+  "category": "Bank Risk Ops",
+  "gaps": [
+   "German B1, role likely needs more",
+   "No German banking system experience",
+   "Limited SQL depth"
+  ]
+ },
+ "az-6023229349": {
+  "id": "az-6023229349",
+  "title": "Praktikum in Berlin",
+  "company": "Wesser GmbH",
+  "url": "https://www.adzuna.de/details/6023229349?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": false,
+  "score": 88,
+  "reason": "Charity outreach internship fits student work, English-friendly, urgent income need",
+  "english_ok": true,
+  "category": "Student Helper",
+  "gaps": [
+   "German B1 for local outreach",
+   "No fundraising experience",
+   "Face-to-face sales untested"
+  ]
+ },
+ "az-6010052310": {
+  "id": "az-6010052310",
+  "title": "Werkstudent*in (m/w/d) Redaktion Mathematik Grundschule",
+  "company": "Cornelsen Verlag GmbH",
+  "url": "https://www.adzuna.de/land/ad/6010052310?se=SNs6SgYD8hG9T98GgRMdPQ&utm_medium=api&utm_source=87a4b16b&v=FE4954BB69A48B69BAE9AAC21A3CBB3B6A546C22",
+  "desc": null,
+  "mini": false,
+  "score": 78,
+  "reason": "Educational publisher; tutoring/teaching background plausible, strong English, B1 German",
+  "english_ok": true,
+  "category": "Tutoring",
+  "gaps": [
+   "No German math editorial experience",
+   "Grad student status unclear",
+   "German B1 limits editorial tasks"
+  ]
+ },
+ "az-6018666515": {
+  "id": "az-6018666515",
+  "title": "Anti-Money Laundering Officer (AMLO) (all genders)",
+  "company": "Zalando",
+  "url": "https://www.adzuna.de/details/6018666515?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": false,
+  "score": 88,
+  "reason": "Strong AML/sanctions background, but German language and GwG/BaFin experience limited.",
+  "english_ok": true,
+  "category": "AML Compliance",
+  "gaps": [
+   "German B1 limited for statutory AMLO role",
+   "Limited GwG/BaFin practical experience",
+   "Long gap since HSBC AML role"
+  ]
+ },
+ "az-6018735856": {
+  "id": "az-6018735856",
+  "title": "Customer Service Mitarbeiter:in – Front Office/Back Office",
+  "company": "DeutschAkademie GmbH",
+  "url": "https://www.adzuna.de/land/ad/6018735856?se=uoM3TAYD8hGpV4Cz6beofg&utm_medium=api&utm_source=87a4b16b&v=C365B3FE4E0D650C5FD25AEE97B3EEE708D7E697",
+  "desc": null,
+  "mini": false,
+  "score": 88,
+  "reason": "International language school; English C2, admin and client-facing skills fit well",
+  "english_ok": true,
+  "category": "Customer Service",
+  "gaps": [
+   "No direct front office experience",
+   "German B1 limits phone duties",
+   "No CRM or booking system listed"
+  ]
+ },
+ "az-6018793082": {
+  "id": "az-6018793082",
+  "title": "Werkstudent (m/w/d) Nachhaltigkeits- und Qualitätsmanagement",
+  "company": "ALBA Management GmbH",
+  "url": "https://www.adzuna.de/land/ad/6018793082?se=8r6tSQYD8hGpV4Cz6beofg&utm_medium=api&utm_source=87a4b16b&v=2569A6F2035BFD0A2697712B634949F7790C9DEA",
+  "desc": null,
+  "mini": false,
+  "score": 86,
+  "reason": "Part-time office role; strong Excel, documentation and reporting skills transfer",
+  "english_ok": true,
+  "category": "Student Admin",
+  "gaps": [
+   "No formal QM/ISO training",
+   "Limited sustainability work experience",
+   "German B1 for workplace"
+  ]
+ },
+ "az-6018703295": {
+  "id": "az-6018703295",
+  "title": "Werkstudent (m/w/d) Nachhaltigkeits- und Qualitätsmanagement",
+  "company": "ALBA Management GmbH",
+  "url": "https://www.adzuna.de/land/ad/6018703295?se=SNs6SgYD8hG9T98GgRMdPQ&utm_medium=api&utm_source=87a4b16b&v=98A64D40835BF65AD3F6B2A97866700A21086535",
+  "desc": null,
+  "mini": false,
+  "score": 86,
+  "reason": "Part-time student role; research, reporting, Excel and compliance skills fit well",
+  "english_ok": true,
+  "category": "Admin Support",
+  "gaps": [
+   "German B1 limit",
+   "No QM work experience",
+   "No sustainability reporting experience"
+  ]
+ },
+ "az-6012203210": {
+  "id": "az-6012203210",
+  "title": "Mitarbeiter:in Kundenbetreuung & Kundenservice (m/w/d)",
+  "company": "DIS AG",
+  "url": "https://www.adzuna.de/land/ad/6012203210?se=uoM3TAYD8hGpV4Cz6beofg&utm_medium=api&utm_source=87a4b16b&v=05018A0EA6FCD1C1D76A158226156BB273E763DF",
+  "desc": null,
+  "mini": false,
+  "score": 84,
+  "reason": "Service-oriented, C2 English, B1 German; entry-level admin fits urgent income need",
+  "english_ok": true,
+  "category": "Customer Service",
+  "gaps": [
+   "Limited German customer interaction",
+   "No call center experience",
+   "Admin temp role, not compliance"
+  ]
+ },
+ "az-6007050734": {
+  "id": "az-6007050734",
+  "title": "Customer Support / Kundenberater (m/w/d) in Teil- oder Vollzeit",
+  "company": "Legalhero GmbH",
+  "url": "https://www.adzuna.de/details/6007050734?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": false,
+  "score": 84,
+  "reason": "Strong client-facing, documentation, CRM-adjacent admin; urgent part-time entry role fits well.",
+  "english_ok": true,
+  "category": "Customer Support",
+  "gaps": [
+   "CRM system experience limited",
+   "German B1 only",
+   "Legal services unfamiliar"
+  ]
+ },
+ "az-6017080688": {
+  "id": "az-6017080688",
+  "title": "Program Assistant (f/m/d)",
+  "company": "WHS Foundation GmbH",
+  "url": "https://www.adzuna.de/land/ad/6017080688?se=CGTgTAYD8hGZYdK6z4Ms1g&utm_medium=api&utm_source=87a4b16b&v=5F61C81C72E0845CAC62EC85C01975D31606B366",
+  "desc": null,
+  "mini": false,
+  "score": 84,
+  "reason": "Strong admin, research, project and English C2; entry-level program support fits well",
+  "english_ok": true,
+  "category": "Program Admin",
+  "gaps": [
+   "No health sector experience",
+   "Limited event logistics exposure",
+   "German B1 only"
+  ]
+ },
+ "an-recruitment-support-working-student-all-genders-berlin-munich-bavaria-158935": {
+  "id": "an-recruitment-support-working-student-all-genders-berlin-munich-bavaria-158935",
+  "title": "Recruitment Support - Working Student (All genders)",
+  "company": "Skdse",
+  "url": "https://www.arbeitnow.com/jobs/companies/skdse/recruitment-support-working-student-all-genders-berlin-munich-bavaria-158935",
+  "desc": null,
+  "mini": false,
+  "score": 82,
+  "reason": "Working student admin role; Excel, documentation, fast learner, B1 German fine",
+  "english_ok": true,
+  "category": "Admin Support",
+  "gaps": [
+   "No HR/recruitment experience",
+   "ATS tool experience unclear",
+   "German B1 not fluent"
+  ]
+ },
+ "an-back-office-team-assistant-tax-and-accounting-berlin-405579": {
+  "id": "an-back-office-team-assistant-tax-and-accounting-berlin-405579",
+  "title": "Back Office Team Assistant - Tax and Accounting (f/m/d)",
+  "company": "bunch",
+  "url": "https://www.arbeitnow.com/jobs/companies/bunch/back-office-team-assistant-tax-and-accounting-berlin-405579",
+  "desc": null,
+  "mini": false,
+  "score": 82,
+  "reason": "Strong admin/finance-ops fit; generous entry-level support; Asana, Excel, docs.",
+  "english_ok": true,
+  "category": "Back Office",
+  "gaps": [
+   "No DATEV/Steuererklärung experience",
+   "German B1 may limit authority correspondence",
+   "Buchhaltung/Fristenkontrolle basics shallow"
+  ]
+ },
+ "az-6018740429": {
+  "id": "az-6018740429",
+  "title": "Studentische Aushilfe im Retail Bereich - gerne Quereinsteiger (m/w/d)",
+  "company": "Tipico",
+  "url": "https://www.adzuna.de/details/6018740429?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": false,
+  "score": 82,
+  "reason": "Entry-level student helper role, B1 German, customer-facing; good fit",
+  "english_ok": false,
+  "category": "Retail Aushilfe",
+  "gaps": [
+   "Customer service experience",
+   "Shift flexibility not stated",
+   "No retail cash handling"
+  ]
+ },
+ "az-6011210880": {
+  "id": "az-6011210880",
+  "title": "Kindheitspädagoge – Jugendhilfeeinrichtung – Weißensee – Minijob (m/w/d)",
+  "company": "biac Personalservice GmbH - Berlin Medizin",
+  "url": "https://www.adzuna.de/details/6011210880?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": true,
+  "score": 72,
+  "reason": "Minijob youth support; some German needed but supervision likely provided",
+  "english_ok": false,
+  "category": "Minijob",
+  "gaps": [
+   "No childcare/pedagogy background",
+   "German B1 limits direct work",
+   "No youth-facility experience"
+  ]
+ },
+ "az-6022777533": {
+  "id": "az-6022777533",
+  "title": "Pflegehelfer (Minijob) – Pflegedienst – Kreuzberg (m/w/d)",
+  "company": "biac Personalservice GmbH - Berlin Medizin",
+  "url": "https://www.adzuna.de/details/6022777533?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": true,
+  "score": 72,
+  "reason": "Minijob care helper; no care experience but reliable, B1 German, urgent income",
+  "english_ok": false,
+  "category": "Minijob",
+  "gaps": [
+   "No caregiving experience",
+   "No Pflegehelfer certification",
+   "German B1 not fluent"
+  ]
+ },
+ "az-6022778308": {
+  "id": "az-6022778308",
+  "title": "Integrationsfachkraft (Minijob) – Hort – Waidmannslust (m/w/d)",
+  "company": "biac Personalservice GmbH - Berlin Medizin",
+  "url": "https://www.adzuna.de/details/6022778308?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": true,
+  "score": 72,
+  "reason": "Minijob support role; multilingual, admin skills, open to casual work.",
+  "english_ok": false,
+  "category": "Minijob",
+  "gaps": [
+   "No pädagogische Fachkraft qualification",
+   "German only B1 for Hort role",
+   "No childcare experience"
+  ]
+ },
+ "az-6017981848": {
+  "id": "az-6017981848",
+  "title": "Bahnhofreiniger m/w/d kein Minijob - Berlin Reinickendorf",
+  "company": "PerZukunft Arbeitsvermittlung GmbH & Co. KG",
+  "url": "https://www.adzuna.de/details/6017981848?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": true,
+  "score": 72,
+  "reason": "Low-barrier cleaning job, not Minijob but plausible entry-level support",
+  "english_ok": false,
+  "category": "Minijob",
+  "gaps": [
+   "No cleaning experience listed",
+   "German B1 basics only",
+   "Physically demanding shift work"
+  ]
+ },
+ "az-6021450884": {
+  "id": "az-6021450884",
+  "title": "Minijob / Teilzeit Callcenter im Bestattungsfuhrwesen (m/w/d)",
+  "company": "Eschke Bestattungsfuhrwesen GmbH & Co.KG",
+  "url": "https://www.adzuna.de/details/6021450884?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": true,
+  "score": 72,
+  "reason": "Minijob callcenter; B1 German likely enough; urgent income boost",
+  "english_ok": false,
+  "category": "Minijob",
+  "gaps": [
+   "Limited German fluency",
+   "No callcenter experience",
+   "Sensitive funeral context"
+  ]
+ },
+ "az-6023225924": {
+  "id": "az-6023225924",
+  "title": "Minijob / Teilzeit Callcenter im Bestattungsfuhrwesen (m/w/d)",
+  "company": "Eschke Bestattungsfuhrwesen GmbH & Co.KG",
+  "url": "https://www.adzuna.de/details/6023225924?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": true,
+  "score": 72,
+  "reason": "Part-time phone admin; B1 German, strong service and organization skills.",
+  "english_ok": false,
+  "category": "Minijob",
+  "gaps": [
+   "Limited German callcenter experience",
+   "No funeral logistics knowledge",
+   "B1 German may suffice"
+  ]
+ },
+ "an-it-operations-berlin-35910": {
+  "id": "an-it-operations-berlin-35910",
+  "title": "IT Operations",
+  "company": "Prior Labs",
+  "url": "https://www.arbeitnow.com/jobs/companies/prior-labs/it-operations-berlin-35910",
+  "desc": null,
+  "mini": false,
+  "score": 48,
+  "reason": "Strong admin, Excel, process and risk skills; limited IT/sysadmin track record.",
+  "english_ok": true,
+  "category": "IT Support",
+  "gaps": [
+   "No Okta/MDM tool hands-on",
+   "No IT helpdesk experience",
+   "Limited networking and device setup"
+  ]
+ },
+ "az-6023255487": {
+  "id": "az-6023255487",
+  "title": "(Senior) Regulatory Compliance Manager (m/f/d)",
+  "company": "Lloyds Bank – Bank of Scotland",
+  "url": "https://www.adzuna.de/details/6023255487?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": false,
+  "score": 48,
+  "reason": "Strong AML screening background but senior role and German regulation gaps; income urgent.",
+  "english_ok": true,
+  "category": "Compliance",
+  "gaps": [
+   "No German GwG hands-on experience",
+   "Gap since 2018 in AML",
+   "German only B1 for senior role"
+  ]
+ },
+ "az-6004021771": {
+  "id": "az-6004021771",
+  "title": "Risk & Compliance Manager (w/m/d) (befristet auf 14 Monate)",
+  "company": "Taylor Wessing Partnerschaftsgesellschaft mbB",
+  "url": "https://www.adzuna.de/details/6004021771?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": false,
+  "score": 48,
+  "reason": "Strong AML screening background, but law firm compliance likely needs German fluency",
+  "english_ok": true,
+  "category": "Compliance",
+  "gaps": [
+   "German B1 only",
+   "No law firm experience",
+   "No German regulatory work"
+  ]
+ },
+ "az-6004749560": {
+  "id": "az-6004749560",
+  "title": "Schulpsychologe /-psychologin - Schulpsychologie (m/w/d)",
+  "company": "PerZukunft Arbeitsvermittlung GmbH & Co. KG",
+  "url": "https://www.adzuna.de/details/6004749560?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Support/helper role in school setting; psychology degree lacking but transferable counseling",
+  "english_ok": false,
+  "category": "Teaching",
+  "gaps": [
+   "No psychology degree",
+   "No Schulpsychologie experience",
+   "German B1 limits counseling"
+  ]
+ },
+ "an-ai-marketing-campaign-manager-berlin-469199": {
+  "id": "an-ai-marketing-campaign-manager-berlin-469199",
+  "title": "AI Marketing Campaign Manager (m/f/d)",
+  "company": "Qunomedical",
+  "url": "https://www.arbeitnow.com/jobs/companies/qunomedical/ai-marketing-campaign-manager-berlin-469199",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Strong analytics/Excel, but no Google Ads or performance marketing experience",
+  "english_ok": true,
+  "category": "Marketing",
+  "gaps": [
+   "No Google Ads experience",
+   "No marketing campaign background",
+   "Limited practical AI tool use"
+  ]
+ },
+ "an-head-of-operations-operative-leitung-berlin-328737": {
+  "id": "an-head-of-operations-operative-leitung-berlin-328737",
+  "title": "Head of Operations / Operative Leitung (m/w/d)",
+  "company": "Impian GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/impian-gmbh/head-of-operations-operative-leitung-berlin-328737",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Ops/process skills but lacks agency ops, CRM/automation, and fluent German",
+  "english_ok": false,
+  "category": "Operations",
+  "gaps": [
+   "Fluent German required",
+   "No CRM/Make.com experience",
+   "No team leadership in ops"
+  ]
+ },
+ "an-praktikum-im-growth-management-berlin-66486": {
+  "id": "an-praktikum-im-growth-management-berlin-66486",
+  "title": "Praktikum im Growth Management (m/w/d)",
+  "company": "Werkia",
+  "url": "https://www.arbeitnow.com/jobs/companies/werkia/praktikum-im-growth-management-berlin-66486",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Analytical skills fit, but role requires C2 German she lacks",
+  "english_ok": false,
+  "category": "Marketing Internship",
+  "gaps": [
+   "German C2 required, has B1",
+   "No growth/CRM experience",
+   "Customer negotiation in German"
+  ]
+ },
+ "an-artist-manager-influencer-manager-berlin-53291": {
+  "id": "an-artist-manager-influencer-manager-berlin-53291",
+  "title": "Artist Manager / Influencer Manager (m/w/d)",
+  "company": "Lionflence",
+  "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-53291",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Strong English, social media pilot; lacks influencer marketing experience",
+  "english_ok": true,
+  "category": "Marketing",
+  "gaps": [
+   "No influencer agency experience",
+   "German B1 not fluent",
+   "No contract negotiation track record"
+  ]
+ },
+ "an-werkstudentin-marketing-content-berlin-382559": {
+  "id": "an-werkstudentin-marketing-content-berlin-382559",
+  "title": "Werkstudent:in Marketing & Content (m/w/d)",
+  "company": "docunest GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/docunest-gmbh/werkstudentin-marketing-content-berlin-382559",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Student status uncertain; German B1 too low for content writing; adjacent digital skills",
+  "english_ok": false,
+  "category": "Marketing",
+  "gaps": [
+   "Very good German required",
+   "No content portfolio",
+   "Enrolled student status unclear"
+  ]
+ },
+ "an-robotics-operator-working-student-20hrs-week-berlin-339784": {
+  "id": "an-robotics-operator-working-student-20hrs-week-berlin-339784",
+  "title": "Robotics Operator - Working Student (20hrs / week)",
+  "company": "Sensmore",
+  "url": "https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Strong safety/documentation mindset; lacks enrolment and driving licence",
+  "english_ok": true,
+  "category": "Technical Support",
+  "gaps": [
+   "No current university enrolment",
+   "No driving licence mentioned",
+   "No Linux/terminal experience"
+  ]
+ },
+ "ab-upvest-6eebcdd5-410b-47fc-9c81-282e2e3a0b57": {
+  "id": "ab-upvest-6eebcdd5-410b-47fc-9c81-282e2e3a0b57",
+  "title": "(Associate) RevOps Manager (f/m/d)",
+  "company": "upvest",
+  "url": "https://jobs.ashbyhq.com/upvest/6eebcdd5-410b-47fc-9c81-282e2e3a0b57",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Strong ops, data, Excel; no CRM/RevOps or sales tooling depth",
+  "english_ok": true,
+  "category": "RevOps",
+  "gaps": [
+   "No CRM/RevOps tooling",
+   "No German CRM experience",
+   "Limited SQL proficiency"
+  ]
+ },
+ "ab-enpal-d6b6c689-528f-4f7c-81bd-75229babe780": {
+  "id": "ab-enpal-d6b6c689-528f-4f7c-81bd-75229babe780",
+  "title": "Associate Strategy & CGO Office (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/d6b6c689-528f-4f7c-81bd-75229babe780",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Strong analytical/screening background, but German fluency and startup/consulting experience lacking.",
+  "english_ok": true,
+  "category": "Strategy Office",
+  "gaps": [
+   "German B1, role needs fluent",
+   "No consulting/startup experience",
+   "Limited strategy project ownership"
+  ]
+ },
+ "az-6023265696": {
+  "id": "az-6023265696",
+  "title": "(Senior) Consultant Regulatory & Compliance - Consulting (Financial Services) (w/m/d)",
+  "company": "EY Deutschland",
+  "url": "https://www.adzuna.de/details/6023265696?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Strong AML/sanctions background but senior consultant role needs German and consulting depth.",
+  "english_ok": true,
+  "category": "Compliance",
+  "gaps": [
+   "German C1/C2 needed",
+   "No Big4 consulting experience",
+   "Limited German AML regulation practice"
+  ]
+ },
+ "az-6023457506": {
+  "id": "az-6023457506",
+  "title": "IT-Systemadministrator - Application Support / Cloud (m/w/d)",
+  "company": "Kabema Consulting GmbH",
+  "url": "https://www.adzuna.de/land/ad/6023457506?se=uoM3TAYD8hGpV4Cz6beofg&utm_medium=api&utm_source=87a4b16b&v=882D2AC3C14CFF2AD3DC1A5CC4CAE831C194FC7F",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Support skills plausible but lacks sysadmin/cloud experience; MS Office/excel apply",
+  "english_ok": true,
+  "category": "IT Support",
+  "gaps": [
+   "No cloud or sysadmin experience",
+   "German B1 for customer support",
+   "No hands-on IT troubleshooting"
+  ]
+ },
+ "az-6023549219": {
+  "id": "az-6023549219",
+  "title": "Produkttrainer (m/w/d) technische Produktschulungen für digitale Sicherheitstechnik",
+  "company": "Mercuri Urval GmbH",
+  "url": "https://www.adzuna.de/land/ad/6023549219?se=uoM3TAYD8hGpV4Cz6beofg&utm_medium=api&utm_source=87a4b16b&v=BA8525DD67D034125CE6EA73574204E9A2DEABE0",
+  "desc": null,
+  "mini": false,
+  "score": 42,
+  "reason": "Training/teaching affinity, but German B1 and no security-tech expertise",
+  "english_ok": true,
+  "category": "Training",
+  "gaps": [
+   "B1 German limits training delivery",
+   "No security technology knowledge",
+   "No prior trainer experience"
+  ]
+ },
+ "az-6023268179": {
+  "id": "az-6023268179",
+  "title": "Fachgesundheits- und Krankenpfleger Intensivpflege (w/m/d) Minijob",
+  "company": "Neo Temp GmbH",
+  "url": "https://www.adzuna.de/details/6023268179?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": true,
+  "score": 30,
+  "reason": "Minijob but requires specialized ICU nursing qualification; no healthcare background",
+  "english_ok": true,
+  "category": "Minijob",
+  "gaps": [
+   "No nursing qualification",
+   "No ICU experience",
+   "No German pflege certification"
+  ]
+ },
+ "an-senior-financial-controller-berlin-44670": {
+  "id": "an-senior-financial-controller-berlin-44670",
+  "title": "(Senior) Financial Controller (m/w/d)",
+  "company": "gocomo GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-financial-controller-berlin-44670",
+  "desc": null,
+  "mini": false,
+  "score": 38,
+  "reason": "Finance background, Excel, but lacks HGB controlling and German C1",
+  "english_ok": true,
+  "category": "Finance Ops",
+  "gaps": [
+   "No HGB accounting experience",
+   "German below C1",
+   "No ERP/BI experience"
+  ]
+ },
+ "gh-scout24-8517756": {
+  "id": "gh-scout24-8517756",
+  "title": "(Senior) Payroll Manager (d/w/m) ",
+  "company": "scout24",
+  "url": "https://www.scout24.com/en/career/jobs/8517756?gh_jid=8517756",
+  "desc": null,
+  "mini": false,
+  "score": 38,
+  "reason": "Finance-ops background and Excel; no payroll experience, German B1 limits role",
+  "english_ok": false,
+  "category": "Payroll",
+  "gaps": [
+   "No payroll processing experience",
+   "German B1 below required",
+   "No DATEV or HR systems"
+  ]
+ },
+ "ab-enpal-f8188974-710d-4eb4-b59e-86efddf47816": {
+  "id": "ab-enpal-f8188974-710d-4eb4-b59e-86efddf47816",
+  "title": "Projektleiter:in DC (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/f8188974-710d-4eb4-b59e-86efddf47816",
+  "desc": null,
+  "mini": false,
+  "score": 38,
+  "reason": "Strong project coordination and stakeholder skills but no solar roofing trade experience; German B1 weak for full role",
+  "english_ok": false,
+  "category": "Project Coord",
+  "gaps": [
+   "No Gerüstbau/Dachdecker/Zimmerei experience",
+   "5+ years trade experience missing",
+   "German B1 below fluent workplace expectations"
+  ]
+ },
+ "az-6023268117": {
+  "id": "az-6023268117",
+  "title": "Fachgesundheits- und Krankenpfleger (m/w/d) Intensivpflege / Minijob",
+  "company": "Neo Temp GmbH",
+  "url": "https://www.adzuna.de/details/6023268117?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": true,
+  "score": 28,
+  "reason": "Minijob but requires qualified ICU nurse; candidate lacks nursing qualification",
+  "english_ok": false,
+  "category": "Minijob",
+  "gaps": [
+   "No nursing qualification",
+   "No ICU experience",
+   "German B1 limits patient care"
+  ]
+ },
+ "az-6023231476": {
+  "id": "az-6023231476",
+  "title": "Lehrkraft (m/w/d) für die Physiotherapieschule",
+  "company": "Wannseeschulen für Gesundheitsberufe e.V.",
+  "url": "https://www.adzuna.de/details/6023231476?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": false,
+  "score": 28,
+  "reason": "English-friendly org, but requires physiotherapy teaching expertise she lacks",
+  "english_ok": false,
+  "category": "Teaching",
+  "gaps": [
+   "No physiotherapy qualification",
+   "No teaching license",
+   "German B1 for teaching role"
+  ]
+ },
+ "az-6020533239": {
+  "id": "az-6020533239",
+  "title": "Werkstudent:in Verkehrsanlagenplanung (m/w/d)",
+  "company": "Ramboll Americas Engineering Solutions, Inc.",
+  "url": "https://www.adzuna.de/details/6020533239?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": false,
+  "score": 38,
+  "reason": "Werkstudent role, but traffic planning skills largely absent; admin/support plausible",
+  "english_ok": true,
+  "category": "Student Support",
+  "gaps": [
+   "No traffic/CAD planning experience",
+   "HOAI phases unfamiliar",
+   "No civil engineering background"
+  ]
+ },
+ "az-6023423507": {
+  "id": "az-6023423507",
+  "title": "(Senior) Consultant (m/w/d) SAP Treasury & Risk Management - Consulting, Risk / Compliance Management, Ingenieur",
+  "company": "cbs Corporate Business Solutions",
+  "url": "https://www.adzuna.de/details/6023423507?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": false,
+  "score": 38,
+  "reason": "Strong AML/risk background but no SAP Treasury consulting experience",
+  "english_ok": true,
+  "category": "Compliance",
+  "gaps": [
+   "No SAP Treasury module experience",
+   "No consulting project delivery",
+   "German B1 below consultant level"
+  ]
+ },
+ "an-sales-managerin-business-development-berlin-320274": {
+  "id": "an-sales-managerin-business-development-berlin-320274",
+  "title": "Sales Manager:in Business Development (m/w/d)",
+  "company": "SalesPotentials",
+  "url": "https://www.arbeitnow.com/jobs/companies/salespotentials/sales-managerin-business-development-berlin-320274",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Generalist compliance/finance background; no B2B outbound sales or M&A deal sourcing",
+  "english_ok": false,
+  "category": "Sales/Business Dev",
+  "gaps": [
+   "No sales or M&A experience",
+   "German below B2/fluent",
+   "Target market DACH, onsite travel"
+  ]
+ },
+ "an-ai-automation-lead-berlin-32766": {
+  "id": "an-ai-automation-lead-berlin-32766",
+  "title": "AI & Automation Lead (f/m/x)",
+  "company": "Lemon Markets",
+  "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/ai-automation-lead-berlin-32766",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Strong AML/finance ops; not AI lead but good ops/automation support",
+  "english_ok": true,
+  "category": "Compliance/Admin",
+  "gaps": [
+   "No AI/ML engineering experience",
+   "No leadership of AI function",
+   "Limited German regulatory work"
+  ]
+ },
+ "gh-hellofresh-8511820": {
+  "id": "gh-hellofresh-8511820",
+  "title": "Lifecycle Marketing Manager, Reactivations (all genders)",
+  "company": "hellofresh",
+  "url": "https://careers.hellofresh.com/global/en/job/8511820?gh_jid=8511820",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Strong AML/analytics background, but no CRM lifecycle or reactivation experience",
+  "english_ok": true,
+  "category": "Marketing Ops",
+  "gaps": [
+   "No CRM/lifecycle marketing experience",
+   "No campaign or email tool experience",
+   "Weaker SQL and experimentation skills"
+  ]
+ },
+ "ab-enpal-32f4c6a9-baa9-49ec-9c6a-74c1ade9e977": {
+  "id": "ab-enpal-32f4c6a9-baa9-49ec-9c6a-74c1ade9e977",
+  "title": "Gerüstbauer:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/32f4c6a9-baa9-49ec-9c6a-74c1ade9e977",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "No scaffolding background; needs B1+ German; strong coordination skills transferable",
+  "english_ok": false,
+  "category": "Scaffolding",
+  "gaps": [
+   "No Gerüstbau experience",
+   "5 years trade experience missing",
+   "German B1 likely insufficient"
+  ]
+ },
+ "ab-enpal-793f834a-d10c-48a4-be51-cbc7adff1875": {
+  "id": "ab-enpal-793f834a-d10c-48a4-be51-cbc7adff1875",
+  "title": "Gerüstbaumeister:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/793f834a-d10c-48a4-be51-cbc7adff1875",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Plausible coordination/admin support; no scaffolding or Meister background though",
+  "english_ok": false,
+  "category": "Construction Admin",
+  "gaps": [
+   "No scaffolding experience",
+   "No Meister certificate",
+   "Not in Hannover/Hamburg/South"
+  ]
+ },
+ "ab-enpal-ffd4a751-bc2b-4668-932f-fc39e24dee44": {
+  "id": "ab-enpal-ffd4a751-bc2b-4668-932f-fc39e24dee44",
+  "title": "Zimmermann:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/ffd4a751-bc2b-4668-932f-fc39e24dee44",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Admin skills but no carpentry or site experience",
+  "english_ok": true,
+  "category": "Construction",
+  "gaps": [
+   "No carpentry background",
+   "No 5 years trades",
+   "Not Hannover region"
+  ]
+ },
+ "az-6023268359": {
+  "id": "az-6023268359",
+  "title": "Pflegefachkraft (m/w/d) Intensivpflege / Minijob",
+  "company": "Neo Temp GmbH",
+  "url": "https://www.adzuna.de/details/6023268359?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": true,
+  "score": 25,
+  "reason": "Minijob but requires certified intensive-care nurse qualification; no care training",
+  "english_ok": false,
+  "category": "Minijob",
+  "gaps": [
+   "No nursing qualification",
+   "No intensive care certification",
+   "German B1 limits patient care"
+  ]
+ },
+ "az-6023249420": {
+  "id": "az-6023249420",
+  "title": "Auszubildender (m/w/d) zum Berufskraftfahrer",
+  "company": "Dachser SE",
+  "url": "https://www.adzuna.de/details/6023249420?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": false,
+  "score": 35,
+  "reason": "Entry-level logistics possible but German B1 and driving license gaps",
+  "english_ok": false,
+  "category": "Logistics",
+  "gaps": [
+   "German B1 for apprenticeship",
+   "No driving license",
+   "No logistics experience"
+  ]
+ },
+ "an-senior-creator-marketing-coordinator-berlin-41342": {
+  "id": "an-senior-creator-marketing-coordinator-berlin-41342",
+  "title": "(Senior) Creator Marketing Coordinator (m/w/d)",
+  "company": "gocomo GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-creator-marketing-coordinator-berlin-41342",
+  "desc": null,
+  "mini": false,
+  "score": 32,
+  "reason": "Strong project/client skills but no influencer marketing or paid media experience",
+  "english_ok": true,
+  "category": "Marketing",
+  "gaps": [
+   "No influencer marketing experience",
+   "No Paid Media/Meta/TikTok",
+   "German B1 for client role"
+  ]
+ },
+ "an-senior-artist-manager-influencer-manager-berlin-230303": {
+  "id": "an-senior-artist-manager-influencer-manager-berlin-230303",
+  "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
+  "company": "Lionflence",
+  "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-berlin-230303",
+  "desc": null,
+  "mini": false,
+  "score": 32,
+  "reason": "Strong sales/stakeholder and compliance skills, but lacks artist/influencer marketing experience",
+  "english_ok": true,
+  "category": "Media/Marketing",
+  "gaps": [
+   "No artist management experience",
+   "No social media campaign work",
+   "No influencer marketing background"
+  ]
+ },
+ "az-6017638689": {
+  "id": "az-6017638689",
+  "title": "Fachleitung für den Fachbereich Deutsch (Sek I und II) - Ev. Schule Spandau",
+  "company": "Evangelische Schule Spandau",
+  "url": "https://www.adzuna.de/details/6017638689?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "Leadership German-teaching role; no teaching qualification or German fluency",
+  "english_ok": false,
+  "category": "Teaching",
+  "gaps": [
+   "No German teaching degree",
+   "German only B1 not C1/C2",
+   "No school leadership experience"
+  ]
+ },
+ "az-6014975236": {
+  "id": "az-6014975236",
+  "title": "Schulleitung (m/w/d)",
+  "company": "Private Kant-Schulen gGmbH",
+  "url": "https://www.adzuna.de/land/ad/6014975236?se=VEsVSQYD8hG9T98GgRMdPQ&utm_medium=api&utm_source=87a4b16b&v=C71E00B5E2AF94F731730D18B906ACE298505004",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "Strong English, analytical background; no school leadership or teaching qualification",
+  "english_ok": true,
+  "category": "Teaching",
+  "gaps": [
+   "No Schulleitung experience",
+   "No teaching certification",
+   "German only B1"
+  ]
+ },
+ "an-traumpraktikum-mit-perspektive-werde-fachinformatiker-fur-anwendungsentwicklung-berlin-221878": {
+  "id": "an-traumpraktikum-mit-perspektive-werde-fachinformatiker-fur-anwendungsentwicklung-berlin-221878",
+  "title": "Traumpraktikum mit Perspektive: Werde Fachinformatiker für Anwendungsentwicklung (m/w/d)!",
+  "company": "TenMedia GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/tenmedia-gmbh/traumpraktikum-mit-perspektive-werde-fachinformatiker-fur-anwendungsentwicklung-berlin-221878",
+  "desc": null,
+  "mini": false,
+  "score": 30,
+  "reason": "5-month dev internship; low coding experience and needs good German",
+  "english_ok": false,
+  "category": "IT Internship",
+  "gaps": [
+   "No programming language experience",
+   "German B1 below good written",
+   "Not studying Fachinformatik"
+  ]
+ },
+ "an-founders-associate-berlin-75525": {
+  "id": "an-founders-associate-berlin-75525",
+  "title": "Founders Associate (m/w/d)",
+  "company": "Arvana",
+  "url": "https://www.arbeitnow.com/jobs/companies/arvana/founders-associate-berlin-75525",
+  "desc": null,
+  "mini": false,
+  "score": 30,
+  "reason": "Fin/Excel skills fit, but C2 German required and no startup experience",
+  "english_ok": true,
+  "category": "Finance Ops",
+  "gaps": [
+   "German only B1, needs C2",
+   "No startup or GTM experience",
+   "Little leadership experience"
+  ]
+ },
+ "gh-scout24-8498452": {
+  "id": "gh-scout24-8498452",
+  "title": "(Senior) Lohn- und Gehaltsbuchhalter (d/w/m) ",
+  "company": "scout24",
+  "url": "https://www.scout24.com/en/career/jobs/8498452?gh_jid=8498452",
+  "desc": null,
+  "mini": false,
+  "score": 30,
+  "reason": "Strong finance/Excel background but no German payroll expertise; B1 German",
+  "english_ok": false,
+  "category": "Payroll",
+  "gaps": [
+   "No Lohn/Gehaltsabrechnung experience",
+   "B1 German too low for payroll",
+   "Germany payroll law knowledge"
+  ]
+ },
+ "az-6023268116": {
+  "id": "az-6023268116",
+  "title": "GKP/Fachkrankenpfleger für Intensivpflege (m/w/d) / Minijob",
+  "company": "Neo Temp GmbH",
+  "url": "https://www.adzuna.de/details/6023268116?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": true,
+  "score": 20,
+  "reason": "Minijob bonus but requires nursing qualification she lacks",
+  "english_ok": false,
+  "category": "Minijob",
+  "gaps": [
+   "No nursing qualification",
+   "No intensive care experience",
+   "German B1 only"
+  ]
+ },
+ "an-senior-creator-marketing-manager-berlin-481009": {
+  "id": "an-senior-creator-marketing-manager-berlin-481009",
+  "title": "Senior Creator Marketing Manager (m/w/d)",
+  "company": "gocomo GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-creator-marketing-manager-berlin-481009",
+  "desc": null,
+  "mini": false,
+  "score": 28,
+  "reason": "Strong analytical/project skills but no influencer or paid media experience",
+  "english_ok": true,
+  "category": "Marketing",
+  "gaps": [
+   "No influencer marketing experience",
+   "No paid media campaign skills",
+   "Lacks agency/creator ecosystem"
+  ]
+ },
+ "an-senior-business-development-manager-berlin-72329": {
+  "id": "an-senior-business-development-manager-berlin-72329",
+  "title": "(Senior) Business Development Manager",
+  "company": "Klink Labs",
+  "url": "https://www.arbeitnow.com/jobs/companies/klink-labs/senior-business-development-manager-berlin-72329",
+  "desc": null,
+  "mini": false,
+  "score": 28,
+  "reason": "Strong English, ops background, but no adtech/performance BD sales experience",
+  "english_ok": true,
+  "category": "Sales BD",
+  "gaps": [
+   "No adtech/affiliate BD experience",
+   "No outbound sales pipeline history",
+   "No volume ad-network network"
+  ]
+ },
+ "ab-enpal-3b7179ec-3320-459c-adcf-201e69eaae32": {
+  "id": "ab-enpal-3b7179ec-3320-459c-adcf-201e69eaae32",
+  "title": "Dachdeckermeister:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/3b7179ec-3320-459c-adcf-201e69eaae32",
+  "desc": null,
+  "mini": false,
+  "score": 28,
+  "reason": "Strong coordination/admin but no roofing or Meister; German B1 limits team lead",
+  "english_ok": true,
+  "category": "Rooftop Solar",
+  "gaps": [
+   "No roofing/Meister qualification",
+   "German B1 only",
+   "No construction site experience"
+  ]
+ },
+ "az-6011918943": {
+  "id": "az-6011918943",
+  "title": "Praktikum Kfz Fahrzeugprüfung",
+  "company": "DEKRA Automobil GmbH",
+  "url": "https://www.adzuna.de/details/6011918943?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": false,
+  "score": 28,
+  "reason": "Internship admin-adjacent; no vehicle inspection or Kfz background, German B1 limits fit",
+  "english_ok": false,
+  "category": "Admin Internship",
+  "gaps": [
+   "No Kfz/vehicle inspection experience",
+   "German B1 below typical B2 requirement",
+   "No automotive or technical testing exposure"
+  ]
+ },
+ "az-6018096919": {
+  "id": "az-6018096919",
+  "title": "Senior Consultant / Manager - Risk Management (Liquiditäts- oder Marktpreisrisiko) (w|m|d) - Consulting, Risk / Compliance Management, UX/UI, Ingenieur",
+  "company": "zeb",
+  "url": "https://www.adzuna.de/details/6018096919?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": false,
+  "score": 28,
+  "reason": "AML background lacks liquidity/market risk consulting depth for senior role",
+  "english_ok": false,
+  "category": "Risk Consulting",
+  "gaps": [
+   "No market or liquidity risk experience",
+   "Senior consulting role requires deeper expertise",
+   "German likely above B1 for consulting"
+  ]
+ },
+ "an-senior-produktmanager-berlin-497592": {
+  "id": "an-senior-produktmanager-berlin-497592",
+  "title": "Senior Produktmanager (m/w/d)",
+  "company": "NDI - Neue Deutsche Infrastruktur GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/ndi-neue-deutsche-infrastruktur-gmbh/senior-produktmanager-berlin-497592",
+  "desc": null,
+  "mini": false,
+  "score": 25,
+  "reason": "Strong AML ops, but no product management or AI skills",
+  "english_ok": true,
+  "category": "Compliance Ops",
+  "gaps": [
+   "No product management experience",
+   "No AI tooling experience",
+   "No software product 0-to-1"
+  ]
+ },
+ "an-creator-marketing-manager-berlin-10781": {
+  "id": "an-creator-marketing-manager-berlin-10781",
+  "title": "Creator Marketing Manager (m/w/d)",
+  "company": "gocomo GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/creator-marketing-manager-berlin-10781",
+  "desc": null,
+  "mini": false,
+  "score": 25,
+  "reason": "Strong project and stakeholder skills; no influencer marketing experience",
+  "english_ok": true,
+  "category": "Marketing",
+  "gaps": [
+   "No influencer marketing experience",
+   "German only B1 not C2",
+   "No paid media experience"
+  ]
+ },
+ "an-senior-performance-marketing-manager-berlin-490263": {
+  "id": "an-senior-performance-marketing-manager-berlin-490263",
+  "title": "(Senior) Performance Marketing Manager (m/w/d)",
+  "company": "Lovebetter Gesellschaft für männliche Sexualität mbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/lovebetter-gesellschaft-fur-mannliche-sexualitat-mbh/senior-performance-marketing-manager-berlin-490263",
+  "desc": null,
+  "mini": false,
+  "score": 25,
+  "reason": "Strong Excel and data skills but no performance marketing experience",
+  "english_ok": true,
+  "category": "Marketing",
+  "gaps": [
+   "No Google Ads experience",
+   "No Meta ads experience",
+   "No CAC/ROAS management"
+  ]
+ },
+ "ab-babbel-42168a7b-7221-4348-8ae8-7c17a163024d": {
+  "id": "ab-babbel-42168a7b-7221-4348-8ae8-7c17a163024d",
+  "title": "Accounting Principal (Tax)",
+  "company": "babbel",
+  "url": "https://jobs.ashbyhq.com/babbel/42168a7b-7221-4348-8ae8-7c17a163024d",
+  "desc": null,
+  "mini": false,
+  "score": 25,
+  "reason": "Strong AML/finance ops but lacks tax compliance and Steuerberater",
+  "english_ok": true,
+  "category": "Tax Accounting",
+  "gaps": [
+   "No tax compliance experience",
+   "No Steuerberater qualification",
+   "German below business fluent"
+  ]
+ },
+ "az-6022390275": {
+  "id": "az-6022390275",
+  "title": "Pflegefachfrau / Pflegefachmann (m/w/d) - Vollzeit, Teilzeit, Minijob",
+  "company": "Senioren-und Therapiezentrum Haus am Park GmbH",
+  "url": "https://www.adzuna.de/details/6022390275?utm_medium=api&utm_source=87a4b16b",
+  "desc": null,
+  "mini": true,
+  "score": 15,
+  "reason": "Nursing qualification required; no care training or German B2",
+  "english_ok": false,
+  "category": "Minijob",
+  "gaps": [
+   "No nursing qualification",
+   "German below B2",
+   "No care experience"
+  ]
+ },
+ "an-director-b2b-marketing-berlin-248994": {
+  "id": "an-director-b2b-marketing-berlin-248994",
+  "title": "Director B2B Marketing (d/f/m)",
+  "company": "Taxfix",
+  "url": "https://www.arbeitnow.com/jobs/companies/taxfix/director-b2b-marketing-berlin-248994",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "Strong finance ops, but no B2B marketing leadership or demand-gen experience",
+  "english_ok": true,
+  "category": "Marketing",
+  "gaps": [
+   "No B2B marketing experience",
+   "No demand gen / CRM ownership",
+   "No team leadership in marketing"
+  ]
+ },
+ "an-sales-director-dach-berlin-berlin-80886": {
+  "id": "an-sales-director-dach-berlin-berlin-80886",
+  "title": "Sales Director, DACH",
+  "company": "Fireblocks",
+  "url": "https://www.arbeitnow.com/jobs/companies/fireblocks/sales-director-dach-berlin-berlin-80886",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "Strong compliance background but no DACH sales or crypto experience",
+  "english_ok": true,
+  "category": "Sales",
+  "gaps": [
+   "No sales or revenue targets",
+   "No crypto/digital asset experience",
+   "Limited German (B1) for DACH"
+  ]
+ },
+ "ab-enpal-0870d137-3b19-42d5-9110-ab8a435b9792": {
+  "id": "ab-enpal-0870d137-3b19-42d5-9110-ab8a435b9792",
+  "title": "Zimmermannmeister:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/0870d137-3b19-42d5-9110-ab8a435b9792",
+  "desc": null,
+  "mini": false,
+  "score": 22,
+  "reason": "Admin/coordination skills fit, but no trades or Meister experience required",
+  "english_ok": false,
+  "category": "Site Coordination",
+  "gaps": [
+   "No construction/trades experience",
+   "No Meister qualification",
+   "German B1 below fluent needs"
+  ]
+ },
+ "an-global-product-manager-machine-vision-berlin-493764": {
+  "id": "an-global-product-manager-machine-vision-berlin-493764",
+  "title": "Global Product Manager - Machine Vision (m/f/d)",
+  "company": "Vision Markets - Your global growth in Machine Vision",
+  "url": "https://www.arbeitnow.com/jobs/companies/vision-markets-your-global-growth-in-machine-vision/global-product-manager-machine-vision-berlin-493764",
+  "desc": null,
+  "mini": false,
+  "score": 20,
+  "reason": "Strong BBA, English C2, but lacks machine vision/engineering expertise.",
+  "english_ok": true,
+  "category": "Product Mgmt",
+  "gaps": [
+   "No machine vision experience",
+   "No B2B product management",
+   "Lacks imaging/optics knowledge"
+  ]
+ },
+ "az-6023784848": {
+  "id": "az-6023784848",
+  "title": "Volljurist*in (m/w/d)",
+  "company": "Forschungsverbund Berlin e.V.",
+  "url": "https://www.adzuna.de/land/ad/6023784848?se=kgB4SAYD8hG9T98GgRMdPQ&utm_medium=api&utm_source=87a4b16b&v=BEDD6C731A4234674DB1D2FBD24857A5581D3BA5",
+  "desc": null,
+  "mini": false,
+  "score": 20,
+  "reason": "Volljurist role needs German law degree; admin support plausible",
+  "english_ok": true,
+  "category": "Legal Admin",
+  "gaps": [
+   "No German legal qualification",
+   "Requires full Jurist degree",
+   "German B1 limits legal work"
+  ]
+ },
+ "ab-enpal-5d0f2ab4-df59-484f-a113-a7c28596976d": {
+  "id": "ab-enpal-5d0f2ab4-df59-484f-a113-a7c28596976d",
+  "title": "Dachdecker:in (w/m/d)",
+  "company": "enpal",
+  "url": "https://jobs.ashbyhq.com/enpal/5d0f2ab4-df59-484f-a113-a7c28596976d",
+  "desc": null,
+  "mini": false,
+  "score": 18,
+  "reason": "No roofing scaffold carpentry experience; hands-on trade role not adjacent",
+  "english_ok": true,
+  "category": "Roofing",
+  "gaps": [
+   "No roofing experience",
+   "No site coordination background",
+   "German only B1"
+  ]
+ },
+ "az-6023784552": {
+  "id": "az-6023784552",
+  "title": "Betriebsleiter | Kälteanlagenbauermeister (m/w/d)",
+  "company": "WISAG Gebäudetechnik Berlin 2 GmbH & Co. KG",
+  "url": "https://www.adzuna.de/land/ad/6023784552?se=ih0jRwYD8hGpV4Cz6beofg&utm_medium=api&utm_source=87a4b16b&v=D814F523E072185D08280C67BC04E1D0A2867CB9",
+  "desc": null,
+  "mini": false,
+  "score": 18,
+  "reason": "Requires refrigeration master certification and German; not office role",
+  "english_ok": false,
+  "category": "Skilled Trades",
+  "gaps": [
+   "Kälteanlagenbauermeister certification required",
+   "No HVAC/refrigeration experience",
+   "German B1 below role level"
+  ]
+ },
+ "an-growth-marketing-manager-berlin-107566": {
+  "id": "an-growth-marketing-manager-berlin-107566",
+  "title": "Growth Marketing Manager",
+  "company": "Glimmer",
+  "url": "https://www.arbeitnow.com/jobs/companies/glimmer/growth-marketing-manager-berlin-107566",
+  "desc": null,
+  "mini": false,
+  "score": 15,
+  "reason": "No paid-ads/SEO experience; generalist skills, remote casual work easier",
+  "english_ok": true,
+  "category": "Marketing",
+  "gaps": [
+   "No Google/Meta Ads experience",
+   "No SEO/content strategy",
+   "No analytics tools (AppsFlyer)"
+  ]
+ },
+ "az-6023016054": {
+  "id": "az-6023016054",
+  "title": "Duales Studium Elektrotechnik und Informationstechnik/Automation (B.Eng) Campusmodell Berlin/Stuttgart, 01.10.2027 (m/w/d)",
+  "company": "Mercedes-Benz AG",
+  "url": "https://www.adzuna.de/land/ad/6023016054?se=cnfORQYD8hGLD8y91ETIHg&utm_medium=api&utm_source=87a4b16b&v=08091E6A7D7E565B51CDD63ACD6E393238DC81D8",
+  "desc": null,
+  "mini": false,
+  "score": 12,
+  "reason": "Electrical engineering dual study; candidate lacks technical STEM background",
+  "english_ok": false,
+  "category": "Engineering Study",
+  "gaps": [
+   "No electrical engineering background",
+   "No engineering degree",
+   "No German technical skills"
+  ]
  }
 }
