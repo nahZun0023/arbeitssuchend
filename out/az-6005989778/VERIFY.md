@@ -1,0 +1,15 @@
+# Verify before sending
+- [ ] Claim of 'customer-facing experience in fast-paced hospitality environments' – not in CV; inferred from general skills and adaptable nature.
+- [ ] Claim of 'motivated professional with customer-facing experience' – no explicit hospitality experience listed in CV; based on transferable skills.
+- [ ] Claim of 'service-oriented' – not explicitly in CV; inferred from internship and teamwork.
+- [ ] Claim of 'open to part-time work' – stated in extra facts (user open to Minijobs/casual work), but not in CV.
+- [ ] Claim of 'available to start immediately' – not in CV; assumed from job search context.
+- [ ] Claim of 'fluent in English (C2) and German (B1)' – from CV languages section.
+- [ ] Claim of 'native Bengali and basic Hindi' – from CV languages section.
+- [ ] Claim of 'processed 50–60 transactions daily with zero errors' – CV states 'zero-breach compliance record' and 'processed 50–60 trade finance transactions daily'; rephrased to 'zero errors' which is an interpretation.
+- [ ] Claim of 'designed a knowledge database to streamline workflows' – from CV internship bullet.
+- [ ] Claim of 'launched a digital outreach pilot' – from CV internship bullet.
+- [ ] Claim of 'managed senior-stakeholder communication, led daily huddles' – from CV HSBC bullet.
+- [ ] Claim of 'strong customer service orientation' – not explicit in CV; inferred from communication skills and teamwork.
+- [ ] Claim of 'reliable' – from CV zero-breach record and team lead responsibilities.
+- [ ] Claim of 'attention to detail' – inferred from compliance work and zero-breach record.
