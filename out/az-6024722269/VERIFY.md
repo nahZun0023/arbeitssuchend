@@ -1,0 +1,4 @@
+# Verify before sending
+- [ ] Die Aussage 'Derzeit studiere ich im Master Peace and Conflict Studies' könnte implizieren, dass das Studium noch läuft, obwohl das Masterstudium laut CV von Okt 2018 bis Feb 2024 abgeschlossen wurde. Bitte präzisieren Sie den aktuellen Status (z.B. abgeschlossen).
+- [ ] Die Formulierung 'verbessere meine Deutschkenntnisse (B1)' ist durch den CV (B1, zertifiziert) gedeckt, aber die Annahme, dass Sie aktiv verbessern, ist eine Interpretation.
+- [ ] Die 'Offenheit für neue Aufgaben' ist nicht explizit im CV genannt, aber eine plausible Eigenschaft, die aus der Berufserfahrung abgeleitet werden kann.
