@@ -1,0 +1,6 @@
+# Verify before sending
+- [ ] Masterstudentin: Die Bewerbung setzt ein laufendes Studium voraus – im CV ist der Masterabschluss 2024 abgeschlossen, nicht laufend. Bitte prüfen, ob ein aktuelles Studium (z.B. EXIST-Programm bis Apr 2025) als laufend gilt oder ob eine Einschreibung für ein weiteres Studium besteht.
+- [ ] Deutschkenntnisse (B1) werden im Anschreiben als 'gut' bezeichnet, was der Zertifizierung B1 entspricht, aber im CV als 'B1 certified' steht – keine Übertreibung, aber Klarstellung.
+- [ ] Kundenorientierung und Kundenkommunikation: Diese Fähigkeiten sind aus der HSBC-Erfahrung (Stakeholder-Kommunikation, Kundenanfragen) und dem Praktikum abgeleitet, nicht explizit im CV genannt.
+- [ ] Prozessoptimierung und Dokumentation: Im CV vorhanden (Knowledge Base, Workflows), aber im Anschreiben als Kernkompetenz für Account Management hervorgehoben – zulässige Interpretation.
+- [ ] Deutschsprachiges Arbeitsumfeld: Im Anschreiben erwähnt, dass Deutschkenntnisse ausgebaut werden sollen – keine Behauptung fließender Deutschkenntnisse, sondern Entwicklungsbereitschaft.
