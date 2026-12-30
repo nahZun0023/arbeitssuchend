@@ -1,0 +1,13 @@
+# Verify before sending
+- [ ] Added 'Marketing-oriented professional' and 'focusing on content creation, localisation, and campaign support' in summary – not explicitly in CV but inferred from job application and internship.
+- [ ] Added 'Coordinated with team members to localise content for target audiences' in AIDSHILFE role – not explicitly stated in CV; inferred from digital outreach pilot.
+- [ ] Added 'Supported campaign activities and monitored engagement metrics' in AIDSHILFE role – plausible adjacent skill but not stated in CV.
+- [ ] Added 'Prepared and presented investigative findings to senior officers, ensuring clarity and accuracy' – similar to CV bullet but reworded to emphasise communication.
+- [ ] Added 'Exploring AI tools for content creation and workflow efficiency' – not in CV but job description mentions experimenting with AI; user may have interest but not stated.
+- [ ] Added 'Content creation, localisation, social media outreach, stakeholder communication, campaign support, proofreading' in skills – some inferred from job requirements and internship.
+- [ ] Added 'project management' in skills – from EXIST programme experience in CV.
+- [ ] Cover letter: 'Als Fintech, das KMU stärkt, begeistert mich Qonto' – motivation not in CV; acceptable as application-specific.
+- [ ] Cover letter: 'Ich bin detailorientiert und organisatorisch stark' – claim based on CV (attention to detail, organisation) but not explicitly stated.
+- [ ] Cover letter: 'Meine Deutschkenntnisse (B1) baue ich derzeit aus' – CV states German B1 certified, but ongoing improvement inferred.
+- [ ] Cover letter: 'KI-Tools nutze ich bereits für effizientere Arbeitsabläufe' – not in CV; user may have used AI tools but not documented; should verify with candidate.
+- [ ] Email body mirrors cover letter content; same claims apply.
