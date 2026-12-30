@@ -1,0 +1,11 @@
+# Verify before sending
+- [ ] Added claim of 'experience in customer-facing roles' – not explicitly stated in CV, but implied by internship and communication tasks.
+- [ ] Added 'support counseling services' in internship – inferred from internship title but not explicitly detailed in CV bullets.
+- [ ] Added 'team collaboration' skill – not explicitly listed but demonstrated in HSBC role (team huddles, knowledge sharing).
+- [ ] Added 'active listening' – not in CV, but implied by communication and counseling context.
+- [ ] Added 'time management' – not in CV, but implied by handling 50-60 transactions daily and meeting deadlines.
+- [ ] Added 'problem-solving' – not explicit, but implied by investigating alerts and process optimisation.
+- [ ] Added German B1 certified – CV states 'German (B1, Certified)', so consistent.
+- [ ] Added 'open to evening shifts and casual work' – based on extra true facts and job posting alignment; user stated open to Minijobs/casual work.
+- [ ] Cover letter mentions 'familiäre Atmosphäre' – directly from job posting, not CV.
+- [ ] Email body mentions 'flexible working hours' – not in CV, but aligns with shift work preference and extra facts.
