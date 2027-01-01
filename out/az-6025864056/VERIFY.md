@@ -1,0 +1,10 @@
+# Verify before sending
+- [ ] Cash handling experience (not in CV)
+- [ ] Upselling skills (not in CV)
+- [ ] POS systems basic (not in CV)
+- [ ] Interest in coffee (inferred from application; not explicitly in CV)
+- [ ] Availability for part-time Werkstudent role (not explicitly stated in CV; user mentioned open to Minijobs)
+- [ ] Fluency in German B1 certified (in CV)
+- [ ] Fluent English C2 (in CV)
+- [ ] Customer orientation (implied from HSBC role; not explicitly stated)
+- [ ] Ability to explain information clearly (inferred from escalation role; not explicitly stated)
